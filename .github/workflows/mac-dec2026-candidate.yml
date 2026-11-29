@@ -1,23 +1,16 @@
-name: MAC-DEC2026 pretarget candidate
+name: MAC-DEC2026 immutable issuance audit
 on:
   push:
     paths:
-      - 'docs/mac-dec2026-feb2027-candidate-protocol.md'
-      - 'scripts/generate_mac_dec2026_candidate.py'
-      - 'scripts/test_generate_mac_dec2026_candidate.py'
+      - 'data/forecast-mac-dec2026-feb2027*.json'
+      - 'scripts/audit_mac_dec2026_issuance.py'
       - '.github/workflows/mac-dec2026-candidate.yml'
+  pull_request:
 permissions:
   contents: read
 jobs:
-  candidate:
+  verify:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
-        with:
-          python-version: '3.12'
-      - run: python3 -m pip install openpyxl==3.1.5 et-xmlfile==2.0.0
-      - run: python3 -B scripts/audit_public.py
-      - run: python3 -B -m unittest discover -s scripts -p 'test_generate_mac_dec2026_candidate.py' -v
-      - run: python3 -B scripts/generate_mac_dec2026_candidate.py
+      - run: python3 -B scripts/audit_mac_dec2026_issuance.py
