@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """MAC-01B: fully future three-calendar-month payroll contraction."""
-import json
+import json,sys
 from pathlib import Path
 from experiment_mac01_realtime_employment import capture,parse_employ,month,features,predict,summary
 
@@ -40,5 +40,8 @@ def run():
 
 if __name__=="__main__":
     print("MAC01_FUTURE_BEGIN",flush=True)
-    print(json.dumps(run(),sort_keys=True,indent=2,allow_nan=False))
+    report=run()
+    if "--check" in sys.argv and report!=json.loads((ROOT/"data/mac01-fully-future.json").read_text()):
+        raise ValueError("Frozen fully future report changed")
+    print(json.dumps(report,sort_keys=True,indent=2,allow_nan=False))
     print("MAC01_FUTURE_END",flush=True)
