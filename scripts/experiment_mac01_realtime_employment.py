@@ -5,7 +5,6 @@ from datetime import datetime,date,timezone
 from html.parser import HTMLParser
 from urllib.parse import urljoin,urlsplit
 from urllib.request import Request,urlopen
-from openpyxl import load_workbook
 
 HOST="www.philadelphiafed.org"
 BASE="https://"+HOST+"/surveys-and-data/real-time-data-research/"
@@ -34,6 +33,18 @@ def get(url):
     if not raw or len(raw)>MAX: raise ValueError("Invalid source size")
     return raw
 
+def open_data_workbook(raw):
+    # Lazy import: model/calendar tests remain standard-library-only.
+    # Core document properties are irrelevant to cell values; the official file
+    # contains date-only metadata rejected by openpyxl 3.1.5. Do not rewrite bytes.
+    from openpyxl.reader.excel import ExcelReader
+    class DataOnlyReader(ExcelReader):
+        def read_properties(self):
+            pass
+    reader=DataOnlyReader(io.BytesIO(raw),read_only=True,data_only=True,keep_links=False)
+    reader.read()
+    return reader.wb
+
 def capture(key):
     page=BASE+key;page_bytes=get(page);parser=Links(page);parser.feed(page_bytes.decode("utf-8"))
     links=[x for x in parser.links if urlsplit(x).netloc==HOST and urlsplit(x).scheme=="https" and
@@ -44,7 +55,7 @@ def capture(key):
         items=z.infolist()
         if sum(i.file_size for i in items)>200_000_000 or any(i.filename.startswith("/") or ".." in i.filename.split("/") for i in items):
             raise ValueError("Unsafe workbook ZIP")
-    book=load_workbook(io.BytesIO(raw),read_only=True,data_only=True,keep_links=False)
+    book=open_data_workbook(raw)
     meta={"url":url,"sha256":hashlib.sha256(raw).hexdigest(),"bytes":len(raw),
           "page_sha256":hashlib.sha256(page_bytes).hexdigest(),
           "sheets":[{"name":s.title,"rows":s.max_row,"columns":s.max_column} for s in book.worksheets],
@@ -146,7 +157,7 @@ def run():
         try:
             books[key],sources[key]=capture(key)
             sources[key]["status"]="ORIGINAL_WORKBOOK_BYTES_OBSERVED"
-        except (ValueError,OSError,zipfile.BadZipFile) as exc:
+        except (ValueError,OSError,TypeError,zipfile.BadZipFile) as exc:
             sources[key]={"status":"BLOCKED","error_type":type(exc).__name__,"reason":str(exc)[:200]}
     print("MAC01_CENSUS_BEGIN",flush=True)
     print(json.dumps(sources,sort_keys=True,indent=2,allow_nan=False))
