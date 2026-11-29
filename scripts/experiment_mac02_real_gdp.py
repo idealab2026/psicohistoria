@@ -60,6 +60,25 @@ def parse_gdp(book):
     return panel,{"header_row":header,"vintage_columns":len(cols),"first_vintage":name(min(cols.values())),
         "last_vintage":name(max(cols.values())),"selected_columns":len(selected)}
 
+def qname(q):
+    y,k=divmod(q,4)
+    return f"{y:04d}Q{k+1}"
+
+def coverage(panel):
+    first=quarter(1970,1);last=quarter(2024,4)
+    missing_features=[];missing_resolution=[]
+    for q in range(first,last+1):
+        v=end_vintage(q-1)
+        for t in (q-2,q-3,q-6):
+            if t not in panel[v]:
+                missing_features.append({"target_quarter":qname(q),"vintage":name(v),"missing_observation":qname(t)})
+        v=end_vintage(q+1)
+        for t in (q,q-1):
+            if t not in panel[v]:
+                missing_resolution.append({"target_quarter":qname(q),"vintage":name(v),"missing_observation":qname(t)})
+    return {"target_quarters_checked":last-first+1,"missing_features":missing_features,
+            "missing_resolution":missing_resolution}
+
 def features(panel,q):
     x=panel[end_vintage(q-1)];end=q-2
     g1=x[end]/x[end-1]-1;g4=x[end]/x[end-4]-1
@@ -111,7 +130,14 @@ def run():
         print("MAC02_SCHEMA_BEGIN",flush=True)
         print(json.dumps({**meta,"header_candidates":[{"sheet":ws.title,"first_header_cells":[str(x) for x in next(ws.iter_rows(min_row=1,max_row=1,values_only=True))[:5]]} for ws in book.worksheets]},sort_keys=True))
         print("MAC02_SCHEMA_END",flush=True)
-        panel,structure=parse_gdp(book);results=evaluate(panel)
+        panel,structure=parse_gdp(book)
+        audit=coverage(panel)
+        print("MAC02_COVERAGE_BEGIN",flush=True)
+        print(json.dumps(audit,sort_keys=True,indent=2))
+        print("MAC02_COVERAGE_END",flush=True)
+        if audit["missing_features"] or audit["missing_resolution"]:
+            raise ValueError("Preregistered complete coverage requirement failed; no scoring")
+        results=evaluate(panel)
     finally:book.close()
     return {"status":"RETROSPECTIVE_REALTIME_VINTAGE_RECONSTRUCTION_NOT_PROSPECTIVE",
         "source_sha256":SHA,"source_bytes":701567,"structure":structure,
