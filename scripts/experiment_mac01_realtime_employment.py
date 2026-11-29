@@ -79,7 +79,7 @@ def observation(x):
     if not match: raise ValueError("Unrecognized observation date")
     return month(int(match[1]),int(match[2]))
 
-def parse_employ(book):
+def parse_employ(book,last=None):
     found=[]
     for ws in book.worksheets:
         for i,row in enumerate(ws.iter_rows(min_row=1,max_row=10,values_only=True),1):
@@ -89,7 +89,8 @@ def parse_employ(book):
     if len(found)!=1: raise ValueError("Missing or ambiguous monthly vintage header")
     ws,header,cols=found[0]
     if len(set(cols.values()))!=len(cols): raise ValueError("Duplicate vintage")
-    first,last=month(1970,1),month(2025,4)
+    first=month(1970,1)
+    if last is None: last=month(2025,4)
     if not set(range(first,last+1))<=set(cols.values()): raise ValueError("Missing required vintage")
     selected={j:t for j,t in cols.items() if first<=t<=last}
     panel={v:{} for v in selected.values()}
