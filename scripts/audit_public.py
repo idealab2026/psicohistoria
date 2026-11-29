@@ -223,7 +223,7 @@ REPOSITORY |= {"docs/fin01-publication-lag-protocol.md", "scripts/experiment_fin
 # FIN-01 source-separated revision research; no raw observations.
 REPOSITORY |= {"docs/fin01-vintage-extension-protocol.md", "scripts/experiment_fin01_vintage_extension.py", "scripts/test_experiment_fin01_vintage_extension.py"}
 # MAC-01A real-time employment vintage research, no raw source observations.
-REPOSITORY |= {"docs/mac01-realtime-employment-protocol.md", "scripts/experiment_mac01_realtime_employment.py", "scripts/test_experiment_mac01_realtime_employment.py", ".github/workflows/mac01-realtime-employment.yml"}
+REPOSITORY |= {"data/mac01-realtime-employment.json", "data/mac01-source-census.json", "docs/mac01-realtime-employment-protocol.md", "scripts/experiment_mac01_realtime_employment.py", "scripts/test_experiment_mac01_realtime_employment.py", ".github/workflows/mac01-realtime-employment.yml"}
 # FIN-01 paired uncertainty, aggregate-only replay.
 REPOSITORY |= {"docs/fin01-paired-uncertainty.md", "scripts/experiment_fin01_paired_uncertainty.py"}
 # FIN-01C direction and expected return, aggregate research only.
