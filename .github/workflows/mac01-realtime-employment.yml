@@ -3,12 +3,16 @@ on:
   push:
     paths:
       - 'docs/mac01-realtime-employment-protocol.md'
+      - 'data/mac01-realtime-employment.json'
+      - 'data/mac01-source-census.json'
       - 'scripts/experiment_mac01_realtime_employment.py'
       - 'scripts/test_experiment_mac01_realtime_employment.py'
       - '.github/workflows/mac01-realtime-employment.yml'
   pull_request:
     paths:
       - 'docs/mac01-realtime-employment-protocol.md'
+      - 'data/mac01-realtime-employment.json'
+      - 'data/mac01-source-census.json'
       - 'scripts/experiment_mac01_realtime_employment.py'
       - 'scripts/test_experiment_mac01_realtime_employment.py'
       - '.github/workflows/mac01-realtime-employment.yml'
@@ -26,4 +30,4 @@ jobs:
       - run: python3 -m pip install openpyxl==3.1.5 et-xmlfile==2.0.0
       - run: python3 -B scripts/audit_public.py
       - run: python3 -B -m unittest discover -s scripts -p 'test_experiment_mac01_realtime_employment.py' -v
-      - run: python3 -B scripts/experiment_mac01_realtime_employment.py
+      - run: python3 -B scripts/experiment_mac01_realtime_employment.py --check
