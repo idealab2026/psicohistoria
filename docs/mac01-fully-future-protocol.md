@@ -13,3 +13,6 @@ Independent JS calculation from the frozen 35 annual paired average loss rows (1
 | Joint vs recent log loss | 22.40% | [12.48%,31.40%] | [10.11%,33.45%] | [7.69%,34.16%] |
 
 No result for the new target has yet been obtained.
+
+## Observed results
+Run 46249126507, job 141303050394, 420 origins, 71 positives. Joint Brier 0.11789795832166644 vs recent 0.14606752537080406 (+19.2853% skill) and global 0.14303297527693984 (+17.5729%); joint log loss 0.3912148728348164 vs recent 0.4698091593708952. Momentum log loss 0.3894796287201544 (slightly better). Joint skill vs recent in three slices +11.7751%, +33.2906%, +9.1139%; three offsets +23.7369%, +18.0995%, +16.4625%. Same 744 source vintages, 665 selected, unchanged exact hash. Not prospective skill. Frozen data/mac01-fully-future.json. No issued forecasts changed.
