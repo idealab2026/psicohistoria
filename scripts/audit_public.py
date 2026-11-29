@@ -234,6 +234,8 @@ REPOSITORY |= {"data/mac01-realtime-employment.json", "data/mac01-source-census.
 REPOSITORY |= {"docs/fin01-paired-uncertainty.md", "scripts/experiment_fin01_paired_uncertainty.py"}
 # FIN-01C direction and expected return, aggregate research only.
 REPOSITORY |= {"data/fin01-direction.json", "docs/fin01-direction-protocol.md", "scripts/experiment_fin01_direction.py", "scripts/test_experiment_fin01_direction.py", ".github/workflows/fin01-direction.yml"}
+# FIN-VOL-DEC2026 preregistered candidate and frozen aggregate results.
+REPOSITORY |= {"data/fin-vol-dec2026-source-census.json", "data/fin-vol-lag3.json", "docs/fin-vol-dec2026-candidate-protocol.md", "scripts/generate_fin_vol_dec2026_candidate.py", "scripts/test_generate_fin_vol_dec2026_candidate.py", ".github/workflows/fin-vol-dec2026-candidate.yml"}
 # FIN-VOL-DEC2026 source census and lag sensitivity, aggregate research only.
 REPOSITORY |= {"docs/fin01-volatility-dec2026-protocol.md", "scripts/experiment_fin_vol_dec2026_census.py", "scripts/test_experiment_fin_vol_dec2026_census.py", ".github/workflows/fin-vol-dec2026-census.yml"}
 # FIN-01B realized volatility; aggregate research only.
