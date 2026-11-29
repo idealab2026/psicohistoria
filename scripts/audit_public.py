@@ -226,6 +226,8 @@ REPOSITORY |= {"docs/fin01-vintage-extension-protocol.md", "scripts/experiment_f
 REPOSITORY |= {"data/forecast-mac-dec2026-feb2027.json", "data/forecast-mac-dec2026-feb2027-manifest.json", "scripts/audit_mac_dec2026_issuance.py"}
 # MAC-DEC2026 pretarget candidate only, no raw payroll observations.
 REPOSITORY |= {"docs/mac-dec2026-feb2027-candidate-protocol.md", "scripts/generate_mac_dec2026_candidate.py", "scripts/test_generate_mac_dec2026_candidate.py", ".github/workflows/mac-dec2026-candidate.yml"}
+# MAC-02B uniform alternative calendar and frozen coverage failure; no raw observations.
+REPOSITORY |= {"docs/mac02b-uniform-vintage-protocol.md", "data/mac02a-coverage-blocked.json", "scripts/experiment_mac02b_uniform_vintage.py", "scripts/test_experiment_mac02b_uniform_vintage.py"}
 # MAC-02A real GDP quarterly vintage research, no raw observations.
 REPOSITORY |= {"docs/mac02-real-gdp-protocol.md", "scripts/experiment_mac02_real_gdp.py", "scripts/test_experiment_mac02_real_gdp.py", ".github/workflows/mac02-real-gdp.yml"}
 # MAC-01B fully future employment horizon, aggregate-only research.
