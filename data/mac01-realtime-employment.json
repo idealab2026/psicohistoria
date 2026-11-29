@@ -1,0 +1,1744 @@
+{
+  "endpoint": "PAYROLL_NET_CONTRACTION_OVER_NEXT_THREE_CALENDAR_MONTHS",
+  "feature_cutoff_months": 2,
+  "modified_forecasts": 0,
+  "new_forecasts": 0,
+  "resolution_vintage_lag_months": 4,
+  "results": {
+    "disjoint_offsets": {
+      "0": {
+        "models": {
+          "global": {
+            "brier": 0.14414611992247622,
+            "brier_skill_vs_global": 0,
+            "brier_skill_vs_recent": 0.023628914623956665,
+            "log_loss": 0.4650632689210724,
+            "mean_probability": 0.18970298435004151
+          },
+          "joint": {
+            "brier": 0.10961618380347986,
+            "brier_skill_vs_global": 0.23954814834812788,
+            "brier_skill_vs_recent": 0.25751680022643975,
+            "log_loss": 0.36864921307383064,
+            "mean_probability": 0.16847644272470202
+          },
+          "momentum": {
+            "brier": 0.11616091315555789,
+            "brier_skill_vs_global": 0.1941447108112876,
+            "brier_skill_vs_recent": 0.21318619663879168,
+            "log_loss": 0.3827928361646061,
+            "mean_probability": 0.1741326748065203
+          },
+          "recent": {
+            "brier": 0.14763456444120243,
+            "brier_skill_vs_global": -0.02420075212986883,
+            "brier_skill_vs_recent": 0,
+            "log_loss": 0.47890616099189537,
+            "mean_probability": 0.18026932084309133
+          },
+          "slowing": {
+            "brier": 0.14305246394968416,
+            "brier_skill_vs_global": 0.0075871343146818315,
+            "brier_skill_vs_recent": 0.03103677318967646,
+            "log_loss": 0.46093201904665415,
+            "mean_probability": 0.18578160802282423
+          }
+        },
+        "n": 140,
+        "positives": 24
+      },
+      "1": {
+        "models": {
+          "global": {
+            "brier": 0.13082267778462556,
+            "brier_skill_vs_global": 0,
+            "brier_skill_vs_recent": 0.026667917319505796,
+            "log_loss": 0.4337506774473339,
+            "mean_probability": 0.18972964090752986
+          },
+          "joint": {
+            "brier": 0.0964161987782149,
+            "brier_skill_vs_global": 0.2630008771342712,
+            "brier_skill_vs_recent": 0.28265510880740274,
+            "log_loss": 0.33135993132246955,
+            "mean_probability": 0.1668804080606761
+          },
+          "momentum": {
+            "brier": 0.09612936265535955,
+            "brier_skill_vs_global": 0.26519343371324267,
+            "brier_skill_vs_recent": 0.2847891944688079,
+            "log_loss": 0.3292162036959476,
+            "mean_probability": 0.16937503965021186
+          },
+          "recent": {
+            "brier": 0.13440703343955157,
+            "brier_skill_vs_global": -0.027398580396183148,
+            "brier_skill_vs_recent": 0,
+            "log_loss": 0.4402147949162507,
+            "mean_probability": 0.17985948477751756
+          },
+          "slowing": {
+            "brier": 0.12961888684920536,
+            "brier_skill_vs_global": 0.009201699245156902,
+            "brier_skill_vs_recent": 0.035624226409993964,
+            "log_loss": 0.42840831564473714,
+            "mean_probability": 0.1838590068893736
+          }
+        },
+        "n": 140,
+        "positives": 21
+      },
+      "2": {
+        "models": {
+          "global": {
+            "brier": 0.15317033977679614,
+            "brier_skill_vs_global": 0,
+            "brier_skill_vs_recent": 0.007993276559178808,
+            "log_loss": 0.4864722753552156,
+            "mean_probability": 0.1897264520185514
+          },
+          "joint": {
+            "brier": 0.11903144068544326,
+            "brier_skill_vs_global": 0.22288191787718814,
+            "brier_skill_vs_recent": 0.2290936376267344,
+            "log_loss": 0.39351408145032674,
+            "mean_probability": 0.16050576195654642
+          },
+          "momentum": {
+            "brier": 0.11846389438532555,
+            "brier_skill_vs_global": 0.22658724555971965,
+            "brier_skill_vs_recent": 0.23276934760035695,
+            "log_loss": 0.39115044447602737,
+            "mean_probability": 0.1614581306509403
+          },
+          "recent": {
+            "brier": 0.15440453795062772,
+            "brier_skill_vs_global": -0.00805768385465555,
+            "brier_skill_vs_recent": 0,
+            "log_loss": 0.4901103704106686,
+            "mean_probability": 0.17962529274004685
+          },
+          "slowing": {
+            "brier": 0.15234024449381448,
+            "brier_skill_vs_global": 0.005419425746468365,
+            "brier_skill_vs_recent": 0.01336938333686366,
+            "log_loss": 0.48347012069907486,
+            "mean_probability": 0.1850860125799889
+          }
+        },
+        "n": 140,
+        "positives": 26
+      }
+    },
+    "models": {
+      "global": {
+        "brier": 0.14271304582796598,
+        "brier_skill_vs_global": 0,
+        "brier_skill_vs_recent": 0.019033272758068653,
+        "log_loss": 0.461762073907874,
+        "mean_probability": 0.18971969242537426
+      },
+      "joint": {
+        "brier": 0.10835460775571268,
+        "brier_skill_vs_global": 0.2407519079487016,
+        "brier_skill_vs_recent": 0.2552028839757572,
+        "log_loss": 0.36450774194887564,
+        "mean_probability": 0.1652875375806415
+      },
+      "momentum": {
+        "brier": 0.11025139006541433,
+        "brier_skill_vs_global": 0.22746102554410252,
+        "brier_skill_vs_recent": 0.24216497056116026,
+        "log_loss": 0.3677198281121937,
+        "mean_probability": 0.16832194836922418
+      },
+      "recent": {
+        "brier": 0.14548204527712724,
+        "brier_skill_vs_global": -0.01940256711008148,
+        "brier_skill_vs_recent": 0,
+        "log_loss": 0.46974377543960494,
+        "mean_probability": 0.17991803278688526
+      },
+      "slowing": {
+        "brier": 0.14167053176423466,
+        "brier_skill_vs_global": 0.0073049668142324276,
+        "brier_skill_vs_recent": 0.026199202146437117,
+        "log_loss": 0.45760348513015536,
+        "mean_probability": 0.1849088758307289
+      }
+    },
+    "n": 420,
+    "periods": {
+      "1990-2004": {
+        "models": {
+          "global": {
+            "brier": 0.1772015198256988,
+            "brier_skill_vs_global": 0,
+            "brier_skill_vs_recent": 0.03156329585586359,
+            "log_loss": 0.5441879175196681,
+            "mean_probability": 0.1837946506791382
+          },
+          "joint": {
+            "brier": 0.14762080432905708,
+            "brier_skill_vs_global": 0.16693262860125735,
+            "brier_skill_vs_recent": 0.19322698051258236,
+            "log_loss": 0.4678054291805018,
+            "mean_probability": 0.17723458790579547
+          },
+          "momentum": {
+            "brier": 0.15493432440399735,
+            "brier_skill_vs_global": 0.12566029593653705,
+            "brier_skill_vs_recent": 0.15325733869442026,
+            "log_loss": 0.4842572504300891,
+            "mean_probability": 0.18094023344992938
+          },
+          "recent": {
+            "brier": 0.18297687300307564,
+            "brier_skill_vs_global": -0.032592007015840974,
+            "brier_skill_vs_recent": 0,
+            "log_loss": 0.5725489756322364,
+            "mean_probability": 0.15186703096539161
+          },
+          "slowing": {
+            "brier": 0.17359045152808775,
+            "brier_skill_vs_global": 0.020378314481518056,
+            "brier_skill_vs_recent": 0.051298403568357576,
+            "log_loss": 0.5332237710625707,
+            "mean_probability": 0.1697986901638498
+          }
+        },
+        "n": 180,
+        "positives": 40
+      },
+      "2005-2014": {
+        "models": {
+          "global": {
+            "brier": 0.1778660760983016,
+            "brier_skill_vs_global": 0,
+            "brier_skill_vs_recent": 0.02354425576190511,
+            "log_loss": 0.5440606622109567,
+            "mean_probability": 0.20245421186295728
+          },
+          "joint": {
+            "brier": 0.11193266177018242,
+            "brier_skill_vs_global": 0.37069134134200854,
+            "brier_skill_vs_recent": 0.38550794535463373,
+            "log_loss": 0.37293937856558695,
+            "mean_probability": 0.20178533717993308
+          },
+          "momentum": {
+            "brier": 0.10895620631110113,
+            "brier_skill_vs_global": 0.3874255917644235,
+            "brier_skill_vs_recent": 0.4018482003051195,
+            "log_loss": 0.36229792771896463,
+            "mean_probability": 0.2083803097544707
+          },
+          "recent": {
+            "brier": 0.182154774702141,
+            "brier_skill_vs_global": -0.024111953768346295,
+            "brier_skill_vs_recent": 0,
+            "log_loss": 0.5485416439111297,
+            "mean_probability": 0.2806693989071038
+          },
+          "slowing": {
+            "brier": 0.16920135068820497,
+            "brier_skill_vs_global": 0.04871488481765285,
+            "brier_skill_vs_recent": 0.07111218487199933,
+            "log_loss": 0.5158293577158776,
+            "mean_probability": 0.2023907067292647
+          }
+        },
+        "n": 120,
+        "positives": 27
+      },
+      "2015-2024": {
+        "models": {
+          "global": {
+            "brier": 0.05582730456103112,
+            "brier_skill_vs_global": 0,
+            "brier_skill_vs_recent": -0.062020387163208346,
+            "log_loss": 0.25582472018710006,
+            "mean_probability": 0.1858727356071453
+          },
+          "joint": {
+            "brier": 0.04587725888122628,
+            "brier_skill_vs_global": 0.17822901818459325,
+            "brier_skill_vs_recent": 0.12726246373291183,
+            "log_loss": 0.20112957448472513,
+            "mean_probability": 0.11086916249361904
+          },
+          "momentum": {
+            "brier": 0.044522172311852994,
+            "brier_skill_vs_global": 0.20250184632896273,
+            "brier_skill_vs_recent": 0.15304070207634113,
+            "log_loss": 0.19833559502857964,
+            "mean_probability": 0.10933615936291982
+          },
+          "recent": {
+            "brier": 0.05256707426319089,
+            "brier_skill_vs_global": 0.058398490191768127,
+            "brier_skill_vs_recent": 0,
+            "log_loss": 0.23673810667913292,
+            "mean_probability": 0.1212431693989071
+          },
+          "slowing": {
+            "brier": 0.06625983319448474,
+            "brier_skill_vs_global": -0.18687143711279575,
+            "brier_skill_vs_recent": -0.26048166315548493,
+            "log_loss": 0.2859471836458104,
+            "mean_probability": 0.19009232343251176
+          }
+        },
+        "n": 120,
+        "positives": 4
+      }
+    },
+    "positives": 71,
+    "years": {
+      "1990": {
+        "models": {
+          "global": {
+            "brier": 0.35882021250214596,
+            "brier_skill_vs_global": 0,
+            "brier_skill_vs_recent": 0.04023720682016796,
+            "log_loss": 0.9788447064879814,
+            "mean_probability": 0.1728539503157713
+          },
+          "joint": {
+            "brier": 0.327839959350402,
+            "brier_skill_vs_global": 0.08633920852928179,
+            "brier_skill_vs_recent": 0.12310236675916741,
+            "log_loss": 0.9357324652131883,
+            "mean_probability": 0.16114449117106494
+          },
+          "momentum": {
+            "brier": 0.33677824963916403,
+            "brier_skill_vs_global": 0.06142898893369919,
+            "brier_skill_vs_recent": 0.09919446482138816,
+            "log_loss": 0.976787828985837,
+            "mean_probability": 0.1515090489147384
+          },
+          "recent": {
+            "brier": 0.37386343276896894,
+            "brier_skill_vs_global": -0.04192411615255098,
+            "brier_skill_vs_recent": 0,
+            "log_loss": 1.0348817392148442,
+            "mean_probability": 0.16734972677595628
+          },
+          "slowing": {
+            "brier": 0.324135282168477,
+            "brier_skill_vs_global": 0.09666381414748637,
+            "brier_skill_vs_recent": 0.13301153908577568,
+            "log_loss": 0.8622671913252646,
+            "mean_probability": 0.18989565200394534
+          }
+        },
+        "n": 12,
+        "positives": 6
+      },
+      "1991": {
+        "models": {
+          "global": {
+            "brier": 0.39915894509837163,
+            "brier_skill_vs_global": 0,
+            "brier_skill_vs_recent": 0.0018343852748382572,
+            "log_loss": 1.061696854582412,
+            "mean_probability": 0.19166991061352567
+          },
+          "joint": {
+            "brier": 0.35477861732553323,
+            "brier_skill_vs_global": 0.11118460031479693,
+            "brier_skill_vs_recent": 0.1128150301960289,
+            "log_loss": 0.9963245350096693,
+            "mean_probability": 0.2835649380870597
+          },
+          "momentum": {
+            "brier": 0.37837851919037485,
+            "brier_skill_vs_global": 0.05206052917810844,
+            "brier_skill_vs_recent": 0.053799415384822136,
+            "log_loss": 1.0357252316198433,
+            "mean_probability": 0.32222949538408413
+          },
+          "recent": {
+            "brier": 0.39989250201558724,
+            "brier_skill_vs_global": -0.0018377564281688574,
+            "brier_skill_vs_recent": 0,
+            "log_loss": 1.0676652003839167,
+            "mean_probability": 0.19672131147540983
+          },
+          "slowing": {
+            "brier": 0.40713831338137885,
+            "brier_skill_vs_global": -0.019990453379519657,
+            "brier_skill_vs_recent": -0.018119397911364743,
+            "log_loss": 1.1100665306646709,
+            "mean_probability": 0.17433617816456007
+          }
+        },
+        "n": 12,
+        "positives": 7
+      },
+      "1992": {
+        "models": {
+          "global": {
+            "brier": 0.1892779097517575,
+            "brier_skill_vs_global": 0,
+            "brier_skill_vs_recent": 0.016536759128962797,
+            "log_loss": 0.5674728642084638,
+            "mean_probability": 0.20465503234164426
+          },
+          "joint": {
+            "brier": 0.28311226110342924,
+            "brier_skill_vs_global": -0.4957490891289835,
+            "brier_skill_vs_recent": -0.47101424672469205,
+            "log_loss": 0.8232233157280682,
+            "mean_probability": 0.2654836354980656
+          },
+          "momentum": {
+            "brier": 0.2845942541799199,
+            "brier_skill_vs_global": -0.5035788093453275,
+            "brier_skill_vs_recent": -0.4787144887437711,
+            "log_loss": 0.8243956340829531,
+            "mean_probability": 0.27734366808797906
+          },
+          "recent": {
+            "brier": 0.19246058407238198,
+            "brier_skill_vs_global": -0.01681482178664484,
+            "brier_skill_vs_recent": 0,
+            "log_loss": 0.5767932780079056,
+            "mean_probability": 0.19057377049180327
+          },
+          "slowing": {
+            "brier": 0.22409281719997132,
+            "brier_skill_vs_global": -0.1839353968663031,
+            "brier_skill_vs_recent": -0.16435694238407206,
+            "log_loss": 0.6882050741723615,
+            "mean_probability": 0.17857169695974864
+          }
+        },
+        "n": 12,
+        "positives": 3
+      },
+      "1993": {
+        "models": {
+          "global": {
+            "brier": 0.04308153338274953,
+            "brier_skill_vs_global": 0,
+            "brier_skill_vs_recent": -1.0679136023719775,
+            "log_loss": 0.23262489209495504,
+            "mean_probability": 0.207545080066871
+          },
+          "joint": {
+            "brier": 0.017608751342931748,
+            "brier_skill_vs_global": 0.5912691596538542,
+            "brier_skill_vs_recent": 0.15477993553927605,
+            "log_loss": 0.14233330751384027,
+            "mean_probability": 0.13266244882093547
+          },
+          "momentum": {
+            "brier": 0.017525824595286888,
+            "brier_skill_vs_global": 0.5931940388569251,
+            "brier_skill_vs_recent": 0.15876041942622932,
+            "log_loss": 0.1419930605351301,
+            "mean_probability": 0.1323704866186268
+          },
+          "recent": {
+            "brier": 0.020833333333333332,
+            "brier_skill_vs_global": 0.5164208026616968,
+            "brier_skill_vs_recent": 0,
+            "log_loss": 0.1556738446451866,
+            "mean_probability": 0.14412568306010928
+          },
+          "slowing": {
+            "brier": 0.028122300276975657,
+            "brier_skill_vs_global": 0.34723074902816176,
+            "brier_skill_vs_recent": -0.3498704132948316,
+            "log_loss": 0.17660047478660013,
+            "mean_probability": 0.16038916083649205
+          }
+        },
+        "n": 12,
+        "positives": 0
+      },
+      "1994": {
+        "models": {
+          "global": {
+            "brier": 0.039606058578388566,
+            "brier_skill_vs_global": 0,
+            "brier_skill_vs_recent": -1.0397805393797075,
+            "log_loss": 0.22189710288493394,
+            "mean_probability": 0.19899875150202817
+          },
+          "joint": {
+            "brier": 0.015564099180919388,
+            "brier_skill_vs_global": 0.6070273150226544,
+            "brier_skill_vs_recent": 0.19842196467541795,
+            "log_loss": 0.13314801979399102,
+            "mean_probability": 0.12464917889924515
+          },
+          "momentum": {
+            "brier": 0.01590947359622127,
+            "brier_skill_vs_global": 0.5983070730268921,
+            "brier_skill_vs_recent": 0.18063458475378058,
+            "log_loss": 0.13481562805590197,
+            "mean_probability": 0.12612133553527918
+          },
+          "recent": {
+            "brier": 0.0194168234345606,
+            "brier_skill_vs_global": 0.5097511812206534,
+            "brier_skill_vs_recent": 0,
+            "log_loss": 0.15006069457573318,
+            "mean_probability": 0.13934426229508196
+          },
+          "slowing": {
+            "brier": 0.025902811637897025,
+            "brier_skill_vs_global": 0.3459886550783635,
+            "brier_skill_vs_recent": -0.3340396139047037,
+            "log_loss": 0.1673841331807858,
+            "mean_probability": 0.1524818006755095
+          }
+        },
+        "n": 12,
+        "positives": 0
+      },
+      "1995": {
+        "models": {
+          "global": {
+            "brier": 0.03653483782801977,
+            "brier_skill_vs_global": 0,
+            "brier_skill_vs_recent": -0.8816073572050047,
+            "log_loss": 0.2121188479381723,
+            "mean_probability": 0.19112851814679574
+          },
+          "joint": {
+            "brier": 0.015954813973305827,
+            "brier_skill_vs_global": 0.5632986234013182,
+            "brier_skill_vs_recent": 0.17829947689036696,
+            "log_loss": 0.13492128837158623,
+            "mean_probability": 0.12619899989485409
+          },
+          "momentum": {
+            "brier": 0.014518486201966994,
+            "brier_skill_vs_global": 0.6026125455843057,
+            "brier_skill_vs_recent": 0.25227284211046097,
+            "log_loss": 0.1283836189794115,
+            "mean_probability": 0.12048271991186492
+          },
+          "recent": {
+            "brier": 0.0194168234345606,
+            "brier_skill_vs_global": 0.4685394930186553,
+            "brier_skill_vs_recent": 0,
+            "log_loss": 0.15006069457573318,
+            "mean_probability": 0.13934426229508196
+          },
+          "slowing": {
+            "brier": 0.04534174209257158,
+            "brier_skill_vs_global": -0.24105497076539661,
+            "brier_skill_vs_recent": -1.335178163688012,
+            "log_loss": 0.2335642773241282,
+            "mean_probability": 0.2067260456236857
+          }
+        },
+        "n": 12,
+        "positives": 0
+      },
+      "1996": {
+        "models": {
+          "global": {
+            "brier": 0.03380751620229487,
+            "brier_skill_vs_global": 0,
+            "brier_skill_vs_recent": -0.7411455749306468,
+            "log_loss": 0.20316897216716867,
+            "mean_probability": 0.1838571951585484
+          },
+          "joint": {
+            "brier": 0.013744396038964789,
+            "brier_skill_vs_global": 0.5934514692909676,
+            "brier_skill_vs_recent": 0.292139824761412,
+            "log_loss": 0.12458910846943393,
+            "mean_probability": 0.11712566935961964
+          },
+          "momentum": {
+            "brier": 0.013302281804798156,
+            "brier_skill_vs_global": 0.6065288640194398,
+            "brier_skill_vs_recent": 0.31490947272451286,
+            "log_loss": 0.12253823490469322,
+            "mean_probability": 0.11532678210419482
+          },
+          "recent": {
+            "brier": 0.0194168234345606,
+            "brier_skill_vs_global": 0.42566548461070985,
+            "brier_skill_vs_recent": 0,
+            "log_loss": 0.15006069457573318,
+            "mean_probability": 0.13934426229508196
+          },
+          "slowing": {
+            "brier": 0.029188909647213598,
+            "brier_skill_vs_global": 0.1366147849325814,
+            "brier_skill_vs_recent": -0.5032793466751808,
+            "log_loss": 0.17836593184596883,
+            "mean_probability": 0.16147575204674755
+          }
+        },
+        "n": 12,
+        "positives": 0
+      },
+      "1997": {
+        "models": {
+          "global": {
+            "brier": 0.0313745971760345,
+            "brier_skill_vs_global": 0,
+            "brier_skill_vs_recent": -0.61584603587577,
+            "log_loss": 0.1949461554330227,
+            "mean_probability": 0.17711891708683
+          },
+          "joint": {
+            "brier": 0.012227927193311408,
+            "brier_skill_vs_global": 0.6102602648663895,
+            "brier_skill_vs_recent": 0.370240593961083,
+            "log_loss": 0.11707494996596625,
+            "mean_probability": 0.11046743984198616
+          },
+          "momentum": {
+            "brier": 0.012232754739606699,
+            "brier_skill_vs_global": 0.6101063968734969,
+            "brier_skill_vs_recent": 0.36999196697471926,
+            "log_loss": 0.11720262221782829,
+            "mean_probability": 0.11059408024431255
+          },
+          "recent": {
+            "brier": 0.0194168234345606,
+            "brier_skill_vs_global": 0.38112915599782904,
+            "brier_skill_vs_recent": 0,
+            "log_loss": 0.15006069457573318,
+            "mean_probability": 0.13934426229508196
+          },
+          "slowing": {
+            "brier": 0.021247029862941632,
+            "brier_skill_vs_global": 0.3227951344289709,
+            "brier_skill_vs_recent": -0.09425879750873123,
+            "log_loss": 0.14940319172268948,
+            "mean_probability": 0.13732958137589674
+          }
+        },
+        "n": 12,
+        "positives": 0
+      },
+      "1998": {
+        "models": {
+          "global": {
+            "brier": 0.02919517981836001,
+            "brier_skill_vs_global": 0,
+            "brier_skill_vs_recent": -0.5036022713372681,
+            "log_loss": 0.18736500149980506,
+            "mean_probability": 0.1708571360242123
+          },
+          "joint": {
+            "brier": 0.012201702801836066,
+            "brier_skill_vs_global": 0.582064475103429,
+            "brier_skill_vs_recent": 0.3715911954929826,
+            "log_loss": 0.11687897288383785,
+            "mean_probability": 0.11028534223666249
+          },
+          "momentum": {
+            "brier": 0.011287230356336289,
+            "brier_skill_vs_global": 0.6133871951958976,
+            "brier_skill_vs_recent": 0.4186881085684797,
+            "log_loss": 0.11231280567591463,
+            "mean_probability": 0.10623454917368595
+          },
+          "recent": {
+            "brier": 0.0194168234345606,
+            "brier_skill_vs_global": 0.33493050718084916,
+            "brier_skill_vs_recent": 0,
+            "log_loss": 0.15006069457573318,
+            "mean_probability": 0.13934426229508196
+          },
+          "slowing": {
+            "brier": 0.032057353579727624,
+            "brier_skill_vs_global": -0.09803583259890303,
+            "brier_skill_vs_recent": -0.6510091719054187,
+            "log_loss": 0.18881674347958702,
+            "mean_probability": 0.17023233640282434
+          }
+        },
+        "n": 12,
+        "positives": 0
+      },
+      "1999": {
+        "models": {
+          "global": {
+            "brier": 0.02723522766085836,
+            "brier_skill_vs_global": 0,
+            "brier_skill_vs_recent": -0.40266134430524514,
+            "log_loss": 0.18035301969299766,
+            "mean_probability": 0.16502303011898442
+          },
+          "joint": {
+            "brier": 0.011276137312034203,
+            "brier_skill_vs_global": 0.5859723497652298,
+            "brier_skill_vs_recent": 0.4192594195421554,
+            "log_loss": 0.11210634556043501,
+            "mean_probability": 0.10603220437923801
+          },
+          "momentum": {
+            "brier": 0.010447252522005526,
+            "brier_skill_vs_global": 0.6164066387805526,
+            "brier_skill_vs_recent": 0.4619484202853623,
+            "log_loss": 0.1078150964994553,
+            "mean_probability": 0.1022057214588662
+          },
+          "recent": {
+            "brier": 0.0194168234345606,
+            "brier_skill_vs_global": 0.2870695381604661,
+            "brier_skill_vs_recent": 0,
+            "log_loss": 0.15006069457573318,
+            "mean_probability": 0.13934426229508196
+          },
+          "slowing": {
+            "brier": 0.030068861798160443,
+            "brier_skill_vs_global": -0.10404297597902934,
+            "brier_skill_vs_recent": -0.548598404857509,
+            "log_loss": 0.18214780260162486,
+            "mean_probability": 0.16480356334078747
+          }
+        },
+        "n": 12,
+        "positives": 0
+      },
+      "2000": {
+        "models": {
+          "global": {
+            "brier": 0.08231323122983943,
+            "brier_skill_vs_global": 0,
+            "brier_skill_vs_recent": -0.032502395076842605,
+            "log_loss": 0.31270830313478937,
+            "mean_probability": 0.16002651240966903
+          },
+          "joint": {
+            "brier": 0.09064082793408779,
+            "brier_skill_vs_global": -0.10116960031608535,
+            "brier_skill_vs_recent": -0.13696024971216758,
+            "log_loss": 0.3279983059876873,
+            "mean_probability": 0.12710528404850943
+          },
+          "momentum": {
+            "brier": 0.08839188120332851,
+            "brier_skill_vs_global": -0.07384778707709772,
+            "brier_skill_vs_recent": -0.10875041210507064,
+            "log_loss": 0.32090597437926505,
+            "mean_probability": 0.12314896316644629
+          },
+          "recent": {
+            "brier": 0.07972207291946608,
+            "brier_skill_vs_global": 0.03147924424371307,
+            "brier_skill_vs_recent": 0,
+            "log_loss": 0.30258706600218804,
+            "mean_probability": 0.14002732240437157
+          },
+          "slowing": {
+            "brier": 0.09258945770174602,
+            "brier_skill_vs_global": -0.12484294831304532,
+            "brier_skill_vs_recent": -0.16140303821851654,
+            "log_loss": 0.35044433213409715,
+            "mean_probability": 0.15136476483901282
+          }
+        },
+        "n": 12,
+        "positives": 1
+      },
+      "2001": {
+        "models": {
+          "global": {
+            "brier": 0.5913050067808494,
+            "brier_skill_vs_global": 0,
+            "brier_skill_vs_recent": 0.1370245001175513,
+            "log_loss": 1.5528117153521368,
+            "mean_probability": 0.16042951356315585
+          },
+          "joint": {
+            "brier": 0.45975161468161235,
+            "brier_skill_vs_global": 0.2224797534109053,
+            "brier_skill_vs_recent": 0.3290190765310512,
+            "log_loss": 1.2678359858651764,
+            "mean_probability": 0.24454868172968422
+          },
+          "momentum": {
+            "brier": 0.4729389764686003,
+            "brier_skill_vs_global": 0.20017762230130776,
+            "brier_skill_vs_recent": 0.30977288378830237,
+            "log_loss": 1.2961958652472736,
+            "mean_probability": 0.23303364045473351
+          },
+          "recent": {
+            "brier": 0.6851932724178088,
+            "brier_skill_vs_global": -0.15878144876212152,
+            "brier_skill_vs_recent": 0,
+            "log_loss": 1.9891391199609911,
+            "mean_probability": 0.10040983606557376
+          },
+          "slowing": {
+            "brier": 0.573447188363669,
+            "brier_skill_vs_global": 0.03020068866725978,
+            "brier_skill_vs_recent": 0.16308695451697397,
+            "log_loss": 1.5130119841235927,
+            "mean_probability": 0.18036995565258632
+          }
+        },
+        "n": 12,
+        "positives": 10
+      },
+      "2002": {
+        "models": {
+          "global": {
+            "brier": 0.4068998157440857,
+            "brier_skill_vs_global": 0,
+            "brier_skill_vs_recent": 0.09353835621553286,
+            "log_loss": 1.0871838337003494,
+            "mean_probability": 0.17974468743283153
+          },
+          "joint": {
+            "brier": 0.3554530415046073,
+            "brier_skill_vs_global": 0.12643597330069845,
+            "brier_skill_vs_recent": 0.208147716407173,
+            "log_loss": 1.011992178896613,
+            "mean_probability": 0.19401044819701127
+          },
+          "momentum": {
+            "brier": 0.4166944687836898,
+            "brier_skill_vs_global": -0.024071411833138656,
+            "brier_skill_vs_recent": 0.07171854467705308,
+            "log_loss": 1.1643211413657413,
+            "mean_probability": 0.28597810793659967
+          },
+          "recent": {
+            "brier": 0.4488880677237302,
+            "brier_skill_vs_global": -0.1031906389607522,
+            "brier_skill_vs_recent": 0,
+            "log_loss": 1.252315380072324,
+            "mean_probability": 0.13046448087431695
+          },
+          "slowing": {
+            "brier": 0.4250028232339891,
+            "brier_skill_vs_global": -0.04449008524813158,
+            "brier_skill_vs_recent": 0.05320980040940049,
+            "log_loss": 1.1754444155198673,
+            "mean_probability": 0.13464097515947493
+          }
+        },
+        "n": 12,
+        "positives": 7
+      },
+      "2003": {
+        "models": {
+          "global": {
+            "brier": 0.34969542493617595,
+            "brier_skill_vs_global": 0,
+            "brier_skill_vs_recent": 0.09242505039305249,
+            "log_loss": 0.9473741315311109,
+            "mean_probability": 0.1937265401559011
+          },
+          "joint": {
+            "brier": 0.22718889643313867,
+            "brier_skill_vs_global": 0.35032350945225077,
+            "brier_skill_vs_recent": 0.41036989183030803,
+            "log_loss": 0.6334686649043028,
+            "mean_probability": 0.4250903138466667
+          },
+          "momentum": {
+            "brier": 0.23620890627805938,
+            "brier_skill_vs_global": 0.324529606524962,
+            "brier_skill_vs_recent": 0.38695999168090744,
+            "log_loss": 0.6507250249273913,
+            "mean_probability": 0.3858484529750342
+          },
+          "recent": {
+            "brier": 0.3853074890262474,
+            "brier_skill_vs_global": -0.10183737490008937,
+            "brier_skill_vs_recent": 0,
+            "log_loss": 1.0795047725119165,
+            "mean_probability": 0.16734972677595628
+          },
+          "slowing": {
+            "brier": 0.3164550750493495,
+            "brier_skill_vs_global": 0.0950551466119216,
+            "brier_skill_vs_recent": 0.17869472028924838,
+            "log_loss": 0.8439281745895455,
+            "mean_probability": 0.2225198102680277
+          }
+        },
+        "n": 12,
+        "positives": 6
+      },
+      "2004": {
+        "models": {
+          "global": {
+            "brier": 0.039717300695550954,
+            "brier_skill_vs_global": 0,
+            "brier_skill_vs_recent": 0.05415631431587142,
+            "log_loss": 0.2222523620867237,
+            "mean_probability": 0.19928498525030436
+          },
+          "joint": {
+            "brier": 0.01696901875974235,
+            "brier_skill_vs_global": 0.5727549842871577,
+            "brier_skill_vs_recent": 0.5958929996479918,
+            "log_loss": 0.13945399354373036,
+            "mean_probability": 0.1301497425763288
+          },
+          "momentum": {
+            "brier": 0.014806306500601574,
+            "brier_skill_vs_global": 0.627207633920093,
+            "brier_skill_vs_recent": 0.6473966944720739,
+            "log_loss": 0.12974098897469713,
+            "mean_probability": 0.12167644978249519
+          },
+          "recent": {
+            "brier": 0.04199140016124698,
+            "brier_skill_vs_global": -0.05725715055834013,
+            "brier_skill_vs_recent": 0,
+            "log_loss": 0.22931006622987374,
+            "mean_probability": 0.20491803278688525
+          },
+          "slowing": {
+            "brier": 0.02906680692724807,
+            "brier_skill_vs_global": 0.2681575429796499,
+            "brier_skill_vs_recent": 0.3077914331117436,
+            "log_loss": 0.17870630846777558,
+            "mean_probability": 0.16184307910844778
+          }
+        },
+        "n": 12,
+        "positives": 0
+      },
+      "2005": {
+        "models": {
+          "global": {
+            "brier": 0.037497943566309005,
+            "brier_skill_vs_global": 0,
+            "brier_skill_vs_recent": 0.10700897273449084,
+            "log_loss": 0.21522370724520976,
+            "mean_probability": 0.19363742374420137
+          },
+          "joint": {
+            "brier": 0.01511864831905714,
+            "brier_skill_vs_global": 0.5968139348142579,
+            "brier_skill_vs_recent": 0.6399584614706457,
+            "log_loss": 0.13111937229705706,
+            "mean_probability": 0.12287537174730091
+          },
+          "momentum": {
+            "brier": 0.013867603770780251,
+            "brier_skill_vs_global": 0.6301769523371954,
+            "brier_skill_vs_recent": 0.6697513367611307,
+            "log_loss": 0.1252868593033611,
+            "mean_probability": 0.11775550853286725
+          },
+          "recent": {
+            "brier": 0.04199140016124698,
+            "brier_skill_vs_global": -0.11983208057775285,
+            "brier_skill_vs_recent": 0,
+            "log_loss": 0.22931006622987374,
+            "mean_probability": 0.20491803278688525
+          },
+          "slowing": {
+            "brier": 0.0392836062336216,
+            "brier_skill_vs_global": -0.047620282540426384,
+            "brier_skill_vs_recent": 0.06448448771004178,
+            "log_loss": 0.21128626699850886,
+            "mean_probability": 0.1880363373450984
+          }
+        },
+        "n": 12,
+        "positives": 0
+      },
+      "2006": {
+        "models": {
+          "global": {
+            "brier": 0.03545955294685871,
+            "brier_skill_vs_global": 0,
+            "brier_skill_vs_recent": 0.155552022302328,
+            "log_loss": 0.20862757849124836,
+            "mean_probability": 0.18830115447241313
+          },
+          "joint": {
+            "brier": 0.01439904705656641,
+            "brier_skill_vs_global": 0.593930383777103,
+            "brier_skill_vs_recent": 0.657095333776105,
+            "log_loss": 0.12775869648290503,
+            "mean_probability": 0.11992454685669872
+          },
+          "momentum": {
+            "brier": 0.01299748114865405,
+            "brier_skill_vs_global": 0.6334561473989064,
+            "brier_skill_vs_recent": 0.6904727849334931,
+            "log_loss": 0.12104094695643529,
+            "mean_probability": 0.11400170335229544
+          },
+          "recent": {
+            "brier": 0.04199140016124698,
+            "brier_skill_vs_global": -0.18420557146270822,
+            "brier_skill_vs_recent": 0,
+            "log_loss": 0.22931006622987374,
+            "mean_probability": 0.20491803278688525
+          },
+          "slowing": {
+            "brier": 0.03378076142787776,
+            "brier_skill_vs_global": 0.04734384332190711,
+            "brier_skill_vs_recent": 0.19553143505194792,
+            "log_loss": 0.19313362702156114,
+            "mean_probability": 0.17332488169780022
+          }
+        },
+        "n": 12,
+        "positives": 0
+      },
+      "2007": {
+        "models": {
+          "global": {
+            "brier": 0.08674706600389431,
+            "brier_skill_vs_global": 0,
+            "brier_skill_vs_recent": 0.048531075606512264,
+            "log_loss": 0.32821534311947265,
+            "mean_probability": 0.18325112871335555
+          },
+          "joint": {
+            "brier": 0.0777546093940172,
+            "brier_skill_vs_global": 0.10366294820246047,
+            "brier_skill_vs_recent": 0.14716314943216524,
+            "log_loss": 0.2940472389460375,
+            "mean_probability": 0.11218958584774615
+          },
+          "momentum": {
+            "brier": 0.07738525830200467,
+            "brier_skill_vs_global": 0.10792074168213783,
+            "brier_skill_vs_recent": 0.15121430761456345,
+            "log_loss": 0.2922176981733653,
+            "mean_probability": 0.11047985020216462
+          },
+          "recent": {
+            "brier": 0.09117172803009944,
+            "brier_skill_vs_global": -0.05100647468591624,
+            "brier_skill_vs_recent": 0,
+            "log_loss": 0.3422963290328056,
+            "mean_probability": 0.20491803278688525
+          },
+          "slowing": {
+            "brier": 0.0978339210931452,
+            "brier_skill_vs_global": -0.12780668672705509,
+            "brier_skill_vs_recent": -0.07307301514397424,
+            "log_loss": 0.35963719356784457,
+            "mean_probability": 0.22958092956159024
+          }
+        },
+        "n": 12,
+        "positives": 1
+      },
+      "2008": {
+        "models": {
+          "global": {
+            "brier": 0.6643308841629851,
+            "brier_skill_vs_global": 0,
+            "brier_skill_vs_recent": -0.11803492535977722,
+            "log_loss": 1.6880087271167543,
+            "mean_probability": 0.18494918309830813
+          },
+          "joint": {
+            "brier": 0.3768673972554872,
+            "brier_skill_vs_global": 0.4327113096204819,
+            "brier_skill_vs_recent": 0.3657514313940896,
+            "log_loss": 1.057192744957618,
+            "mean_probability": 0.411795236781545
+          },
+          "momentum": {
+            "brier": 0.4100675968069593,
+            "brier_skill_vs_global": 0.38273591280703667,
+            "brier_skill_vs_recent": 0.3098771923479441,
+            "log_loss": 1.1231174230944057,
+            "mean_probability": 0.37908113400426097
+          },
+          "recent": {
+            "brier": 0.5941951088417092,
+            "brier_skill_vs_global": 0.10557355828736237,
+            "brier_skill_vs_recent": 0,
+            "log_loss": 1.47682395356044,
+            "mean_probability": 0.22950819672131148
+          },
+          "slowing": {
+            "brier": 0.5728874402206127,
+            "brier_skill_vs_global": 0.1376474376282918,
+            "brier_skill_vs_recent": 0.035859717294934534,
+            "log_loss": 1.4147374313114953,
+            "mean_probability": 0.24316309943092226
+          }
+        },
+        "n": 12,
+        "positives": 12
+      },
+      "2009": {
+        "models": {
+          "global": {
+            "brier": 0.6326579731374309,
+            "brier_skill_vs_global": 0,
+            "brier_skill_vs_recent": -0.38108698900156757,
+            "log_loss": 1.5869898603605221,
+            "mean_probability": 0.20462332311111966
+          },
+          "joint": {
+            "brier": 0.33426308309541336,
+            "brier_skill_vs_global": 0.4716527771905561,
+            "brier_skill_vs_recent": 0.27030652490276474,
+            "log_loss": 0.8823455257018996,
+            "mean_probability": 0.4400389908769761
+          },
+          "momentum": {
+            "brier": 0.22140677471265754,
+            "brier_skill_vs_global": 0.6500371699819519,
+            "brier_skill_vs_recent": 0.5166708888279066,
+            "log_loss": 0.6358074949617519,
+            "mean_probability": 0.5298843546692837
+          },
+          "recent": {
+            "brier": 0.45808698378572066,
+            "brier_skill_vs_global": 0.2759326472817384,
+            "brier_skill_vs_recent": 0,
+            "log_loss": 1.1315654929377816,
+            "mean_probability": 0.3237704918032787
+          },
+          "slowing": {
+            "brier": 0.6213612538291768,
+            "brier_skill_vs_global": 0.017855966079479257,
+            "brier_skill_vs_recent": -0.35642634657314565,
+            "log_loss": 1.5968815872312652,
+            "mean_probability": 0.21474025624502477
+          }
+        },
+        "n": 12,
+        "positives": 12
+      },
+      "2010": {
+        "models": {
+          "global": {
+            "brier": 0.1413408653154662,
+            "brier_skill_vs_global": 0,
+            "brier_skill_vs_recent": 0.26825098489043775,
+            "log_loss": 0.4582564961616071,
+            "mean_probability": 0.22008613455452955
+          },
+          "joint": {
+            "brier": 0.2320838422140816,
+            "brier_skill_vs_global": -0.6420151503677392,
+            "brier_skill_vs_recent": -0.20154296907657288,
+            "log_loss": 0.6763753614243502,
+            "mean_probability": 0.2882822245989882
+          },
+          "momentum": {
+            "brier": 0.2955387934749149,
+            "brier_skill_vs_global": -1.090964936540371,
+            "brier_skill_vs_recent": -0.5300615329420448,
+            "log_loss": 0.8118610110513323,
+            "mean_probability": 0.35070230510169664
+          },
+          "recent": {
+            "brier": 0.19315484188838125,
+            "brier_skill_vs_global": -0.3665887884389889,
+            "brier_skill_vs_recent": 0,
+            "log_loss": 0.577954172137166,
+            "mean_probability": 0.40368852459016397
+          },
+          "slowing": {
+            "brier": 0.15444129398871725,
+            "brier_skill_vs_global": -0.09268677281698756,
+            "brier_skill_vs_recent": 0.20042753016792336,
+            "log_loss": 0.49363937407590514,
+            "mean_probability": 0.1895899339538595
+          }
+        },
+        "n": 12,
+        "positives": 2
+      },
+      "2011": {
+        "models": {
+          "global": {
+            "brier": 0.048398167695518836,
+            "brier_skill_vs_global": 0,
+            "brier_skill_vs_recent": 0.7093082713198633,
+            "log_loss": 0.24845110582252516,
+            "mean_probability": 0.21999049631579806
+          },
+          "joint": {
+            "brier": 0.021543536404246912,
+            "brier_skill_vs_global": 0.554868759912958,
+            "brier_skill_vs_recent": 0.8706040303295648,
+            "log_loss": 0.15871117100436893,
+            "mean_probability": 0.14675310802404537
+          },
+          "momentum": {
+            "brier": 0.017223342170404353,
+            "brier_skill_vs_global": 0.6441323506551044,
+            "brier_skill_vs_recent": 0.8965522178305956,
+            "log_loss": 0.14067462692846558,
+            "mean_probability": 0.13122634021466786
+          },
+          "recent": {
+            "brier": 0.16649310221266686,
+            "brier_skill_vs_global": -2.4400703609298495,
+            "brier_skill_vs_recent": 0,
+            "log_loss": 0.5241734408598845,
+            "mean_probability": 0.4077868852459017
+          },
+          "slowing": {
+            "brier": 0.04120091666967133,
+            "brier_skill_vs_global": 0.1487091633535932,
+            "brier_skill_vs_recent": 0.752536795085696,
+            "log_loss": 0.21869900539418452,
+            "mean_probability": 0.19411795630324113
+          }
+        },
+        "n": 12,
+        "positives": 0
+      },
+      "2012": {
+        "models": {
+          "global": {
+            "brier": 0.04613613284326908,
+            "brier_skill_vs_global": 0,
+            "brier_skill_vs_recent": 0.5794916097739027,
+            "log_loss": 0.24180360059604242,
+            "mean_probability": 0.2147882633517851
+          },
+          "joint": {
+            "brier": 0.01808938801863744,
+            "brier_skill_vs_global": 0.6079127810714082,
+            "brier_skill_vs_recent": 0.8351240347401104,
+            "log_loss": 0.14442181381920774,
+            "mean_probability": 0.13447385793421865
+          },
+          "momentum": {
+            "brier": 0.015190423390539698,
+            "brier_skill_vs_global": 0.6707477966967085,
+            "brier_skill_vs_recent": 0.8615466860105372,
+            "log_loss": 0.1315143609718212,
+            "mean_probability": 0.12323067785196724
+          },
+          "recent": {
+            "brier": 0.1097151303413061,
+            "brier_skill_vs_global": -1.3780738345371035,
+            "brier_skill_vs_recent": 0,
+            "log_loss": 0.4018475664304202,
+            "mean_probability": 0.33060109289617484
+          },
+          "slowing": {
+            "brier": 0.047179407289351744,
+            "brier_skill_vs_global": -0.022612958256098548,
+            "brier_skill_vs_recent": 0.5699826710993807,
+            "log_loss": 0.23460021514249843,
+            "mean_probability": 0.2060827611361623
+          }
+        },
+        "n": 12,
+        "positives": 0
+      },
+      "2013": {
+        "models": {
+          "global": {
+            "brier": 0.044029061174326804,
+            "brier_skill_vs_global": 0,
+            "brier_skill_vs_recent": 0.3891134499942389,
+            "log_loss": 0.23550416419192324,
+            "mean_probability": 0.20982639714359022
+          },
+          "joint": {
+            "brier": 0.015489594392469682,
+            "brier_skill_vs_global": 0.6481961236661204,
+            "brier_skill_vs_recent": 0.7850877437077429,
+            "log_loss": 0.1328605548820961,
+            "mean_probability": 0.12440546156319997
+          },
+          "momentum": {
+            "brier": 0.01353279640013451,
+            "brier_skill_vs_global": 0.6926394513261747,
+            "brier_skill_vs_recent": 0.812237574812769,
+            "log_loss": 0.12364714414067779,
+            "mean_probability": 0.11630504036143464
+          },
+          "recent": {
+            "brier": 0.07207403923676431,
+            "brier_skill_vs_global": -0.6369651615190568,
+            "brier_skill_vs_recent": 0,
+            "log_loss": 0.3114090892297993,
+            "mean_probability": 0.26707650273224043
+          },
+          "slowing": {
+            "brier": 0.048176766788734865,
+            "brier_skill_vs_global": -0.09420381683783385,
+            "brier_skill_vs_recent": 0.3315656053288001,
+            "log_loss": 0.2371186719183617,
+            "mean_probability": 0.20799266143722994
+          }
+        },
+        "n": 12,
+        "positives": 0
+      },
+      "2014": {
+        "models": {
+          "global": {
+            "brier": 0.04206311413695698,
+            "brier_skill_vs_global": 0,
+            "brier_skill_vs_recent": 0.20144465457338312,
+            "log_loss": 0.22952603900426247,
+            "mean_probability": 0.20508861412447185
+          },
+          "joint": {
+            "brier": 0.013717471551847382,
+            "brier_skill_vs_global": 0.6738835953233642,
+            "brier_skill_vs_recent": 0.7395780018141627,
+            "log_loss": 0.12456130614032997,
+            "mean_probability": 0.11711498756861173
+          },
+          "momentum": {
+            "brier": 0.012351992933962094,
+            "brier_skill_vs_global": 0.7063462088483473,
+            "brier_skill_vs_recent": 0.7655011953710564,
+            "log_loss": 0.11781171160802993,
+            "mean_probability": 0.11113618325406853
+          },
+          "recent": {
+            "brier": 0.05267401236226821,
+            "brier_skill_vs_global": -0.2522613563694376,
+            "brier_skill_vs_recent": 0,
+            "log_loss": 0.26072626246325264,
+            "mean_probability": 0.22950819672131148
+          },
+          "slowing": {
+            "brier": 0.035868139341140325,
+            "brier_skill_vs_global": 0.14727808254153252,
+            "brier_skill_vs_recent": 0.31905435465110643,
+            "log_loss": 0.19856020449715017,
+            "mean_probability": 0.17727825018171836
+          }
+        },
+        "n": 12,
+        "positives": 0
+      },
+      "2015": {
+        "models": {
+          "global": {
+            "brier": 0.04022596421063027,
+            "brier_skill_vs_global": 0,
+            "brier_skill_vs_recent": 0.23632238353186097,
+            "log_loss": 0.22384515258576443,
+            "mean_probability": 0.20056006913861424
+          },
+          "joint": {
+            "brier": 0.013318232632250649,
+            "brier_skill_vs_global": 0.668914520917037,
+            "brier_skill_vs_recent": 0.7471574304867109,
+            "log_loss": 0.12262195197401825,
+            "mean_probability": 0.11540158001769063
+          },
+          "momentum": {
+            "brier": 0.011712408303746253,
+            "brier_skill_vs_global": 0.708834616308561,
+            "brier_skill_vs_recent": 0.7776435137844908,
+            "log_loss": 0.1145371292605954,
+            "mean_probability": 0.10822079937271055
+          },
+          "recent": {
+            "brier": 0.05267401236226821,
+            "brier_skill_vs_global": -0.3094530708190797,
+            "brier_skill_vs_recent": 0,
+            "log_loss": 0.26072626246325264,
+            "mean_probability": 0.22950819672131148
+          },
+          "slowing": {
+            "brier": 0.05738185356174775,
+            "brier_skill_vs_global": -0.4264879584063219,
+            "brier_skill_vs_recent": -0.08937692399624164,
+            "log_loss": 0.26676932638572465,
+            "mean_probability": 0.23194573702171414
+          }
+        },
+        "n": 12,
+        "positives": 0
+      },
+      "2016": {
+        "models": {
+          "global": {
+            "brier": 0.03850660114995664,
+            "brier_skill_vs_global": 0,
+            "brier_skill_vs_recent": 0.26896396490311913,
+            "log_loss": 0.21843978779837125,
+            "mean_probability": 0.1962272000390968
+          },
+          "joint": {
+            "brier": 0.012430132413729438,
+            "brier_skill_vs_global": 0.6771947655072789,
+            "brier_skill_vs_recent": 0.7640177412679223,
+            "log_loss": 0.11820830662635799,
+            "mean_probability": 0.11148884086617034
+          },
+          "momentum": {
+            "brier": 0.011121246410390263,
+            "brier_skill_vs_global": 0.7111859764750288,
+            "brier_skill_vs_recent": 0.7888665413619277,
+            "log_loss": 0.11143985254426575,
+            "mean_probability": 0.10545446951872933
+          },
+          "recent": {
+            "brier": 0.05267401236226821,
+            "brier_skill_vs_global": -0.36792162354551317,
+            "brier_skill_vs_recent": 0,
+            "log_loss": 0.26072626246325264,
+            "mean_probability": 0.22950819672131148
+          },
+          "slowing": {
+            "brier": 0.045793286497361356,
+            "brier_skill_vs_global": -0.1892321090357496,
+            "brier_skill_vs_recent": 0.13062847420060408,
+            "log_loss": 0.2309157356719992,
+            "mean_probability": 0.20348588306253493
+          }
+        },
+        "n": 12,
+        "positives": 0
+      },
+      "2017": {
+        "models": {
+          "global": {
+            "brier": 0.03689516660782361,
+            "brier_skill_vs_global": 0,
+            "brier_skill_vs_recent": 0.2995565563892263,
+            "log_loss": 0.2132903005918976,
+            "mean_probability": 0.19207759200753238
+          },
+          "joint": {
+            "brier": 0.01176608834947863,
+            "brier_skill_vs_global": 0.6810940447960023,
+            "brier_skill_vs_recent": 0.7766244145489287,
+            "log_loss": 0.11481002319499384,
+            "mean_probability": 0.10846351825688326
+          },
+          "momentum": {
+            "brier": 0.010573739485529983,
+            "brier_skill_vs_global": 0.7134112552485987,
+            "brier_skill_vs_recent": 0.7992607927262394,
+            "log_loss": 0.10850584591202533,
+            "mean_probability": 0.10282604708318709
+          },
+          "recent": {
+            "brier": 0.05267401236226821,
+            "brier_skill_vs_global": -0.42766701454869427,
+            "brier_skill_vs_recent": 0,
+            "log_loss": 0.26072626246325264,
+            "mean_probability": 0.22950819672131148
+          },
+          "slowing": {
+            "brier": 0.05203881127467478,
+            "brier_skill_vs_global": -0.4104506378252799,
+            "brier_skill_vs_recent": 0.012059098198648699,
+            "log_loss": 0.25224471298285855,
+            "mean_probability": 0.2209974487576416
+          }
+        },
+        "n": 12,
+        "positives": 0
+      },
+      "2018": {
+        "models": {
+          "global": {
+            "brier": 0.0353828124846272,
+            "brier_skill_vs_global": 0,
+            "brier_skill_vs_recent": 0.16802878195704385,
+            "log_loss": 0.20837887754964138,
+            "mean_probability": 0.18809985873579038
+          },
+          "joint": {
+            "brier": 0.010994673692188444,
+            "brier_skill_vs_global": 0.6892651284584765,
+            "brier_skill_vs_recent": 0.7414775304351773,
+            "log_loss": 0.11072265326437503,
+            "mean_probability": 0.10480737944095293
+          },
+          "momentum": {
+            "brier": 0.009831449304309485,
+            "brier_skill_vs_global": 0.7221405362114455,
+            "brier_skill_vs_recent": 0.7688289234670737,
+            "log_loss": 0.10440432057751681,
+            "mean_probability": 0.09913720159633417
+          },
+          "recent": {
+            "brier": 0.042528890083310934,
+            "brier_skill_vs_global": -0.20196465732588376,
+            "brier_skill_vs_recent": 0,
+            "log_loss": 0.22973220843570996,
+            "mean_probability": 0.20491803278688525
+          },
+          "slowing": {
+            "brier": 0.02582872991153315,
+            "brier_skill_vs_global": 0.27002043936572373,
+            "brier_skill_vs_recent": 0.39267801579263917,
+            "log_loss": 0.1659193966585696,
+            "mean_probability": 0.15100767324518227
+          }
+        },
+        "n": 12,
+        "positives": 0
+      },
+      "2019": {
+        "models": {
+          "global": {
+            "brier": 0.033961579191545625,
+            "brier_skill_vs_global": 0,
+            "brier_skill_vs_recent": -1.603351818130292,
+            "log_loss": 0.20368932679310126,
+            "mean_probability": 0.18428353807448575
+          },
+          "joint": {
+            "brier": 0.008584993409327694,
+            "brier_skill_vs_global": 0.7472145402630501,
+            "brier_skill_vs_recent": 0.3419105137969096,
+            "log_loss": 0.09717138580725193,
+            "mean_probability": 0.09259318364411108
+          },
+          "momentum": {
+            "brier": 0.008524976335343614,
+            "brier_skill_vs_global": 0.7489817453051236,
+            "brier_skill_vs_recent": 0.3465111702562008,
+            "log_loss": 0.09685439857918167,
+            "mean_probability": 0.09230969649122552
+          },
+          "recent": {
+            "brier": 0.013045328316760729,
+            "brier_skill_vs_global": 0.6158798080859496,
+            "brier_skill_vs_recent": 0,
+            "log_loss": 0.11777746298637744,
+            "mean_probability": 0.11065573770491803
+          },
+          "slowing": {
+            "brier": 0.044893297280570926,
+            "brier_skill_vs_global": -0.32188485780857445,
+            "brier_skill_vs_recent": -2.4413313479348546,
+            "log_loss": 0.23115975697703373,
+            "mean_probability": 0.2045671450071559
+          }
+        },
+        "n": 12,
+        "positives": 0
+      },
+      "2020": {
+        "models": {
+          "global": {
+            "brier": 0.24584877967886168,
+            "brier_skill_vs_global": 0,
+            "brier_skill_vs_recent": 0.19487781512528413,
+            "log_loss": 0.7042624634177007,
+            "mean_probability": 0.1836411541775951
+          },
+          "joint": {
+            "brier": 0.3728703806189552,
+            "brier_skill_vs_global": -0.5166655742851953,
+            "brier_skill_vs_recent": -0.22110110089276214,
+            "log_loss": 1.0948110170779575,
+            "mean_probability": 0.23827751612455952
+          },
+          "momentum": {
+            "brier": 0.36090350139098576,
+            "brier_skill_vs_global": -0.4679898019522959,
+            "brier_skill_vs_recent": -0.18191115672163383,
+            "log_loss": 1.0695462662615325,
+            "mean_probability": 0.22467396092515482
+          },
+          "recent": {
+            "brier": 0.3053558631192332,
+            "brier_skill_vs_global": -0.24204750382776852,
+            "brier_skill_vs_recent": 0,
+            "log_loss": 1.070304168237482,
+            "mean_probability": 0.04439890710382514
+          },
+          "slowing": {
+            "brier": 0.2900501312131175,
+            "brier_skill_vs_global": -0.17979081121327334,
+            "brier_skill_vs_recent": 0.05012424438085605,
+            "log_loss": 0.8859457703762526,
+            "mean_probability": 0.14770112988260317
+          }
+        },
+        "n": 12,
+        "positives": 4
+      },
+      "2021": {
+        "models": {
+          "global": {
+            "brier": 0.03370868086028433,
+            "brier_skill_vs_global": 0,
+            "brier_skill_vs_recent": -19.06880023697888,
+            "log_loss": 0.20284717519331466,
+            "mean_probability": 0.18359635205190714
+          },
+          "joint": {
+            "brier": 0.008783696164633878,
+            "brier_skill_vs_global": 0.7394233194398641,
+            "brier_skill_vs_recent": -4.229461348576426,
+            "log_loss": 0.09810545658729215,
+            "mean_probability": 0.09341521952294789
+          },
+          "momentum": {
+            "brier": 0.008689850446075354,
+            "brier_skill_vs_global": 0.7422073417202818,
+            "brier_skill_vs_recent": -4.173589361575424,
+            "log_loss": 0.09785272824546394,
+            "mean_probability": 0.09321735585466812
+          },
+          "recent": {
+            "brier": 0.001679656006449879,
+            "brier_skill_vs_global": 0.9501714109367936,
+            "brier_skill_vs_recent": 0,
+            "log_loss": 0.04184710993550043,
+            "mean_probability": 0.040983606557377046
+          },
+          "slowing": {
+            "brier": 0.025047111349346545,
+            "brier_skill_vs_global": 0.25695367750634435,
+            "brier_skill_vs_recent": -13.91204821294696,
+            "log_loss": 0.16359872730902136,
+            "mean_probability": 0.1492349553715384
+          }
+        },
+        "n": 12,
+        "positives": 0
+      },
+      "2022": {
+        "models": {
+          "global": {
+            "brier": 0.03243163614548493,
+            "brier_skill_vs_global": 0,
+            "brier_skill_vs_recent": -18.30849889557591,
+            "log_loss": 0.19855549307994427,
+            "mean_probability": 0.18008513151309694
+          },
+          "joint": {
+            "brier": 0.007052740313126218,
+            "brier_skill_vs_global": 0.7825351677760455,
+            "brier_skill_vs_recent": -3.1989194728228254,
+            "log_loss": 0.08752517996159892,
+            "mean_probability": 0.08378627654231467
+          },
+          "momentum": {
+            "brier": 0.00830612233172049,
+            "brier_skill_vs_global": 0.7438882733371793,
+            "brier_skill_vs_recent": -3.9451329914131117,
+            "log_loss": 0.09556007394705542,
+            "mean_probability": 0.09113605052716262
+          },
+          "recent": {
+            "brier": 0.001679656006449879,
+            "brier_skill_vs_global": 0.9482093348940177,
+            "brier_skill_vs_recent": 0,
+            "log_loss": 0.04184710993550043,
+            "mean_probability": 0.040983606557377046
+          },
+          "slowing": {
+            "brier": 0.042553945102507956,
+            "brier_skill_vs_global": -0.3121121892098013,
+            "brier_skill_vs_recent": -24.334916756229138,
+            "log_loss": 0.2270345264162773,
+            "mean_probability": 0.20209568042501755
+          }
+        },
+        "n": 12,
+        "positives": 0
+      },
+      "2023": {
+        "models": {
+          "global": {
+            "brier": 0.031225813075739007,
+            "brier_skill_vs_global": 0,
+            "brier_skill_vs_recent": -17.590600072771977,
+            "log_loss": 0.19444221495663697,
+            "mean_probability": 0.17670569643612585
+          },
+          "joint": {
+            "brier": 0.006145108130109809,
+            "brier_skill_vs_global": 0.8032042235311954,
+            "brier_skill_vs_recent": -2.6585515763421763,
+            "log_loss": 0.0816280465502222,
+            "mean_probability": 0.07838480223098086
+          },
+          "momentum": {
+            "brier": 0.007947262258203008,
+            "brier_skill_vs_global": 0.7454906221680531,
+            "brier_skill_vs_recent": -3.731482058043743,
+            "log_loss": 0.09337247315682719,
+            "mean_probability": 0.08914565944298929
+          },
+          "recent": {
+            "brier": 0.001679656006449879,
+            "brier_skill_vs_global": 0.9462093748407502,
+            "brier_skill_vs_recent": 0,
+            "log_loss": 0.04184710993550043,
+            "mean_probability": 0.040983606557377046
+          },
+          "slowing": {
+            "brier": 0.046117028946433096,
+            "brier_skill_vs_global": -0.4768880103962405,
+            "brier_skill_vs_recent": -26.45623435354841,
+            "log_loss": 0.2417430255979686,
+            "mean_probability": 0.21473953493432596
+          }
+        },
+        "n": 12,
+        "positives": 0
+      },
+      "2024": {
+        "models": {
+          "global": {
+            "brier": 0.030086012205357834,
+            "brier_skill_vs_global": 0,
+            "brier_skill_vs_recent": -16.912008226581843,
+            "log_loss": 0.19049640990462777,
+            "mean_probability": 0.17345076389720845
+          },
+          "joint": {
+            "brier": 0.006826543088462815,
+            "brier_skill_vs_global": 0.7730991052630392,
+            "brier_skill_vs_recent": -3.0642506931472218,
+            "log_loss": 0.08569172380318348,
+            "mean_probability": 0.08207330828957915
+          },
+          "momentum": {
+            "brier": 0.0076111668522258055,
+            "brier_skill_vs_global": 0.7470197512294308,
+            "brier_skill_vs_recent": -3.531384297141156,
+            "log_loss": 0.09128286180133251,
+            "mean_probability": 0.08724035281703674
+          },
+          "recent": {
+            "brier": 0.001679656006449879,
+            "brier_skill_vs_global": 0.9441715307769915,
+            "brier_skill_vs_recent": 0,
+            "log_loss": 0.04184710993550043,
+            "mean_probability": 0.040983606557377046
+          },
+          "slowing": {
+            "brier": 0.032894136807554306,
+            "brier_skill_vs_global": -0.093336550654473,
+            "brier_skill_vs_recent": -18.583853289745534,
+            "log_loss": 0.19414085808239798,
+            "mean_probability": 0.1751480466174036
+          }
+        },
+        "n": 12,
+        "positives": 0
+      }
+    }
+  },
+  "source_sha256": "2c12e798f5665982d7eccdb180aee3d73b77f95e1d4c642abc542ea35898b519",
+  "status": "RETROSPECTIVE_REALTIME_VINTAGE_RECONSTRUCTION_NOT_PROSPECTIVE",
+  "structure": {
+    "first_vintage": "1964-12",
+    "header_row": 1,
+    "last_vintage": "2026-11",
+    "selected_columns": 664,
+    "vintage_columns": 744
+  }
+}
