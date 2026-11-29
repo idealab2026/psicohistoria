@@ -223,7 +223,7 @@ REPOSITORY |= {"docs/fin01-publication-lag-protocol.md", "scripts/experiment_fin
 # FIN-01 source-separated revision research; no raw observations.
 REPOSITORY |= {"docs/fin01-vintage-extension-protocol.md", "scripts/experiment_fin01_vintage_extension.py", "scripts/test_experiment_fin01_vintage_extension.py"}
 # FIN-MAC-01 matched incremental information research only.
-REPOSITORY |= {"docs/fin-mac-employment-bridge-protocol.md", "scripts/experiment_fin_mac_employment_bridge.py", "scripts/test_experiment_fin_mac_employment_bridge.py", ".github/workflows/fin-mac-employment-bridge.yml"}
+REPOSITORY |= {"data/fin-mac-employment-bridge.json", "docs/fin-mac-employment-bridge-protocol.md", "scripts/experiment_fin_mac_employment_bridge.py", "scripts/test_experiment_fin_mac_employment_bridge.py", ".github/workflows/fin-mac-employment-bridge.yml"}
 # MAC-01A real-time employment vintage research, no raw source observations.
 REPOSITORY |= {"data/mac01-realtime-employment.json", "data/mac01-source-census.json", "docs/mac01-realtime-employment-protocol.md", "scripts/experiment_mac01_realtime_employment.py", "scripts/test_experiment_mac01_realtime_employment.py", ".github/workflows/mac01-realtime-employment.yml"}
 # FIN-01 paired uncertainty, aggregate-only replay.
