@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """FIN-MAC-01 matched incremental employment information test."""
-import hashlib,json,math
+import hashlib,json,math,sys
 from pathlib import Path
 from experiment_fin01_monthly_downside import retrieve,parse,month_index,label
 from experiment_fin01_publication_lag import features as price_features,lag_predict
@@ -76,5 +76,8 @@ def run():
 
 if __name__=="__main__":
     print("FIN_MAC01_BEGIN",flush=True)
-    print(json.dumps(run(),sort_keys=True,indent=2,allow_nan=False))
+    report=run()
+    if "--check" in sys.argv and report!=json.loads((ROOT/"data/fin-mac-employment-bridge.json").read_text()):
+        raise ValueError("Frozen bridge report changed")
+    print(json.dumps(report,sort_keys=True,indent=2,allow_nan=False))
     print("FIN_MAC01_END",flush=True)
