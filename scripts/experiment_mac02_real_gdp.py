@@ -31,7 +31,7 @@ def observation(x):
     if not m:raise ValueError("Unrecognized quarterly observation date")
     return quarter(int(m[1]),int(m[2]))
 
-def parse_gdp(book):
+def parse_gdp(book,required=None):
     found=[]
     for ws in book.worksheets:
         for i,row in enumerate(ws.iter_rows(min_row=1,max_row=10,values_only=True),1):
@@ -41,7 +41,7 @@ def parse_gdp(book):
     ws,header,cols=found[0]
     if len(set(cols.values()))!=len(cols):raise ValueError("Duplicate vintage")
     first,last=end_vintage(quarter(1969,4)),end_vintage(quarter(2025,1))
-    required=set(range(first,last+1,3))
+    if required is None:required=set(range(first,last+1,3))
     if not required<=set(cols.values()):raise ValueError("Missing required quarter-end vintage")
     selected={j:v for j,v in cols.items() if v in required}
     panel={v:{} for v in selected.values()}
