@@ -1,0 +1,1611 @@
+{
+  "feature_lag_months": 3,
+  "lag2_reproduced": true,
+  "modified_forecasts": 0,
+  "new_forecasts": 0,
+  "results": {
+    "mean_observed_monthly_volatility": 0.044597444818498,
+    "models": {
+      "ewma94": {
+        "mae_skill_vs_trailing12": -0.027392050980869387,
+        "mean_predicted_monthly_volatility": 0.049703786445495765,
+        "qlike": 0.5604134042945904,
+        "qlike_skill_vs_trailing12": 0.011795504972818449,
+        "volatility_mae": 0.018949811095368668
+      },
+      "global": {
+        "mae_skill_vs_trailing12": 0.07197169634729106,
+        "mean_predicted_monthly_volatility": 0.039812346788527464,
+        "qlike": 0.7417726438300907,
+        "qlike_skill_vs_trailing12": -0.30800415426139005,
+        "volatility_mae": 0.01711708887428576
+      },
+      "har_proxy": {
+        "mae_skill_vs_trailing12": 0.06513396269874983,
+        "mean_predicted_monthly_volatility": 0.046887648259747054,
+        "qlike": 0.6445487560900429,
+        "qlike_skill_vs_trailing12": -0.13656449533733483,
+        "volatility_mae": 0.017243207974425377
+      },
+      "last_month": {
+        "mae_skill_vs_trailing12": 0.03500587574143488,
+        "mean_predicted_monthly_volatility": 0.04460284316242637,
+        "qlike": 0.9668462742968355,
+        "qlike_skill_vs_trailing12": -0.7048875471903822,
+        "volatility_mae": 0.01779890777369956
+      },
+      "trailing12": {
+        "mae_skill_vs_trailing12": 0,
+        "mean_predicted_monthly_volatility": 0.04771630142742207,
+        "qlike": 0.5671026666187909,
+        "qlike_skill_vs_trailing12": 0,
+        "volatility_mae": 0.01844457632047761
+      }
+    },
+    "n": 420,
+    "periods": {
+      "1990-2004": {
+        "mean_observed_monthly_volatility": 0.04210651817997194,
+        "models": {
+          "ewma94": {
+            "mae_skill_vs_trailing12": -0.06366259469978552,
+            "mean_predicted_monthly_volatility": 0.044621346118217275,
+            "qlike": 0.2940338934327583,
+            "qlike_skill_vs_trailing12": -0.13462253949304204,
+            "volatility_mae": 0.013385259573710537
+          },
+          "global": {
+            "mae_skill_vs_trailing12": -0.168098410054226,
+            "mean_predicted_monthly_volatility": 0.0365399378701046,
+            "qlike": 0.535094697252148,
+            "qlike_skill_vs_trailing12": -1.0648317007860024,
+            "volatility_mae": 0.014699492587334414
+          },
+          "har_proxy": {
+            "mae_skill_vs_trailing12": -0.002439535638480761,
+            "mean_predicted_monthly_volatility": 0.04355539563909777,
+            "qlike": 0.27482130324993437,
+            "qlike_skill_vs_trailing12": -0.06048469909315646,
+            "volatility_mae": 0.012614821145664215
+          },
+          "last_month": {
+            "mae_skill_vs_trailing12": -0.09079697908212547,
+            "mean_predicted_monthly_volatility": 0.042257536814268824,
+            "qlike": 0.38969547797603166,
+            "qlike_skill_vs_trailing12": -0.5037629427276737,
+            "volatility_mae": 0.01372672196990674
+          },
+          "trailing12": {
+            "mae_skill_vs_trailing12": 0,
+            "mean_predicted_monthly_volatility": 0.04393422848194792,
+            "qlike": 0.2591468820671718,
+            "qlike_skill_vs_trailing12": 0,
+            "volatility_mae": 0.012584121732219487
+          }
+        },
+        "n": 180
+      },
+      "2005-2014": {
+        "mean_observed_monthly_volatility": 0.04860269061997697,
+        "models": {
+          "ewma94": {
+            "mae_skill_vs_trailing12": -0.10906497286479078,
+            "mean_predicted_monthly_volatility": 0.056802934228557346,
+            "qlike": 0.7263663806938224,
+            "qlike_skill_vs_trailing12": -0.19662934375476615,
+            "volatility_mae": 0.025546835911040875
+          },
+          "global": {
+            "mae_skill_vs_trailing12": 0.13210524153083958,
+            "mean_predicted_monthly_volatility": 0.04118834892428253,
+            "qlike": 1.088666646626326,
+            "qlike_skill_vs_trailing12": -0.7934894697023274,
+            "volatility_mae": 0.019991583473592527
+          },
+          "har_proxy": {
+            "mae_skill_vs_trailing12": 0.10085229935550644,
+            "mean_predicted_monthly_volatility": 0.05124472371516896,
+            "qlike": 0.5829085142904951,
+            "qlike_skill_vs_trailing12": 0.03970578558684501,
+            "volatility_mae": 0.02071148159049737
+          },
+          "last_month": {
+            "mae_skill_vs_trailing12": 0.12018156518254541,
+            "mean_predicted_monthly_volatility": 0.04841276855344782,
+            "qlike": 0.6959872217982376,
+            "qlike_skill_vs_trailing12": -0.14658215828574495,
+            "volatility_mae": 0.020266240243555604
+          },
+          "trailing12": {
+            "mae_skill_vs_trailing12": 0,
+            "mean_predicted_monthly_volatility": 0.05238318466637819,
+            "qlike": 0.6070103365630668,
+            "qlike_skill_vs_trailing12": 0,
+            "volatility_mae": 0.02303457104505938
+          }
+        },
+        "n": 120
+      },
+      "2015-2024": {
+        "mean_observed_monthly_volatility": 0.04432858897480814,
+        "models": {
+          "ewma94": {
+            "mae_skill_vs_trailing12": 0.08591862567486808,
+            "mean_predicted_monthly_volatility": 0.050228299153351925,
+            "qlike": 0.7940296941881066,
+            "qlike_skill_vs_trailing12": 0.19724327535981978,
+            "volatility_mae": 0.02069961356218366
+          },
+          "global": {
+            "mae_skill_vs_trailing12": 0.2109171649717162,
+            "mean_predicted_monthly_volatility": 0.043344958030406715,
+            "qlike": 0.7048955609007694,
+            "qlike_skill_vs_trailing12": 0.2873570650771512,
+            "volatility_mae": 0.01786898870540602
+          },
+          "har_proxy": {
+            "mae_skill_vs_trailing12": 0.08512812750607301,
+            "mean_predicted_monthly_volatility": 0.0475289517352991,
+            "qlike": 1.2607801771497538,
+            "qlike_skill_vs_trailing12": -0.2746371740352507,
+            "volatility_mae": 0.020717514601495124
+          },
+          "last_month": {
+            "mae_skill_vs_trailing12": 0.053230092460892386,
+            "mean_predicted_monthly_volatility": 0.044310877293641256,
+            "qlike": 2.1034315212766392,
+            "qlike_skill_vs_trailing12": -1.1265499399886778,
+            "volatility_mae": 0.021439854009532744
+          },
+          "trailing12": {
+            "mae_skill_vs_trailing12": 0,
+            "mean_predicted_monthly_volatility": 0.04872252760667719,
+            "qlike": 0.9891286735019438,
+            "qlike_skill_vs_trailing12": 0,
+            "volatility_mae": 0.02264526347828302
+          }
+        },
+        "n": 120
+      }
+    },
+    "years": {
+      "1990": {
+        "mean_observed_monthly_volatility": 0.04030511099384647,
+        "models": {
+          "ewma94": {
+            "mae_skill_vs_trailing12": -0.20693525725786643,
+            "mean_predicted_monthly_volatility": 0.04382084733227673,
+            "qlike": 0.28400140701170096,
+            "qlike_skill_vs_trailing12": 0.20003969447255787,
+            "volatility_mae": 0.013467243021365163
+          },
+          "global": {
+            "mae_skill_vs_trailing12": -0.03817989386908871,
+            "mean_predicted_monthly_volatility": 0.0358421269876318,
+            "qlike": 0.32733434624937385,
+            "qlike_skill_vs_trailing12": 0.07798173822256405,
+            "volatility_mae": 0.011584234404085294
+          },
+          "har_proxy": {
+            "mae_skill_vs_trailing12": -0.0755948608575232,
+            "mean_predicted_monthly_volatility": 0.038138493563722294,
+            "qlike": 0.430547525570395,
+            "qlike_skill_vs_trailing12": -0.2127437456152712,
+            "volatility_mae": 0.012001718647784
+          },
+          "last_month": {
+            "mae_skill_vs_trailing12": -0.3697490736747868,
+            "mean_predicted_monthly_volatility": 0.03892448211115326,
+            "qlike": 0.4853271395570353,
+            "qlike_skill_vs_trailing12": -0.3670440964569228,
+            "volatility_mae": 0.015283954580446025
+          },
+          "trailing12": {
+            "mae_skill_vs_trailing12": 0,
+            "mean_predicted_monthly_volatility": 0.03525362375899905,
+            "qlike": 0.355019374148132,
+            "qlike_skill_vs_trailing12": 0,
+            "volatility_mae": 0.01115821494183746
+          }
+        },
+        "n": 12
+      },
+      "1991": {
+        "mean_observed_monthly_volatility": 0.03783008583038316,
+        "models": {
+          "ewma94": {
+            "mae_skill_vs_trailing12": 0.13544745104142375,
+            "mean_predicted_monthly_volatility": 0.04398046480998133,
+            "qlike": 0.12658039474207802,
+            "qlike_skill_vs_trailing12": 0.16855047908597487,
+            "volatility_mae": 0.007994564519197356
+          },
+          "global": {
+            "mae_skill_vs_trailing12": 0.23495873480910912,
+            "mean_predicted_monthly_volatility": 0.036064564211458094,
+            "qlike": 0.11065987975413046,
+            "qlike_skill_vs_trailing12": 0.27312516133756426,
+            "volatility_mae": 0.0070743782570352465
+          },
+          "har_proxy": {
+            "mae_skill_vs_trailing12": 0.22953073627955545,
+            "mean_predicted_monthly_volatility": 0.04228263315531374,
+            "qlike": 0.10283335937223774,
+            "qlike_skill_vs_trailing12": 0.3245340436941727,
+            "volatility_mae": 0.0071245712551438025
+          },
+          "last_month": {
+            "mae_skill_vs_trailing12": 0.14983153715450448,
+            "mean_predicted_monthly_volatility": 0.03924099294575447,
+            "qlike": 0.20812928052841428,
+            "qlike_skill_vs_trailing12": -0.3671073702696046,
+            "volatility_mae": 0.007861554091295391
+          },
+          "trailing12": {
+            "mae_skill_vs_trailing12": 0,
+            "mean_predicted_monthly_volatility": 0.04406584872303106,
+            "qlike": 0.15224062502667182,
+            "qlike_skill_vs_trailing12": 0,
+            "volatility_mae": 0.00924705447786541
+          }
+        },
+        "n": 12
+      },
+      "1992": {
+        "mean_observed_monthly_volatility": 0.026148317310299245,
+        "models": {
+          "ewma94": {
+            "mae_skill_vs_trailing12": -0.4230512916500846,
+            "mean_predicted_monthly_volatility": 0.039106580682554216,
+            "qlike": 0.3127570503166017,
+            "qlike_skill_vs_trailing12": -0.6274484114376302,
+            "volatility_mae": 0.012966971528935674
+          },
+          "global": {
+            "mae_skill_vs_trailing12": -0.16972991834839557,
+            "mean_predicted_monthly_volatility": 0.03603207383996375,
+            "qlike": 0.24035600200820872,
+            "qlike_skill_vs_trailing12": -0.25070559800900916,
+            "volatility_mae": 0.010658684361390912
+          },
+          "har_proxy": {
+            "mae_skill_vs_trailing12": 0.22690083738040334,
+            "mean_predicted_monthly_volatility": 0.03227182023188839,
+            "qlike": 0.14086485517761538,
+            "qlike_skill_vs_trailing12": 0.2670020242417124,
+            "volatility_mae": 0.007044549194785677
+          },
+          "last_month": {
+            "mae_skill_vs_trailing12": 0.1735755416858794,
+            "mean_predicted_monthly_volatility": 0.03032670494742279,
+            "qlike": 0.1627325342301487,
+            "qlike_skill_vs_trailing12": 0.15321236066787036,
+            "volatility_mae": 0.007530454091608604
+          },
+          "trailing12": {
+            "mae_skill_vs_trailing12": 0,
+            "mean_predicted_monthly_volatility": 0.03456072779871275,
+            "qlike": 0.19217632222229597,
+            "qlike_skill_vs_trailing12": 0,
+            "volatility_mae": 0.009112090059592971
+          }
+        },
+        "n": 12
+      },
+      "1993": {
+        "mean_observed_monthly_volatility": 0.023187447385746112,
+        "models": {
+          "ewma94": {
+            "mae_skill_vs_trailing12": -0.6920862299724138,
+            "mean_predicted_monthly_volatility": 0.033080303968041756,
+            "qlike": 0.3042205761584556,
+            "qlike_skill_vs_trailing12": -0.9115043128581819,
+            "volatility_mae": 0.010091067629577222
+          },
+          "global": {
+            "mae_skill_vs_trailing12": -1.1296818126404355,
+            "mean_predicted_monthly_volatility": 0.035845107973693786,
+            "qlike": 0.3960526666430222,
+            "qlike_skill_vs_trailing12": -1.4885114280133442,
+            "volatility_mae": 0.012700749418181606
+          },
+          "har_proxy": {
+            "mae_skill_vs_trailing12": -0.23118860971707433,
+            "mean_predicted_monthly_volatility": 0.02535977584048961,
+            "qlike": 0.205049450083286,
+            "qlike_skill_vs_trailing12": -0.28838395197584554,
+            "volatility_mae": 0.0073424198515123565
+          },
+          "last_month": {
+            "mae_skill_vs_trailing12": -0.4952114666441181,
+            "mean_predicted_monthly_volatility": 0.02403707987910422,
+            "qlike": 0.3806259609374749,
+            "qlike_skill_vs_trailing12": -1.3915810531461679,
+            "volatility_mae": 0.008916968747314449
+          },
+          "trailing12": {
+            "mae_skill_vs_trailing12": 0,
+            "mean_predicted_monthly_volatility": 0.026708735891411154,
+            "qlike": 0.1591524403644002,
+            "qlike_skill_vs_trailing12": 0,
+            "volatility_mae": 0.005963684031482094
+          }
+        },
+        "n": 12
+      },
+      "1994": {
+        "mean_observed_monthly_volatility": 0.02657367225792147,
+        "models": {
+          "ewma94": {
+            "mae_skill_vs_trailing12": 0.036366363144710534,
+            "mean_predicted_monthly_volatility": 0.028900763977319596,
+            "qlike": 0.10038684884529302,
+            "qlike_skill_vs_trailing12": 0.1318981770247496,
+            "volatility_mae": 0.004705973270557706
+          },
+          "global": {
+            "mae_skill_vs_trailing12": -0.9384417697954306,
+            "mean_predicted_monthly_volatility": 0.03562677132161767,
+            "qlike": 0.21110713642001744,
+            "qlike_skill_vs_trailing12": -0.8255627313467058,
+            "volatility_mae": 0.009466517985984102
+          },
+          "har_proxy": {
+            "mae_skill_vs_trailing12": -0.2786367967306671,
+            "mean_predicted_monthly_volatility": 0.02464144208326448,
+            "qlike": 0.22371432904952995,
+            "qlike_skill_vs_trailing12": -0.9345842518961389,
+            "volatility_mae": 0.006244313562779528
+          },
+          "last_month": {
+            "mae_skill_vs_trailing12": -0.6499698016747717,
+            "mean_predicted_monthly_volatility": 0.024415383086511717,
+            "qlike": 0.47367419494049434,
+            "qlike_skill_vs_trailing12": -3.0961284954553854,
+            "volatility_mae": 0.008057744652052775
+          },
+          "trailing12": {
+            "mae_skill_vs_trailing12": 0,
+            "mean_predicted_monthly_volatility": 0.024362859809022818,
+            "qlike": 0.11563948627735464,
+            "qlike_skill_vs_trailing12": 0,
+            "volatility_mae": 0.0048835709864955765
+          }
+        },
+        "n": 12
+      },
+      "1995": {
+        "mean_observed_monthly_volatility": 0.02220465666066897,
+        "models": {
+          "ewma94": {
+            "mae_skill_vs_trailing12": -0.13286177852899472,
+            "mean_predicted_monthly_volatility": 0.02682922551269828,
+            "qlike": 0.1654452771786303,
+            "qlike_skill_vs_trailing12": -0.15415520404189564,
+            "volatility_mae": 0.005878596339897721
+          },
+          "global": {
+            "mae_skill_vs_trailing12": -1.5482880734028943,
+            "mean_predicted_monthly_volatility": 0.03542812065710025,
+            "qlike": 0.4040810770213075,
+            "qlike_skill_vs_trailing12": -1.8188914537309921,
+            "volatility_mae": 0.01322346399643128
+          },
+          "har_proxy": {
+            "mae_skill_vs_trailing12": -0.19301761207345547,
+            "mean_predicted_monthly_volatility": 0.02398375877543828,
+            "qlike": 0.1847752336382672,
+            "qlike_skill_vs_trailing12": -0.2890020260379411,
+            "volatility_mae": 0.0061907543362219935
+          },
+          "last_month": {
+            "mae_skill_vs_trailing12": -0.5191525776185504,
+            "mean_predicted_monthly_volatility": 0.0227709399881504,
+            "qlike": 0.38267312746876003,
+            "qlike_skill_vs_trailing12": -1.669548439501206,
+            "volatility_mae": 0.00788311950477375
+          },
+          "trailing12": {
+            "mae_skill_vs_trailing12": 0,
+            "mean_predicted_monthly_volatility": 0.0250481935679927,
+            "qlike": 0.14334751218833883,
+            "qlike_skill_vs_trailing12": 0,
+            "volatility_mae": 0.0051891558628899956
+          }
+        },
+        "n": 12
+      },
+      "1996": {
+        "mean_observed_monthly_volatility": 0.031406288966662387,
+        "models": {
+          "ewma94": {
+            "mae_skill_vs_trailing12": 0.10977758869419074,
+            "mean_predicted_monthly_volatility": 0.02732037986428197,
+            "qlike": 0.2215677244986998,
+            "qlike_skill_vs_trailing12": 0.22714528997414807,
+            "volatility_mae": 0.007598999278144797
+          },
+          "global": {
+            "mae_skill_vs_trailing12": 0.15021791872993528,
+            "mean_predicted_monthly_volatility": 0.035269425750371126,
+            "qlike": 0.14051188365801184,
+            "qlike_skill_vs_trailing12": 0.5098777525228579,
+            "volatility_mae": 0.007253797860109507
+          },
+          "har_proxy": {
+            "mae_skill_vs_trailing12": -0.0071030546508721315,
+            "mean_predicted_monthly_volatility": 0.029903973003740914,
+            "qlike": 0.25891131126927175,
+            "qlike_skill_vs_trailing12": 0.09688639513648867,
+            "volatility_mae": 0.008596700429147527
+          },
+          "last_month": {
+            "mae_skill_vs_trailing12": -0.22032806646593617,
+            "mean_predicted_monthly_volatility": 0.031039498954076362,
+            "qlike": 0.298654598062356,
+            "qlike_skill_vs_trailing12": -0.04174294024815883,
+            "volatility_mae": 0.010416803686813643
+          },
+          "trailing12": {
+            "mae_skill_vs_trailing12": 0,
+            "mean_predicted_monthly_volatility": 0.026942310725414396,
+            "qlike": 0.28668742213046533,
+            "qlike_skill_vs_trailing12": 0,
+            "volatility_mae": 0.008536068269724102
+          }
+        },
+        "n": 12
+      },
+      "1997": {
+        "mean_observed_monthly_volatility": 0.04476437444197943,
+        "models": {
+          "ewma94": {
+            "mae_skill_vs_trailing12": -0.266801278798797,
+            "mean_predicted_monthly_volatility": 0.031273393142880294,
+            "qlike": 0.5325325711623282,
+            "qlike_skill_vs_trailing12": -0.3941403487104036,
+            "volatility_mae": 0.013490981299099139
+          },
+          "global": {
+            "mae_skill_vs_trailing12": 0.05688605903397659,
+            "mean_predicted_monthly_volatility": 0.03524626639388268,
+            "qlike": 0.3573537361115362,
+            "qlike_skill_vs_trailing12": 0.06446799828955552,
+            "volatility_mae": 0.010043826725969984
+          },
+          "har_proxy": {
+            "mae_skill_vs_trailing12": 0.08938146774305344,
+            "mean_predicted_monthly_volatility": 0.03555724637671057,
+            "qlike": 0.31609898634898514,
+            "qlike_skill_vs_trailing12": 0.1724706150954889,
+            "volatility_mae": 0.009697762225927458
+          },
+          "last_month": {
+            "mae_skill_vs_trailing12": 0.019480355342937905,
+            "mean_predicted_monthly_volatility": 0.036568822676381826,
+            "qlike": 0.3240571522916795,
+            "qlike_skill_vs_trailing12": 0.15163658382069345,
+            "volatility_mae": 0.010442184114315814
+          },
+          "trailing12": {
+            "mae_skill_vs_trailing12": 0,
+            "mean_predicted_monthly_volatility": 0.03411473149885617,
+            "qlike": 0.3819791684925604,
+            "qlike_skill_vs_trailing12": 0,
+            "volatility_mae": 0.010649642943123266
+          }
+        },
+        "n": 12
+      },
+      "1998": {
+        "mean_observed_monthly_volatility": 0.052245074465245435,
+        "models": {
+          "ewma94": {
+            "mae_skill_vs_trailing12": 0.05272309084253901,
+            "mean_predicted_monthly_volatility": 0.041173480893767184,
+            "qlike": 0.6842353601901275,
+            "qlike_skill_vs_trailing12": -0.45910599328290047,
+            "volatility_mae": 0.016825689007927025
+          },
+          "global": {
+            "mae_skill_vs_trailing12": -0.09817479448623012,
+            "mean_predicted_monthly_volatility": 0.03555731625485253,
+            "qlike": 0.9721538200828613,
+            "qlike_skill_vs_trailing12": -1.0730812053934478,
+            "volatility_mae": 0.019505962184599237
+          },
+          "har_proxy": {
+            "mae_skill_vs_trailing12": -0.3720407695367114,
+            "mean_predicted_monthly_volatility": 0.05112419537267162,
+            "qlike": 0.7866469591441924,
+            "qlike_skill_vs_trailing12": -0.6774948496758806,
+            "volatility_mae": 0.024370414892678643
+          },
+          "last_month": {
+            "mae_skill_vs_trailing12": -0.6079188078320217,
+            "mean_predicted_monthly_volatility": 0.052765847139105815,
+            "qlike": 1.1650740564310302,
+            "qlike_skill_vs_trailing12": -1.4844763034236772,
+            "volatility_mae": 0.028560119590206615
+          },
+          "trailing12": {
+            "mae_skill_vs_trailing12": 0,
+            "mean_predicted_monthly_volatility": 0.047906035846705414,
+            "qlike": 0.46894150482559477,
+            "qlike_skill_vs_trailing12": 0,
+            "volatility_mae": 0.01776216526051748
+          }
+        },
+        "n": 12
+      },
+      "1999": {
+        "mean_observed_monthly_volatility": 0.049808997244582015,
+        "models": {
+          "ewma94": {
+            "mae_skill_vs_trailing12": 0.3870880035419032,
+            "mean_predicted_monthly_volatility": 0.05146016409711291,
+            "qlike": 0.058044033943661255,
+            "qlike_skill_vs_trailing12": 0.39412306642078465,
+            "volatility_mae": 0.006066990382754239
+          },
+          "global": {
+            "mae_skill_vs_trailing12": -0.39806060649086983,
+            "mean_predicted_monthly_volatility": 0.03618716868609774,
+            "qlike": 0.33919607042800637,
+            "qlike_skill_vs_trailing12": -2.5406063478033487,
+            "volatility_mae": 0.013838887643093406
+          },
+          "har_proxy": {
+            "mae_skill_vs_trailing12": 0.05969122312977171,
+            "mean_predicted_monthly_volatility": 0.05662880233443981,
+            "qlike": 0.08411842717953694,
+            "qlike_skill_vs_trailing12": 0.12195257196437359,
+            "volatility_mae": 0.009307770673536005
+          },
+          "last_month": {
+            "mae_skill_vs_trailing12": 0.021895144142078826,
+            "mean_predicted_monthly_volatility": 0.052719224649213046,
+            "qlike": 0.1369031244042365,
+            "qlike_skill_vs_trailing12": -0.42902619917771734,
+            "volatility_mae": 0.009681900155499619
+          },
+          "trailing12": {
+            "mae_skill_vs_trailing12": 0,
+            "mean_predicted_monthly_volatility": 0.059022043354596467,
+            "qlike": 0.09580168962823254,
+            "qlike_skill_vs_trailing12": 0,
+            "volatility_mae": 0.009898632132857956
+          }
+        },
+        "n": 12
+      },
+      "2000": {
+        "mean_observed_monthly_volatility": 0.06828021636681834,
+        "models": {
+          "ewma94": {
+            "mae_skill_vs_trailing12": -0.03572717851004503,
+            "mean_predicted_monthly_volatility": 0.05564656757950156,
+            "qlike": 0.38379104350772625,
+            "qlike_skill_vs_trailing12": -0.06368034906526998,
+            "volatility_mae": 0.02089360537714728
+          },
+          "global": {
+            "mae_skill_vs_trailing12": -0.5913628598224085,
+            "mean_predicted_monthly_volatility": 0.036755440323744525,
+            "qlike": 1.6067874353762044,
+            "qlike_skill_vs_trailing12": -3.4532259130227576,
+            "volatility_mae": 0.03210238013914924
+          },
+          "har_proxy": {
+            "mae_skill_vs_trailing12": -0.32656501737457755,
+            "mean_predicted_monthly_volatility": 0.06094381273814079,
+            "qlike": 0.45384427263279137,
+            "qlike_skill_vs_trailing12": -0.2578335073251983,
+            "volatility_mae": 0.026760643686134705
+          },
+          "last_month": {
+            "mae_skill_vs_trailing12": -0.5518834908487353,
+            "mean_predicted_monthly_volatility": 0.05999345708640922,
+            "qlike": 0.793076590599755,
+            "qlike_skill_vs_trailing12": -1.1980189454516523,
+            "volatility_mae": 0.03130596736463719
+          },
+          "trailing12": {
+            "mae_skill_vs_trailing12": 0,
+            "mean_predicted_monthly_volatility": 0.058031591595754765,
+            "qlike": 0.3608142651549313,
+            "qlike_skill_vs_trailing12": 0,
+            "volatility_mae": 0.02017288510976797
+          }
+        },
+        "n": 12
+      },
+      "2001": {
+        "mean_observed_monthly_volatility": 0.06123128130005264,
+        "models": {
+          "ewma94": {
+            "mae_skill_vs_trailing12": 0.08869556640697496,
+            "mean_predicted_monthly_volatility": 0.06316192080513144,
+            "qlike": 0.17619983500874545,
+            "qlike_skill_vs_trailing12": 0.024948312346277146,
+            "volatility_mae": 0.01733220011190691
+          },
+          "global": {
+            "mae_skill_vs_trailing12": -0.23943229294888413,
+            "mean_predicted_monthly_volatility": 0.03765838103240918,
+            "qlike": 0.9886348684146943,
+            "qlike_skill_vs_trailing12": -4.470891030478085,
+            "volatility_mae": 0.023572900267643457
+          },
+          "har_proxy": {
+            "mae_skill_vs_trailing12": 0.06715846767133393,
+            "mean_predicted_monthly_volatility": 0.06909231028768409,
+            "qlike": 0.18284396377064335,
+            "qlike_skill_vs_trailing12": -0.01181885580660813,
+            "volatility_mae": 0.017741816581832624
+          },
+          "last_month": {
+            "mae_skill_vs_trailing12": 0.06024345434057399,
+            "mean_predicted_monthly_volatility": 0.06865709311505078,
+            "qlike": 0.31726748369554536,
+            "qlike_skill_vs_trailing12": -0.7556894726923962,
+            "volatility_mae": 0.017873333987440638
+          },
+          "trailing12": {
+            "mae_skill_vs_trailing12": 0,
+            "mean_predicted_monthly_volatility": 0.06922345816021036,
+            "qlike": 0.18070819961630646,
+            "qlike_skill_vs_trailing12": 0,
+            "volatility_mae": 0.019019110928244657
+          }
+        },
+        "n": 12
+      },
+      "2002": {
+        "mean_observed_monthly_volatility": 0.06860196268843291,
+        "models": {
+          "ewma94": {
+            "mae_skill_vs_trailing12": 0.11487399374829588,
+            "mean_predicted_monthly_volatility": 0.06211601108630202,
+            "qlike": 0.3299280996025287,
+            "qlike_skill_vs_trailing12": 0.3024133889965146,
+            "volatility_mae": 0.02011474332882697
+          },
+          "global": {
+            "mae_skill_vs_trailing12": -0.33555060628861133,
+            "mean_predicted_monthly_volatility": 0.03825119064195522,
+            "qlike": 1.5657626253153125,
+            "qlike_skill_vs_trailing12": -2.3105850782200466,
+            "volatility_mae": 0.03035077204647769
+          },
+          "har_proxy": {
+            "mae_skill_vs_trailing12": 0.03936236939387572,
+            "mean_predicted_monthly_volatility": 0.06275834516417647,
+            "qlike": 0.44522843067225465,
+            "qlike_skill_vs_trailing12": 0.05862703889354359,
+            "volatility_mae": 0.0218307667328439
+          },
+          "last_month": {
+            "mae_skill_vs_trailing12": 0.08489432734476565,
+            "mean_predicted_monthly_volatility": 0.06255888958048066,
+            "qlike": 0.4466977681209847,
+            "qlike_skill_vs_trailing12": 0.05552033130326872,
+            "volatility_mae": 0.020796039879297304
+          },
+          "trailing12": {
+            "mae_skill_vs_trailing12": 0,
+            "mean_predicted_monthly_volatility": 0.06113992471845692,
+            "qlike": 0.47295646791145235,
+            "qlike_skill_vs_trailing12": 0,
+            "volatility_mae": 0.022725287910145216
+          }
+        },
+        "n": 12
+      },
+      "2003": {
+        "mean_observed_monthly_volatility": 0.04649138579418893,
+        "models": {
+          "ewma94": {
+            "mae_skill_vs_trailing12": 0.1566450253504733,
+            "mean_predicted_monthly_volatility": 0.06691953053691377,
+            "qlike": 0.30704417403698964,
+            "qlike_skill_vs_trailing12": 0.18960271695477915,
+            "volatility_mae": 0.021339612018576388
+          },
+          "global": {
+            "mae_skill_vs_trailing12": 0.5553523945834603,
+            "mean_predicted_monthly_volatility": 0.03914407407058964,
+            "qlike": 0.2566556333376253,
+            "qlike_skill_vs_trailing12": 0.32259575161323517,
+            "volatility_mae": 0.011251024384508061
+          },
+          "har_proxy": {
+            "mae_skill_vs_trailing12": 0.26454892725106705,
+            "mean_predicted_monthly_volatility": 0.06398463641794741,
+            "qlike": 0.2208016901101956,
+            "qlike_skill_vs_trailing12": 0.41722688496431537,
+            "volatility_mae": 0.018609293859480805
+          },
+          "last_month": {
+            "mae_skill_vs_trailing12": 0.4449740801117087,
+            "mean_predicted_monthly_volatility": 0.056441867033714586,
+            "qlike": 0.15359861544799347,
+            "qlike_skill_vs_trailing12": 0.5945993731066006,
+            "volatility_mae": 0.014043953194906603
+          },
+          "trailing12": {
+            "mae_skill_vs_trailing12": 0,
+            "mean_predicted_monthly_volatility": 0.0715111125351755,
+            "qlike": 0.3788810506412523,
+            "qlike_skill_vs_trailing12": 0,
+            "volatility_mae": 0.025303238446473263
+          }
+        },
+        "n": 12
+      },
+      "2004": {
+        "mean_observed_monthly_volatility": 0.03251890099275157,
+        "models": {
+          "ewma94": {
+            "mae_skill_vs_trailing12": -1.4080075704102595,
+            "mean_predicted_monthly_volatility": 0.05453055748449607,
+            "qlike": 0.42377400528780845,
+            "qlike_skill_vs_trailing12": -1.9664064186178445,
+            "volatility_mae": 0.022011656491744497
+          },
+          "global": {
+            "mae_skill_vs_trailing12": 0.1396140519967335,
+            "mean_predicted_monthly_volatility": 0.03919103990620102,
+            "qlike": 0.10977327796190665,
+            "qlike_skill_vs_trailing12": 0.23159006386489944,
+            "volatility_mae": 0.007864809135357176
+          },
+          "har_proxy": {
+            "mae_skill_vs_trailing12": 0.3043644976451543,
+            "mean_predicted_monthly_volatility": 0.03665968924083809,
+            "qlike": 0.08604075472981303,
+            "qlike_skill_vs_trailing12": 0.3977170758270109,
+            "volatility_mae": 0.006358821255154201
+          },
+          "last_month": {
+            "mae_skill_vs_trailing12": 0.2072298010954,
+            "mean_predicted_monthly_volatility": 0.03340276902150322,
+            "qlike": 0.11694054292456606,
+            "qlike_skill_vs_trailing12": 0.18141940562754932,
+            "volatility_mae": 0.007246731907992705
+          },
+          "trailing12": {
+            "mae_skill_vs_trailing12": 0,
+            "mean_predicted_monthly_volatility": 0.04112222924487919,
+            "qlike": 0.1428577023795883,
+            "qlike_skill_vs_trailing12": 0,
+            "volatility_mae": 0.009141024622274882
+          }
+        },
+        "n": 12
+      },
+      "2005": {
+        "mean_observed_monthly_volatility": 0.02960282010715426,
+        "models": {
+          "ewma94": {
+            "mae_skill_vs_trailing12": -1.3933318401611166,
+            "mean_predicted_monthly_volatility": 0.0441278464618284,
+            "qlike": 0.3146521965353994,
+            "qlike_skill_vs_trailing12": -2.3158689428517603,
+            "volatility_mae": 0.014978381659341282
+          },
+          "global": {
+            "mae_skill_vs_trailing12": -0.7494117912225524,
+            "mean_predicted_monthly_volatility": 0.039074343910927116,
+            "qlike": 0.20416659412174032,
+            "qlike_skill_vs_trailing12": -1.1515491583098991,
+            "volatility_mae": 0.010948484889800854
+          },
+          "har_proxy": {
+            "mae_skill_vs_trailing12": 0.07265311155525289,
+            "mean_predicted_monthly_volatility": 0.03078121823668735,
+            "qlike": 0.11061433369604878,
+            "qlike_skill_vs_trailing12": -0.16567638101870008,
+            "volatility_mae": 0.005803689815446961
+          },
+          "last_month": {
+            "mae_skill_vs_trailing12": 0.07817782396507256,
+            "mean_predicted_monthly_volatility": 0.029644833578098325,
+            "qlike": 0.13235950658599616,
+            "qlike_skill_vs_trailing12": -0.3948314425013444,
+            "volatility_mae": 0.0057691140622464325
+          },
+          "trailing12": {
+            "mae_skill_vs_trailing12": 0,
+            "mean_predicted_monthly_volatility": 0.03208317361055174,
+            "qlike": 0.09489283260537668,
+            "qlike_skill_vs_trailing12": 0,
+            "volatility_mae": 0.006258380642415618
+          }
+        },
+        "n": 12
+      },
+      "2006": {
+        "mean_observed_monthly_volatility": 0.0294612916388505,
+        "models": {
+          "ewma94": {
+            "mae_skill_vs_trailing12": -0.38967103133848413,
+            "mean_predicted_monthly_volatility": 0.037797078802136765,
+            "qlike": 0.23876968241512775,
+            "qlike_skill_vs_trailing12": -0.23214871814947236,
+            "volatility_mae": 0.011399694525750965
+          },
+          "global": {
+            "mae_skill_vs_trailing12": -0.435228158961384,
+            "mean_predicted_monthly_volatility": 0.038941908107060316,
+            "qlike": 0.2538170318939416,
+            "qlike_skill_vs_trailing12": -0.30979916432141463,
+            "volatility_mae": 0.011773406956002536
+          },
+          "har_proxy": {
+            "mae_skill_vs_trailing12": -0.2660672646648232,
+            "mean_predicted_monthly_volatility": 0.031644179062623866,
+            "qlike": 0.2935784780742479,
+            "qlike_skill_vs_trailing12": -0.5149844057946413,
+            "volatility_mae": 0.010385752988123326
+          },
+          "last_month": {
+            "mae_skill_vs_trailing12": -0.4503024768684558,
+            "mean_predicted_monthly_volatility": 0.03121789466560661,
+            "qlike": 0.40919646230557977,
+            "qlike_skill_vs_trailing12": -1.111620250114195,
+            "volatility_mae": 0.011897064005368501
+          },
+          "trailing12": {
+            "mae_skill_vs_trailing12": 0,
+            "mean_predicted_monthly_volatility": 0.030713989248569953,
+            "qlike": 0.19378316829621742,
+            "qlike_skill_vs_trailing12": 0,
+            "volatility_mae": 0.00820316050970075
+          }
+        },
+        "n": 12
+      },
+      "2007": {
+        "mean_observed_monthly_volatility": 0.042749975708258336,
+        "models": {
+          "ewma94": {
+            "mae_skill_vs_trailing12": 0.0756254710288412,
+            "mean_predicted_monthly_volatility": 0.03510967958066153,
+            "qlike": 0.3729486630835221,
+            "qlike_skill_vs_trailing12": 0.1986734602944541,
+            "volatility_mae": 0.012583995684456882
+          },
+          "global": {
+            "mae_skill_vs_trailing12": 0.167482420177806,
+            "mean_predicted_monthly_volatility": 0.038833505046210214,
+            "qlike": 0.2920157030890675,
+            "qlike_skill_vs_trailing12": 0.37256798037203276,
+            "volatility_mae": 0.011333498818252108
+          },
+          "har_proxy": {
+            "mae_skill_vs_trailing12": 0.22716674252335567,
+            "mean_predicted_monthly_volatility": 0.03391536463179152,
+            "qlike": 0.3787055992511346,
+            "qlike_skill_vs_trailing12": 0.18630396766681723,
+            "volatility_mae": 0.010520984808739017
+          },
+          "last_month": {
+            "mae_skill_vs_trailing12": 0.1724266777783977,
+            "mean_predicted_monthly_volatility": 0.03501003837264412,
+            "qlike": 0.6236430375144505,
+            "qlike_skill_vs_trailing12": -0.3399745507359364,
+            "volatility_mae": 0.011266190044201464
+          },
+          "trailing12": {
+            "mae_skill_vs_trailing12": 0,
+            "mean_predicted_monthly_volatility": 0.03207389643179029,
+            "qlike": 0.4654140910153371,
+            "qlike_skill_vs_trailing12": 0,
+            "volatility_mae": 0.013613524918804326
+          }
+        },
+        "n": 12
+      },
+      "2008": {
+        "mean_observed_monthly_volatility": 0.0986120079832311,
+        "models": {
+          "ewma94": {
+            "mae_skill_vs_trailing12": -0.11930175990055725,
+            "mean_predicted_monthly_volatility": 0.046565635614808566,
+            "qlike": 3.438795207123986,
+            "qlike_skill_vs_trailing12": -0.5534433543095176,
+            "volatility_mae": 0.05299726050684564
+          },
+          "global": {
+            "mae_skill_vs_trailing12": -0.2566674670083344,
+            "mean_predicted_monthly_volatility": 0.03913694832486309,
+            "qlike": 6.158620845354705,
+            "qlike_skill_vs_trailing12": -1.7820989758589567,
+            "volatility_mae": 0.059501320828295234
+          },
+          "har_proxy": {
+            "mae_skill_vs_trailing12": 0.0690001151012053,
+            "mean_predicted_monthly_volatility": 0.06079028646214807,
+            "qlike": 2.027170107462948,
+            "qlike_skill_vs_trailing12": 0.08424499226665172,
+            "volatility_mae": 0.04408144898852683
+          },
+          "last_month": {
+            "mae_skill_vs_trailing12": 0.023538689791888556,
+            "mean_predicted_monthly_volatility": 0.06529715853379338,
+            "qlike": 1.91977799333036,
+            "qlike_skill_vs_trailing12": 0.13275836859650958,
+            "volatility_mae": 0.04623397933060761
+          },
+          "trailing12": {
+            "mae_skill_vs_trailing12": 0,
+            "mean_predicted_monthly_volatility": 0.05317358982927849,
+            "qlike": 2.2136598657325868,
+            "qlike_skill_vs_trailing12": 0,
+            "volatility_mae": 0.04734850100794454
+          }
+        },
+        "n": 12
+      },
+      "2009": {
+        "mean_observed_monthly_volatility": 0.07261877834376741,
+        "models": {
+          "ewma94": {
+            "mae_skill_vs_trailing12": 0.3613856062527876,
+            "mean_predicted_monthly_volatility": 0.09416823690736519,
+            "qlike": 0.41542258622500294,
+            "qlike_skill_vs_trailing12": 0.37001027892799865,
+            "volatility_mae": 0.03478389495912896
+          },
+          "global": {
+            "mae_skill_vs_trailing12": 0.4015213961180507,
+            "mean_predicted_monthly_volatility": 0.04186003846446032,
+            "qlike": 1.6796655908886244,
+            "qlike_skill_vs_trailing12": -1.5472184040687456,
+            "volatility_mae": 0.03259778842528906
+          },
+          "har_proxy": {
+            "mae_skill_vs_trailing12": 0.1468566826706902,
+            "mean_predicted_monthly_volatility": 0.11908758303345983,
+            "qlike": 0.4737989708200205,
+            "qlike_skill_vs_trailing12": 0.2814822993051288,
+            "volatility_mae": 0.04646880468969241
+          },
+          "last_month": {
+            "mae_skill_vs_trailing12": 0.3474510147167563,
+            "mean_predicted_monthly_volatility": 0.10776190109816831,
+            "qlike": 0.27756309045030614,
+            "qlike_skill_vs_trailing12": 0.5790746585984576,
+            "volatility_mae": 0.03554288093412961
+          },
+          "trailing12": {
+            "mae_skill_vs_trailing12": 0,
+            "mean_predicted_monthly_volatility": 0.12060988126920602,
+            "qlike": 0.6594116893179031,
+            "qlike_skill_vs_trailing12": 0,
+            "volatility_mae": 0.05446775910424865
+          }
+        },
+        "n": 12
+      },
+      "2010": {
+        "mean_observed_monthly_volatility": 0.050182300223957456,
+        "models": {
+          "ewma94": {
+            "mae_skill_vs_trailing12": -0.2801112640650718,
+            "mean_predicted_monthly_volatility": 0.08025389594714427,
+            "qlike": 0.5050557299797641,
+            "qlike_skill_vs_trailing12": -0.3195075698582335,
+            "volatility_mae": 0.03196698482771211
+          },
+          "global": {
+            "mae_skill_vs_trailing12": 0.44050811551362923,
+            "mean_predicted_monthly_volatility": 0.04243523425269626,
+            "qlike": 0.37308064543461156,
+            "qlike_skill_vs_trailing12": 0.02529026680226032,
+            "volatility_mae": 0.013971651593634218
+          },
+          "har_proxy": {
+            "mae_skill_vs_trailing12": 0.05311245662984332,
+            "mean_predicted_monthly_volatility": 0.059386363186121005,
+            "qlike": 0.41158059944577174,
+            "qlike_skill_vs_trailing12": -0.07529463450943275,
+            "volatility_mae": 0.023645710011442198
+          },
+          "last_month": {
+            "mae_skill_vs_trailing12": 0.12366662536004047,
+            "mean_predicted_monthly_volatility": 0.05313164700372955,
+            "qlike": 0.6969613141701041,
+            "qlike_skill_vs_trailing12": -0.8208797076367036,
+            "volatility_mae": 0.02188382875577081
+          },
+          "trailing12": {
+            "mae_skill_vs_trailing12": 0,
+            "mean_predicted_monthly_volatility": 0.06633028322127323,
+            "qlike": 0.3827607673626509,
+            "qlike_skill_vs_trailing12": 0,
+            "volatility_mae": 0.024972036201133793
+          }
+        },
+        "n": 12
+      },
+      "2011": {
+        "mean_observed_monthly_volatility": 0.06126109262772982,
+        "models": {
+          "ewma94": {
+            "mae_skill_vs_trailing12": -0.14721928222376013,
+            "mean_predicted_monthly_volatility": 0.06669412146182473,
+            "qlike": 0.6180318052715577,
+            "qlike_skill_vs_trailing12": 0.43057422210523333,
+            "volatility_mae": 0.03175498385961449
+          },
+          "global": {
+            "mae_skill_vs_trailing12": 0.059892549490292324,
+            "mean_predicted_monthly_volatility": 0.04259936935009837,
+            "qlike": 1.221019775930141,
+            "qlike_skill_vs_trailing12": -0.12499086584777697,
+            "volatility_mae": 0.02602213663927624
+          },
+          "har_proxy": {
+            "mae_skill_vs_trailing12": 0.09578425168365645,
+            "mean_predicted_monthly_volatility": 0.05117033260223882,
+            "qlike": 1.2355111300871862,
+            "qlike_skill_vs_trailing12": -0.13834252597795138,
+            "volatility_mae": 0.025028655757717917
+          },
+          "last_month": {
+            "mae_skill_vs_trailing12": -0.008623448247852439,
+            "mean_predicted_monthly_volatility": 0.050317283054909866,
+            "qlike": 1.703474103144063,
+            "qlike_skill_vs_trailing12": -0.5695018574006687,
+            "volatility_mae": 0.027918656717009563
+          },
+          "trailing12": {
+            "mae_skill_vs_trailing12": 0,
+            "mean_predicted_monthly_volatility": 0.05126882396652163,
+            "qlike": 1.0853597242409592,
+            "qlike_skill_vs_trailing12": 0,
+            "volatility_mae": 0.027679960014323417
+          }
+        },
+        "n": 12
+      },
+      "2012": {
+        "mean_observed_monthly_volatility": 0.03671419712853181,
+        "models": {
+          "ewma94": {
+            "mae_skill_vs_trailing12": 0.007841203880350811,
+            "mean_predicted_monthly_volatility": 0.06639684422158211,
+            "qlike": 0.5669424782866361,
+            "qlike_skill_vs_trailing12": 0.004076656252348432,
+            "volatility_mae": 0.029682647093050307
+          },
+          "global": {
+            "mae_skill_vs_trailing12": 0.6829145760306975,
+            "mean_predicted_monthly_volatility": 0.043097498898186544,
+            "qlike": 0.14866948955194267,
+            "qlike_skill_vs_trailing12": 0.7388387344068986,
+            "volatility_mae": 0.009486318898588902
+          },
+          "har_proxy": {
+            "mae_skill_vs_trailing12": 0.2077688136722765,
+            "mean_predicted_monthly_volatility": 0.05832355469572261,
+            "qlike": 0.45648823185423487,
+            "qlike_skill_vs_trailing12": 0.19810685623053403,
+            "volatility_mae": 0.02370136596263019
+          },
+          "last_month": {
+            "mae_skill_vs_trailing12": 0.2526406531386113,
+            "mean_predicted_monthly_volatility": 0.047617858768435294,
+            "qlike": 0.5380005990167823,
+            "qlike_skill_vs_trailing12": 0.05491760446261962,
+            "volatility_mae": 0.02235892463115748
+          },
+          "trailing12": {
+            "mae_skill_vs_trailing12": 0,
+            "mean_predicted_monthly_volatility": 0.06663143135468559,
+            "qlike": 0.5692631685419042,
+            "qlike_skill_vs_trailing12": 0,
+            "volatility_mae": 0.029917234226153788
+          }
+        },
+        "n": 12
+      },
+      "2013": {
+        "mean_observed_monthly_volatility": 0.03232787513387688,
+        "models": {
+          "ewma94": {
+            "mae_skill_vs_trailing12": -1.4206504583007975,
+            "mean_predicted_monthly_volatility": 0.05314623738527485,
+            "qlike": 0.43500513531071033,
+            "qlike_skill_vs_trailing12": -2.12902837232666,
+            "volatility_mae": 0.020818362251397975
+          },
+          "global": {
+            "mae_skill_vs_trailing12": -0.32054099105239575,
+            "mean_predicted_monthly_volatility": 0.04301985238791408,
+            "qlike": 0.22038281922939462,
+            "qlike_skill_vs_trailing12": -0.5852320769720689,
+            "volatility_mae": 0.01135707166033663
+          },
+          "har_proxy": {
+            "mae_skill_vs_trailing12": 0.028640983763034478,
+            "mean_predicted_monthly_volatility": 0.03536167282451159,
+            "qlike": 0.16239471905241745,
+            "qlike_skill_vs_trailing12": -0.16811881558153208,
+            "volatility_mae": 0.008353995847206228
+          },
+          "last_month": {
+            "mae_skill_vs_trailing12": -0.19168042468451318,
+            "mean_predicted_monthly_volatility": 0.03330641620945934,
+            "qlike": 0.3646741167067063,
+            "qlike_skill_vs_trailing12": -1.6231314649042332,
+            "volatility_mae": 0.010248829889465667
+          },
+          "trailing12": {
+            "mae_skill_vs_trailing12": 0,
+            "mean_predicted_monthly_volatility": 0.03773478156742534,
+            "qlike": 0.13902243238122267,
+            "qlike_skill_vs_trailing12": 0,
+            "volatility_mae": 0.008600317398163986
+          }
+        },
+        "n": 12
+      },
+      "2014": {
+        "mean_observed_monthly_volatility": 0.032496567304412055,
+        "models": {
+          "ewma94": {
+            "mae_skill_vs_trailing12": -0.5619180645807951,
+            "mean_predicted_monthly_volatility": 0.0437697659029471,
+            "qlike": 0.35804032270651853,
+            "qlike_skill_vs_trailing12": -0.34331131600074527,
+            "volatility_mae": 0.014502153743110141
+          },
+          "global": {
+            "mae_skill_vs_trailing12": -0.39196378170812185,
+            "mean_predicted_monthly_volatility": 0.042884790500409,
+            "qlike": 0.3352279707690886,
+            "qlike_skill_vs_trailing12": -0.2577229379362451,
+            "volatility_mae": 0.012924156026449479
+          },
+          "har_proxy": {
+            "mae_skill_vs_trailing12": 0.0172786449718787,
+            "mean_predicted_monthly_volatility": 0.031986682416384894,
+            "qlike": 0.27924297316094165,
+            "qlike_skill_vs_trailing12": -0.0476759794126842,
+            "volatility_mae": 0.009124407035448647
+          },
+          "last_month": {
+            "mae_skill_vs_trailing12": -0.027797758194624933,
+            "mean_predicted_monthly_volatility": 0.030822654249633406,
+            "qlike": 0.2942219947580271,
+            "qlike_skill_vs_trailing12": -0.10387492667616804,
+            "volatility_mae": 0.009542934065598913
+          },
+          "trailing12": {
+            "mae_skill_vs_trailing12": 0,
+            "mean_predicted_monthly_volatility": 0.03321199616447961,
+            "qlike": 0.2665356261365105,
+            "qlike_skill_vs_trailing12": 0,
+            "volatility_mae": 0.009284836427704926
+          }
+        },
+        "n": 12
+      },
+      "2015": {
+        "mean_observed_monthly_volatility": 0.041883259437287663,
+        "models": {
+          "ewma94": {
+            "mae_skill_vs_trailing12": -0.047220860524731734,
+            "mean_predicted_monthly_volatility": 0.04015365605666305,
+            "qlike": 0.2628984093458936,
+            "qlike_skill_vs_trailing12": 0.23125181163697006,
+            "volatility_mae": 0.011712968684255011
+          },
+          "global": {
+            "mae_skill_vs_trailing12": -0.08085495849580138,
+            "mean_predicted_monthly_volatility": 0.04278747742437114,
+            "qlike": 0.2247081369179372,
+            "qlike_skill_vs_trailing12": 0.3429249967852872,
+            "volatility_mae": 0.012089159754456673
+          },
+          "har_proxy": {
+            "mae_skill_vs_trailing12": -0.10546535913368826,
+            "mean_predicted_monthly_volatility": 0.03920716504860217,
+            "qlike": 0.4503236530346429,
+            "qlike_skill_vs_trailing12": -0.31680329793068296,
+            "volatility_mae": 0.012364422464401259
+          },
+          "last_month": {
+            "mae_skill_vs_trailing12": -0.5215844417453721,
+            "mean_predicted_monthly_volatility": 0.04072240333921171,
+            "qlike": 0.7916102384211451,
+            "qlike_skill_vs_trailing12": -1.3147684240082942,
+            "volatility_mae": 0.017018636267122265
+          },
+          "trailing12": {
+            "mae_skill_vs_trailing12": 0,
+            "mean_predicted_monthly_volatility": 0.035858332644474,
+            "qlike": 0.34198247661007003,
+            "qlike_skill_vs_trailing12": 0,
+            "volatility_mae": 0.01118481222612963
+          }
+        },
+        "n": 12
+      },
+      "2016": {
+        "mean_observed_monthly_volatility": 0.03657965140679741,
+        "models": {
+          "ewma94": {
+            "mae_skill_vs_trailing12": 0.12395323049036566,
+            "mean_predicted_monthly_volatility": 0.04372094122785547,
+            "qlike": 0.33368105969127165,
+            "qlike_skill_vs_trailing12": 0.14312534372672547,
+            "volatility_mae": 0.014889128803016604
+          },
+          "global": {
+            "mae_skill_vs_trailing12": 0.15761730178776534,
+            "mean_predicted_monthly_volatility": 0.04284711565569486,
+            "qlike": 0.32255662351917047,
+            "qlike_skill_vs_trailing12": 0.1716922855544175,
+            "volatility_mae": 0.014316980475979818
+          },
+          "har_proxy": {
+            "mae_skill_vs_trailing12": 0.14164396784800992,
+            "mean_predicted_monthly_volatility": 0.044817880343617146,
+            "qlike": 0.2941060522144634,
+            "qlike_skill_vs_trailing12": 0.2447517919287221,
+            "volatility_mae": 0.01458846030413527
+          },
+          "last_month": {
+            "mae_skill_vs_trailing12": -0.01602804445966277,
+            "mean_predicted_monthly_volatility": 0.04077798278345505,
+            "qlike": 0.4399784169103709,
+            "qlike_skill_vs_trailing12": -0.1298404383711418,
+            "volatility_mae": 0.01726822465186961
+          },
+          "trailing12": {
+            "mae_skill_vs_trailing12": 0,
+            "mean_predicted_monthly_volatility": 0.04651099392717114,
+            "qlike": 0.3894164184322124,
+            "qlike_skill_vs_trailing12": 0,
+            "volatility_mae": 0.016995814973840687
+          }
+        },
+        "n": 12
+      },
+      "2017": {
+        "mean_observed_monthly_volatility": 0.020817482400529694,
+        "models": {
+          "ewma94": {
+            "mae_skill_vs_trailing12": -0.5454667515357969,
+            "mean_predicted_monthly_volatility": 0.03748633878851413,
+            "qlike": 0.5265311612668416,
+            "qlike_skill_vs_trailing12": -0.7112051844432732,
+            "volatility_mae": 0.016668856387984436
+          },
+          "global": {
+            "mae_skill_vs_trailing12": -1.0296672400074431,
+            "mean_predicted_monthly_volatility": 0.04270875356858314,
+            "qlike": 0.7190881300107196,
+            "qlike_skill_vs_trailing12": -1.3370076201859415,
+            "volatility_mae": 0.021891271168053446
+          },
+          "har_proxy": {
+            "mae_skill_vs_trailing12": 0.41056461201595973,
+            "mean_predicted_monthly_volatility": 0.026704839816387466,
+            "qlike": 0.16077958073413648,
+            "qlike_skill_vs_trailing12": 0.4774728024778041,
+            "volatility_mae": 0.006357441091850159
+          },
+          "last_month": {
+            "mae_skill_vs_trailing12": 0.5736349864766097,
+            "mean_predicted_monthly_volatility": 0.022844211178569895,
+            "qlike": 0.12568825051511764,
+            "qlike_skill_vs_trailing12": 0.5915182201418193,
+            "volatility_mae": 0.004598621854672633
+          },
+          "trailing12": {
+            "mae_skill_vs_trailing12": 0,
+            "mean_predicted_monthly_volatility": 0.03160312781892506,
+            "qlike": 0.3076960998327879,
+            "qlike_skill_vs_trailing12": 0,
+            "volatility_mae": 0.010785645418395365
+          }
+        },
+        "n": 12
+      },
+      "2018": {
+        "mean_observed_monthly_volatility": 0.04468094502511236,
+        "models": {
+          "ewma94": {
+            "mae_skill_vs_trailing12": 0.05559828843603276,
+            "mean_predicted_monthly_volatility": 0.034828132829462115,
+            "qlike": 0.8981016028376017,
+            "qlike_skill_vs_trailing12": 0.4679725581178594,
+            "volatility_mae": 0.021132109147803987
+          },
+          "global": {
+            "mae_skill_vs_trailing12": 0.1106520543513353,
+            "mean_predicted_monthly_volatility": 0.04256243724799652,
+            "qlike": 0.5241286376720055,
+            "qlike_skill_vs_trailing12": 0.6895108332545407,
+            "volatility_mae": 0.019900215795563888
+          },
+          "har_proxy": {
+            "mae_skill_vs_trailing12": -0.29767274501369134,
+            "mean_predicted_monthly_volatility": 0.03254741844996698,
+            "qlike": 2.5883137361737525,
+            "qlike_skill_vs_trailing12": -0.5332941523476289,
+            "volatility_mae": 0.02903696779662425
+          },
+          "last_month": {
+            "mae_skill_vs_trailing12": -0.4228143393246757,
+            "mean_predicted_monthly_volatility": 0.031657301393765803,
+            "qlike": 4.346872425253613,
+            "qlike_skill_vs_trailing12": -1.5750487576113144,
+            "volatility_mae": 0.03183715949209515
+          },
+          "trailing12": {
+            "mae_skill_vs_trailing12": 0,
+            "mean_predicted_monthly_volatility": 0.030548782506621946,
+            "qlike": 1.688073832545948,
+            "qlike_skill_vs_trailing12": 0,
+            "volatility_mae": 0.022376186837705286
+          }
+        },
+        "n": 12
+      },
+      "2019": {
+        "mean_observed_monthly_volatility": 0.035025439249756325,
+        "models": {
+          "ewma94": {
+            "mae_skill_vs_trailing12": 0.19081094484811512,
+            "mean_predicted_monthly_volatility": 0.041675362100183515,
+            "qlike": 0.35560127193919006,
+            "qlike_skill_vs_trailing12": 0.17420879402749523,
+            "volatility_mae": 0.01458489604657727
+          },
+          "global": {
+            "mae_skill_vs_trailing12": 0.18632366688587232,
+            "mean_predicted_monthly_volatility": 0.042627300128345515,
+            "qlike": 0.34294924994332615,
+            "qlike_skill_vs_trailing12": 0.20358981520601827,
+            "volatility_mae": 0.014665775146701929
+          },
+          "har_proxy": {
+            "mae_skill_vs_trailing12": 0.024193796012353608,
+            "mean_predicted_monthly_volatility": 0.04734640175577821,
+            "qlike": 0.4360409512400068,
+            "qlike_skill_vs_trailing12": -0.01259138083020983,
+            "volatility_mae": 0.01758801846880349
+          },
+          "last_month": {
+            "mae_skill_vs_trailing12": -0.16932321071469492,
+            "mean_predicted_monthly_volatility": 0.04568889885344676,
+            "qlike": 0.5947265472910647,
+            "qlike_skill_vs_trailing12": -0.38109728920018227,
+            "volatility_mae": 0.021075986340327688
+          },
+          "trailing12": {
+            "mae_skill_vs_trailing12": 0,
+            "mean_predicted_monthly_volatility": 0.04675715478389857,
+            "qlike": 0.4306188651166503,
+            "qlike_skill_vs_trailing12": 0,
+            "volatility_mae": 0.01802408961628835
+          }
+        },
+        "n": 12
+      },
+      "2020": {
+        "mean_observed_monthly_volatility": 0.07691821881085775,
+        "models": {
+          "ewma94": {
+            "mae_skill_vs_trailing12": 0.15647593717983022,
+            "mean_predicted_monthly_volatility": 0.06284435317213638,
+            "qlike": 4.266659206975796,
+            "qlike_skill_vs_trailing12": 0.14533462277713283,
+            "volatility_mae": 0.04767394351556553
+          },
+          "global": {
+            "mae_skill_vs_trailing12": 0.27430209267562466,
+            "mean_predicted_monthly_volatility": 0.04330401005014567,
+            "qlike": 3.7217806525381145,
+            "qlike_skill_vs_trailing12": 0.25448063437040735,
+            "volatility_mae": 0.041014693673916046
+          },
+          "har_proxy": {
+            "mae_skill_vs_trailing12": -0.14122796481091227,
+            "mean_predicted_monthly_volatility": 0.07862600697804076,
+            "qlike": 7.6244526004972295,
+            "qlike_skill_vs_trailing12": -0.5272735275570841,
+            "volatility_mae": 0.06449944931135673
+          },
+          "last_month": {
+            "mae_skill_vs_trailing12": -0.1672415816294872,
+            "mean_predicted_monthly_volatility": 0.07236024474402632,
+            "qlike": 13.4556514583424,
+            "qlike_skill_vs_trailing12": -1.695335828702118,
+            "volatility_mae": 0.06596967612942523
+          },
+          "trailing12": {
+            "mae_skill_vs_trailing12": 0,
+            "mean_predicted_monthly_volatility": 0.07231604576075101,
+            "qlike": 4.992198491577832,
+            "qlike_skill_vs_trailing12": 0,
+            "volatility_mae": 0.056517585706063134
+          }
+        },
+        "n": 12
+      },
+      "2021": {
+        "mean_observed_monthly_volatility": 0.039507147019300366,
+        "models": {
+          "ewma94": {
+            "mae_skill_vs_trailing12": 0.14565026759371735,
+            "mean_predicted_monthly_volatility": 0.06769132866454662,
+            "qlike": 0.4952473691799531,
+            "qlike_skill_vs_trailing12": 0.09467987309988324,
+            "volatility_mae": 0.02818418164524625
+          },
+          "global": {
+            "mae_skill_vs_trailing12": 0.7320681687015349,
+            "mean_predicted_monthly_volatility": 0.04390628267642401,
+            "qlike": 0.12731958103264235,
+            "qlike_skill_vs_trailing12": 0.7672577656531503,
+            "volatility_mae": 0.00883881520111293
+          },
+          "har_proxy": {
+            "mae_skill_vs_trailing12": 0.46058581486740147,
+            "mean_predicted_monthly_volatility": 0.05365497085996169,
+            "qlike": 0.2976610657652324,
+            "qlike_skill_vs_trailing12": 0.4558708019428439,
+            "volatility_mae": 0.017794758749418025
+          },
+          "last_month": {
+            "mae_skill_vs_trailing12": 0.5975193861979387,
+            "mean_predicted_monthly_volatility": 0.04022503853695437,
+            "qlike": 0.43394207024795967,
+            "qlike_skill_vs_trailing12": 0.20674694192785525,
+            "volatility_mae": 0.013277451022473198
+          },
+          "trailing12": {
+            "mae_skill_vs_trailing12": 0,
+            "mean_predicted_monthly_volatility": 0.07039231993874152,
+            "qlike": 0.5470411564533717,
+            "qlike_skill_vs_trailing12": 0,
+            "volatility_mae": 0.03298904485621513
+          }
+        },
+        "n": 12
+      },
+      "2022": {
+        "mean_observed_monthly_volatility": 0.07193228772185155,
+        "models": {
+          "ewma94": {
+            "mae_skill_vs_trailing12": 0.42469002107689957,
+            "mean_predicted_monthly_volatility": 0.06088779835238108,
+            "qlike": 0.14557955313916732,
+            "qlike_skill_vs_trailing12": 0.7581345578645824,
+            "volatility_mae": 0.01334342327667633
+          },
+          "global": {
+            "mae_skill_vs_trailing12": -0.2032430144745372,
+            "mean_predicted_monthly_volatility": 0.04402493093153278,
+            "qlike": 0.7941510227890148,
+            "qlike_skill_vs_trailing12": -0.3194001774791946,
+            "volatility_mae": 0.027907356790318767
+          },
+          "har_proxy": {
+            "mae_skill_vs_trailing12": 0.15143283648960493,
+            "mean_predicted_monthly_volatility": 0.0597693017970846,
+            "qlike": 0.32661135774270855,
+            "qlike_skill_vs_trailing12": 0.45736884924098686,
+            "volatility_mae": 0.019681200146401928
+          },
+          "last_month": {
+            "mae_skill_vs_trailing12": 0.08973844696461486,
+            "mean_predicted_monthly_volatility": 0.06445510065847301,
+            "qlike": 0.28923588565313757,
+            "qlike_skill_vs_trailing12": 0.5194643488289158,
+            "volatility_mae": 0.021112105890065597
+          },
+          "trailing12": {
+            "mae_skill_vs_trailing12": 0,
+            "mean_predicted_monthly_volatility": 0.050854222259101634,
+            "qlike": 0.6019030740971214,
+            "qlike_skill_vs_trailing12": 0,
+            "volatility_mae": 0.023193450079995737
+          }
+        },
+        "n": 12
+      },
+      "2023": {
+        "mean_observed_monthly_volatility": 0.03872985578212881,
+        "models": {
+          "ewma94": {
+            "mae_skill_vs_trailing12": 0.09277864316741746,
+            "mean_predicted_monthly_volatility": 0.06223356458749146,
+            "qlike": 0.38412709466531175,
+            "qlike_skill_vs_trailing12": 0.09963724946457753,
+            "volatility_mae": 0.02350370880536266
+          },
+          "global": {
+            "mae_skill_vs_trailing12": 0.6749084678209551,
+            "mean_predicted_monthly_volatility": 0.04438106318959772,
+            "qlike": 0.10568118776891337,
+            "qlike_skill_vs_trailing12": 0.7522918684442859,
+            "volatility_mae": 0.00842226282470055
+          },
+          "har_proxy": {
+            "mae_skill_vs_trailing12": 0.3456171726279291,
+            "mean_predicted_monthly_volatility": 0.05525604643658764,
+            "qlike": 0.2445448044696201,
+            "qlike_skill_vs_trailing12": 0.4268068151421205,
+            "volatility_mae": 0.016953330414840904
+          },
+          "last_month": {
+            "mae_skill_vs_trailing12": 0.5347332607799737,
+            "mean_predicted_monthly_volatility": 0.047396622255318384,
+            "qlike": 0.19278709614870423,
+            "qlike_skill_vs_trailing12": 0.5481226849998115,
+            "volatility_mae": 0.012053832147016053
+          },
+          "trailing12": {
+            "mae_skill_vs_trailing12": 0,
+            "mean_predicted_monthly_volatility": 0.06463721414439452,
+            "qlike": 0.4266359247279847,
+            "qlike_skill_vs_trailing12": 0,
+            "volatility_mae": 0.02590735836226572
+          }
+        },
+        "n": 12
+      },
+      "2024": {
+        "mean_observed_monthly_volatility": 0.037211602894459433,
+        "models": {
+          "ewma94": {
+            "mae_skill_vs_trailing12": -0.8048775754087545,
+            "mean_predicted_monthly_volatility": 0.050761515754285454,
+            "qlike": 0.271870212840039,
+            "qlike_skill_vs_trailing12": -0.640535625165199,
+            "volatility_mae": 0.015302919309348502
+          },
+          "global": {
+            "mae_skill_vs_trailing12": -0.13736974280461234,
+            "mean_predicted_monthly_volatility": 0.044300209431375775,
+            "qlike": 0.16659238681585078,
+            "qlike_skill_vs_trailing12": -0.005261821799900979,
+            "volatility_mae": 0.009643356223256128
+          },
+          "har_proxy": {
+            "mae_skill_vs_trailing12": 0.019761342183859387,
+            "mean_predicted_monthly_volatility": 0.03735948586696433,
+            "qlike": 0.18496796962574477,
+            "qlike_skill_vs_trailing12": -0.11614487117074646,
+            "volatility_mae": 0.008311097267119228
+          },
+          "last_month": {
+            "mae_skill_vs_trailing12": -0.2014707834369207,
+            "mean_predicted_monthly_volatility": 0.03698096919319122,
+            "qlike": 0.3638228239828798,
+            "qlike_skill_vs_trailing12": -1.1954016137225763,
+            "volatility_mae": 0.010186846300260009
+          },
+          "trailing12": {
+            "mae_skill_vs_trailing12": 0,
+            "mean_predicted_monthly_volatility": 0.03774708228269253,
+            "qlike": 0.1657203956254605,
+            "qlike_skill_vs_trailing12": 0,
+            "volatility_mae": 0.008478646705931186
+          }
+        },
+        "n": 12
+      }
+    }
+  },
+  "source_sha256": "2ea687afb4b1b8f75c67bcb8b414a6bc5510e42d36b8671335b0fced2ae3b985",
+  "status": "RETROSPECTIVE_LAG_SENSITIVITY_NOT_PROSPECTIVE"
+}

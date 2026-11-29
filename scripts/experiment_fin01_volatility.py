@@ -19,7 +19,7 @@ def retrieve():
     if not raw or len(raw)>LIMIT: raise ValueError("Invalid archive size")
     return raw
 
-def parse(raw):
+def parse(raw,expected_last="202412",complete_through=None):
     with zipfile.ZipFile(io.BytesIO(raw)) as z:
         items=z.infolist()
         if sum(i.file_size for i in items)>40_000_000 or any(i.filename.startswith("/") or ".." in i.filename.split("/") for i in items):
@@ -46,10 +46,14 @@ def parse(raw):
         total=(vals[0]+vals[3])/100
         if not -1<total<1: raise ValueError("Unexpected return")
         out[month_index(s[:6])].append(float(total)**2)
-    if set(out)!=set(range(month_index("192607"),month_index("202412")+1)):
+    if not out: raise ValueError("No daily rows")
+    end=max(out) if expected_last is None else month_index(expected_last)
+    if set(out)!=set(range(month_index("192607"),end+1)):
         raise ValueError("Unexpected monthly coverage")
     counts={t:len(v) for t,v in out.items()}
-    if any(n<15 or n>31 for t,n in counts.items() if t>=month_index("195001")):
+    complete=end if complete_through is None else month_index(complete_through)
+    if complete>end: raise ValueError("Required complete month unavailable")
+    if any(n<15 or n>31 for t,n in counts.items() if month_index("195001")<=t<=complete):
         raise ValueError("Suspicious daily coverage")
     variances={t:math.fsum(v) for t,v in out.items()}
     if any(x<=0 or not math.isfinite(x) for x in variances.values()):
@@ -59,8 +63,9 @@ def parse(raw):
                       "last_month":month_name(max(counts)),
                       "min_daily_rows_since_1950":min(n for t,n in counts.items() if t>=month_index("195001"))}
 
-def predict(values,t):
-    past=[values[j] for j in range(month_index("195001"),t-1)]
+def predict(values,t,lag=2):
+    if lag not in (2,3): raise ValueError("Unregistered lag")
+    past=[values[j] for j in range(month_index("195001"),t-lag+1)]
     if len(past)<12 or any(x<=0 or not math.isfinite(x) for x in past):
         raise ValueError("Invalid training history")
     last=past[-1];avg3=math.fsum(past[-3:])/3;avg12=math.fsum(past[-12:])/12
@@ -88,8 +93,8 @@ def summary(rows):
         s["mae_skill_vs_trailing12"]=1-s["volatility_mae"]/base["volatility_mae"] if base["volatility_mae"] else None
     return {"n":n,"mean_observed_monthly_volatility":math.fsum(math.sqrt(y) for t,y,p in rows)/n,"models":models}
 
-def evaluate(values):
-    rows=[(t,values[t],predict(values,t)) for t in range(month_index("199001"),month_index("202412")+1)]
+def evaluate(values,lag=2):
+    rows=[(t,values[t],predict(values,t,lag)) for t in range(month_index("199001"),month_index("202412")+1)]
     report=summary(rows)
     report["periods"]={f"{a}-{b}":summary([row for row in rows if a<=row[0]//12<=b]) for a,b in [(1990,2004),(2005,2014),(2015,2024)]}
     report["years"]={str(y):summary([row for row in rows if row[0]//12==y]) for y in range(1990,2025)}
