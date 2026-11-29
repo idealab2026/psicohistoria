@@ -3,12 +3,14 @@ on:
   push:
     paths:
       - 'docs/mac01-fully-future-protocol.md'
+      - 'data/mac01-fully-future.json'
       - 'scripts/experiment_mac01_fully_future.py'
       - 'scripts/test_experiment_mac01_fully_future.py'
       - '.github/workflows/mac01-fully-future.yml'
   pull_request:
     paths:
       - 'docs/mac01-fully-future-protocol.md'
+      - 'data/mac01-fully-future.json'
       - 'scripts/experiment_mac01_fully_future.py'
       - 'scripts/test_experiment_mac01_fully_future.py'
       - '.github/workflows/mac01-fully-future.yml'
@@ -26,4 +28,4 @@ jobs:
       - run: python3 -m pip install openpyxl==3.1.5 et-xmlfile==2.0.0
       - run: python3 -B scripts/audit_public.py
       - run: python3 -B -m unittest discover -s scripts -p 'test_experiment_mac01_fully_future.py' -v
-      - run: python3 -B scripts/experiment_mac01_fully_future.py
+      - run: python3 -B scripts/experiment_mac01_fully_future.py --check
