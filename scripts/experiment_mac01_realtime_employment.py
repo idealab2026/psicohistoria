@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """MAC-01A official vintage census and employment contraction benchmark."""
-import hashlib,io,json,math,re,zipfile
+import hashlib,io,json,math,re,zipfile,sys
+from pathlib import Path
 from datetime import datetime,date,timezone
 from html.parser import HTMLParser
 from urllib.parse import urljoin,urlsplit
@@ -172,6 +173,9 @@ def run():
                 "results":evaluate(panel),"new_forecasts":0,"modified_forecasts":0}
     finally:
         for b in books.values(): b.close()
+    if "--check" in sys.argv:
+        frozen=json.loads((Path(__file__).resolve().parents[1]/"data/mac01-realtime-employment.json").read_text())
+        if report!=frozen: raise ValueError("Frozen MAC-01A report or source changed")
     print("MAC01_EMPLOY_BEGIN",flush=True)
     print(json.dumps(report,sort_keys=True,indent=2,allow_nan=False))
     print("MAC01_EMPLOY_END",flush=True)
