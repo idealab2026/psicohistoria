@@ -222,6 +222,8 @@ REPOSITORY |= {"docs/fin-dic2026-candidate-protocol.md", "scripts/generate_fin_d
 REPOSITORY |= {"docs/fin01-publication-lag-protocol.md", "scripts/experiment_fin01_publication_lag.py", "scripts/test_experiment_fin01_publication_lag.py", ".github/workflows/fin01-publication-lag.yml"}
 # FIN-01 source-separated revision research; no raw observations.
 REPOSITORY |= {"docs/fin01-vintage-extension-protocol.md", "scripts/experiment_fin01_vintage_extension.py", "scripts/test_experiment_fin01_vintage_extension.py"}
+# MAC-DEC2026 frozen issuance and evidence, no raw payroll observations.
+REPOSITORY |= {"data/forecast-mac-dec2026-feb2027.json", "data/forecast-mac-dec2026-feb2027-manifest.json", "scripts/audit_mac_dec2026_issuance.py"}
 # MAC-DEC2026 pretarget candidate only, no raw payroll observations.
 REPOSITORY |= {"docs/mac-dec2026-feb2027-candidate-protocol.md", "scripts/generate_mac_dec2026_candidate.py", "scripts/test_generate_mac_dec2026_candidate.py", ".github/workflows/mac-dec2026-candidate.yml"}
 # MAC-01B fully future employment horizon, aggregate-only research.
