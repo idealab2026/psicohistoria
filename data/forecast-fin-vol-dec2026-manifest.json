@@ -1,0 +1,19 @@
+{
+  "schema": "idealab.psico.fin_vol_dec2026.publication.v1",
+  "status": "ISSUED_EXPERIMENTAL_UNRESOLVED",
+  "candidate_file": "data/forecast-fin-vol-dec2026.json",
+  "candidate_sha256": "a6ed3a9b38099b98b5d137aa60de48a123d580e499f0ed24afbe5e0cbefc75b2",
+  "candidate_run_id": "46267979483",
+  "candidate_job_id": "141362164435",
+  "candidate_run_head": "fc2c8c522c5150a4a2bf4cf0b37e7cdcb8162bbe",
+  "protocol_commit": "7fc22715fb21b9cb8bc99da15f2918eec5d54679",
+  "first_public_candidate_at_utc": "2026-11-29T13:34:37Z",
+  "first_document_commit": "3f55b5754da511c8ae04e8b200b462b1d7b58512",
+  "document_published_at_utc": "2026-11-29T14:10:04Z",
+  "publication_deadline_utc": "2026-12-01T00:00:00Z",
+  "repository_visibility": "public",
+  "time_evidence_note": "Public GitHub run completion and first document commit metadata, not independent notarization; main integration pending.",
+  "independently_notarized": false,
+  "outcomes_resolved": 0,
+  "demonstrated_predictive_skill": false
+}

@@ -1,0 +1,19 @@
+{
+  "schema": "idealab.psico.mac_dec2026_feb2027.publication.v1",
+  "status": "ISSUED_EXPERIMENTAL_UNRESOLVED",
+  "candidate_file": "data/forecast-mac-dec2026-feb2027.json",
+  "candidate_sha256": "f487a801232d44d706709b245a003be4e3aa2f1aee01c05e281785d2990ffed1",
+  "candidate_run_id": "46265979734",
+  "candidate_job_id": "141355929274",
+  "candidate_run_head": "55edb7ab95c8d77c03fcd52aa6c2ab1876bf6a01",
+  "protocol_commit": "2fcf19c24c5d8b72bdd37f92d83894f85fe3cefa",
+  "first_public_candidate_at_utc": "2026-11-29T13:15:06Z",
+  "first_document_commit": "12dfa704117120b88aec9bf3b6b6a56b93c5e7f8",
+  "document_published_at_utc": "2026-11-29T13:16:21Z",
+  "publication_deadline_utc": "2026-12-01T00:00:00Z",
+  "repository_visibility": "public",
+  "time_evidence_note": "Public GitHub run completion and first document commit metadata, not independent notarization; main integration pending.",
+  "independently_notarized": false,
+  "outcomes_resolved": 0,
+  "demonstrated_predictive_skill": false
+}

@@ -1,0 +1,16 @@
+name: FIN-VOL-DEC2026 immutable issuance audit
+on:
+  push:
+    paths:
+      - 'data/forecast-fin-vol-dec2026*.json'
+      - 'scripts/audit_fin_vol_dec2026_issuance.py'
+      - '.github/workflows/fin-vol-dec2026-candidate.yml'
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 -B scripts/audit_fin_vol_dec2026_issuance.py

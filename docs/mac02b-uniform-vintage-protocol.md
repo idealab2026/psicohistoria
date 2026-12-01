@@ -1,0 +1,7 @@
+# MAC-02B — Uniform alternative GDP vintage calendar (2026-11-29)
+
+Registered after observing MAC-02A coverage failure but before any GDP score was emitted. Exact same source hash 0e56c98420f66bb9b317665fe64d7fcbacf93dc2fa770c9e17ab491f57a1757f. Preserve MAC-02A blocked status (one missing source cell used in two contexts); no imputation or cohort deletion. Apply a new uniform calendar to every target quarter, not only the gap:
+- Origin vintage: middle calendar month of preceding quarter (February/May/August/November). GDP features through q-2, unchanged.
+- Resolution vintage: first calendar month of second quarter following target (q+2; January/April/July/October), both levels from that single vintage.
+- Train origins from 1970Q1 through q-3 inclusive, since their resolution vintage is at latest first month of the preceding quarter, strictly before its middle-month origin.
+- Same 140 evaluation targets, five models, k=12, 40-quarter reference, primary joint Brier vs recent, mandatory global comparator, same metrics and slices. Check all 220 quarters' required cells before evaluating. If any missing, block; no fallback or further tuning. New endpoint has a different resolution vintage and cannot be considered a replication of MAC-02A. Earlier feature availability is conservative; historical vintage date is not separately authenticated. No prospective skill claim, no issued forecast modification.

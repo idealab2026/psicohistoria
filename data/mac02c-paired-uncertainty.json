@@ -1,0 +1,112 @@
+{
+  "status": "EXPLORATORY_PAIRED_BLOCK_BOOTSTRAP_NOT_INDEPENDENT",
+  "seed": 27012026,
+  "draws_per_block_length": 20000,
+  "years": 35,
+  "comparisons": {
+    "joint_recent": {
+      "point": 0.0223624848730426,
+      "blocks": {
+        "1": {
+          "interval": [
+            -0.0282743906394316,
+            0.07165467238729228
+          ],
+          "positive_fraction": 0.81215
+        },
+        "3": {
+          "interval": [
+            -0.04521136555270777,
+            0.07630111135415174
+          ],
+          "positive_fraction": 0.75695
+        },
+        "5": {
+          "interval": [
+            -0.05035187978303579,
+            0.07152085476328918
+          ],
+          "positive_fraction": 0.75305
+        }
+      }
+    },
+    "joint_global": {
+      "point": 0.009583012786801182,
+      "blocks": {
+        "1": {
+          "interval": [
+            -0.0294673004188426,
+            0.09214409976507576
+          ],
+          "positive_fraction": 0.6694
+        },
+        "3": {
+          "interval": [
+            -0.030808798688178207,
+            0.10104486122763223
+          ],
+          "positive_fraction": 0.65035
+        },
+        "5": {
+          "interval": [
+            -0.031849382720247954,
+            0.09584798535277239
+          ],
+          "positive_fraction": 0.644
+        }
+      }
+    },
+    "negative_recent": {
+      "point": 0.034837867903415476,
+      "blocks": {
+        "1": {
+          "interval": [
+            -0.0367098088257789,
+            0.1020508893387484
+          ],
+          "positive_fraction": 0.8333
+        },
+        "3": {
+          "interval": [
+            -0.05346576718515972,
+            0.10342259683094401
+          ],
+          "positive_fraction": 0.78395
+        },
+        "5": {
+          "interval": [
+            -0.05566370695722389,
+            0.09930404339285137
+          ],
+          "positive_fraction": 0.7854
+        }
+      }
+    },
+    "joint_recent_ll": {
+      "point": 0.04048636791955018,
+      "blocks": {
+        "1": {
+          "interval": [
+            -0.044945494543726205,
+            0.10848662262976949
+          ],
+          "positive_fraction": 0.8295
+        },
+        "3": {
+          "interval": [
+            -0.06877853288136326,
+            0.12098526918696617
+          ],
+          "positive_fraction": 0.76645
+        },
+        "5": {
+          "interval": [
+            -0.07352560501441507,
+            0.12128791969215824
+          ],
+          "positive_fraction": 0.76335
+        }
+      }
+    }
+  }
+}

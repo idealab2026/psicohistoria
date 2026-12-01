@@ -214,6 +214,44 @@ REPOSITORY |= {
     "scripts/test_monitor_dec2026_pilot.py",
     ".github/workflows/dec2026-monitor.yml",
 }
+# FIN-DIC2026 frozen issuance and evidence, no raw source data.
+REPOSITORY |= {"data/forecast-fin-dic2026.json", "data/forecast-fin-dic2026-manifest.json", "scripts/audit_fin_dic2026_issuance.py", ".github/workflows/fin-dic2026-immutable.yml"}
+# FIN-DIC2026 pretarget candidate experiment; not a Pages release.
+REPOSITORY |= {"docs/fin-dic2026-candidate-protocol.md", "scripts/generate_fin_dic2026_candidate.py", "scripts/test_generate_fin_dic2026_candidate.py"}
+# FIN-01 publication lag and current archive census; no issued forecasts or raw data.
+REPOSITORY |= {"docs/fin01-publication-lag-protocol.md", "scripts/experiment_fin01_publication_lag.py", "scripts/test_experiment_fin01_publication_lag.py", ".github/workflows/fin01-publication-lag.yml"}
+# FIN-01 source-separated revision research; no raw observations.
+REPOSITORY |= {"docs/fin01-vintage-extension-protocol.md", "scripts/experiment_fin01_vintage_extension.py", "scripts/test_experiment_fin01_vintage_extension.py"}
+# MAC-DEC2026 frozen issuance and evidence, no raw payroll observations.
+REPOSITORY |= {"data/forecast-mac-dec2026-feb2027.json", "data/forecast-mac-dec2026-feb2027-manifest.json", "scripts/audit_mac_dec2026_issuance.py"}
+# MAC-DEC2026 pretarget candidate only, no raw payroll observations.
+REPOSITORY |= {"docs/mac-dec2026-feb2027-candidate-protocol.md", "scripts/generate_mac_dec2026_candidate.py", "scripts/test_generate_mac_dec2026_candidate.py", ".github/workflows/mac-dec2026-candidate.yml"}
+# MAC-02C availability-aware calendar and frozen second coverage failure.
+REPOSITORY |= {"data/mac02c-availability-aware.json", "data/mac02c-paired-uncertainty.json", "docs/mac02c-availability-aware-protocol.md", "data/mac02b-coverage-blocked.json", "scripts/experiment_mac02c_availability_aware.py", "scripts/test_experiment_mac02c_availability_aware.py"}
+# MAC-02B uniform alternative calendar and frozen coverage failure; no raw observations.
+REPOSITORY |= {"docs/mac02b-uniform-vintage-protocol.md", "data/mac02a-coverage-blocked.json", "scripts/experiment_mac02b_uniform_vintage.py", "scripts/test_experiment_mac02b_uniform_vintage.py"}
+# MAC-02A real GDP quarterly vintage research, no raw observations.
+REPOSITORY |= {"docs/mac02-real-gdp-protocol.md", "scripts/experiment_mac02_real_gdp.py", "scripts/test_experiment_mac02_real_gdp.py", ".github/workflows/mac02-real-gdp.yml"}
+# MAC-01B fully future employment horizon, aggregate-only research.
+REPOSITORY |= {"data/mac01-fully-future.json", "docs/mac01-fully-future-protocol.md", "scripts/experiment_mac01_fully_future.py", "scripts/test_experiment_mac01_fully_future.py", ".github/workflows/mac01-fully-future.yml"}
+# FIN-MAC-01 matched incremental information research only.
+REPOSITORY |= {"data/fin-mac-employment-bridge.json", "docs/fin-mac-employment-bridge-protocol.md", "scripts/experiment_fin_mac_employment_bridge.py", "scripts/test_experiment_fin_mac_employment_bridge.py", ".github/workflows/fin-mac-employment-bridge.yml"}
+# MAC-01A real-time employment vintage research, no raw source observations.
+REPOSITORY |= {"data/mac01-realtime-employment.json", "data/mac01-source-census.json", "docs/mac01-realtime-employment-protocol.md", "scripts/experiment_mac01_realtime_employment.py", "scripts/test_experiment_mac01_realtime_employment.py", ".github/workflows/mac01-realtime-employment.yml"}
+# FIN-01 paired uncertainty, aggregate-only replay.
+REPOSITORY |= {"docs/fin01-paired-uncertainty.md", "scripts/experiment_fin01_paired_uncertainty.py"}
+# FIN-01C direction and expected return, aggregate research only.
+REPOSITORY |= {"data/fin01-direction.json", "docs/fin01-direction-protocol.md", "scripts/experiment_fin01_direction.py", "scripts/test_experiment_fin01_direction.py", ".github/workflows/fin01-direction.yml"}
+# FIN-VOL-DEC2026 frozen issuance and evidence.
+REPOSITORY |= {"data/forecast-fin-vol-dec2026.json", "data/forecast-fin-vol-dec2026-manifest.json", "scripts/audit_fin_vol_dec2026_issuance.py"}
+# FIN-VOL-DEC2026 preregistered candidate and frozen aggregate results.
+REPOSITORY |= {"data/fin-vol-dec2026-source-census.json", "data/fin-vol-lag3.json", "docs/fin-vol-dec2026-candidate-protocol.md", "scripts/generate_fin_vol_dec2026_candidate.py", "scripts/test_generate_fin_vol_dec2026_candidate.py", ".github/workflows/fin-vol-dec2026-candidate.yml"}
+# FIN-VOL-DEC2026 source census and lag sensitivity, aggregate research only.
+REPOSITORY |= {"docs/fin01-volatility-dec2026-protocol.md", "scripts/experiment_fin_vol_dec2026_census.py", "scripts/test_experiment_fin_vol_dec2026_census.py", ".github/workflows/fin-vol-dec2026-census.yml"}
+# FIN-01B realized volatility; aggregate research only.
+REPOSITORY |= {"data/fin01-volatility.json", "docs/fin01-volatility-protocol.md", "scripts/experiment_fin01_volatility.py", "scripts/test_experiment_fin01_volatility.py", ".github/workflows/fin01-volatility.yml"}
+# FIN-01 aggregate-only historical financial research; raw market observations are not redistributed.
+REPOSITORY |= {"data/fin01-monthly-downside.json", "docs/fin01-monthly-downside-protocol.md", "scripts/experiment_fin01_monthly_downside.py", "scripts/test_experiment_fin01_monthly_downside.py", ".github/workflows/fin01-monthly-downside.yml"}
 # COUP 2025 retrospective extension; no issued forecasts or event data.
 REPOSITORY |= {"scripts/experiment_coup2025_temporal_extension.py", "scripts/test_experiment_coup2025_temporal_extension.py", "docs/coup2025-temporal-extension-protocol.md", "data/coup2025-temporal-extension.json"}
 # COUP fixed-roster score sensitivity, aggregate-only research.

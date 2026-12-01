@@ -1,0 +1,28 @@
+name: FIN-VOL-DEC2026 source census and lag sensitivity
+on:
+  push:
+    paths:
+      - 'docs/fin01-volatility-dec2026-protocol.md'
+      - 'scripts/experiment_fin_vol_dec2026_census.py'
+      - 'scripts/test_experiment_fin_vol_dec2026_census.py'
+      - '.github/workflows/fin-vol-dec2026-census.yml'
+  pull_request:
+    paths:
+      - 'docs/fin01-volatility-dec2026-protocol.md'
+      - 'scripts/experiment_fin_vol_dec2026_census.py'
+      - 'scripts/test_experiment_fin_vol_dec2026_census.py'
+      - '.github/workflows/fin-vol-dec2026-census.yml'
+permissions:
+  contents: read
+jobs:
+  benchmark:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python3 -B scripts/audit_public.py
+      - run: python3 -B -m unittest discover -s scripts -p 'test_experiment_fin*vol*.py' -v
+      - run: python3 -B scripts/experiment_fin_vol_dec2026_census.py

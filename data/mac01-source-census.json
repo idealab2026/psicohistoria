@@ -1,0 +1,47 @@
+{
+  "employ": {
+    "bytes": 2244441,
+    "observed_at_utc": "2026-11-29T09:38:51.938022+00:00",
+    "page_sha256": "35ff04fd544b090e5c6042c77796be54106eda1552cb72a79751f565ca8d78e5",
+    "sha256": "2c12e798f5665982d7eccdb180aee3d73b77f95e1d4c642abc542ea35898b519",
+    "sheets": [
+      {
+        "columns": 745,
+        "name": "employ",
+        "rows": 1055
+      }
+    ],
+    "status": "ORIGINAL_WORKBOOK_BYTES_OBSERVED",
+    "url": "https://www.philadelphiafed.org/-/media/FRBP/Assets/Surveys-And-Data/real-time-data/data-files/xlsx/employMvMd.xlsx?sc_lang=en&hash=A6D136FEA6973CAB4E1B80A58725AFC1"
+  },
+  "routput": {
+    "bytes": 701567,
+    "observed_at_utc": "2026-11-29T09:38:53.138549+00:00",
+    "page_sha256": "5736b497d1018bfe0e094da57e9be8ce0a580cc4fe5692a805b93b4740289256",
+    "sha256": "0e56c98420f66bb9b317665fe64d7fcbacf93dc2fa770c9e17ab491f57a1757f",
+    "sheets": [
+      {
+        "columns": 735,
+        "name": "routput",
+        "rows": 320
+      }
+    ],
+    "status": "ORIGINAL_WORKBOOK_BYTES_OBSERVED",
+    "url": "https://www.philadelphiafed.org/-/media/FRBP/Assets/Surveys-And-Data/real-time-data/data-files/xlsx/routputMvQd.xlsx?sc_lang=en&hash=B3AD0AED9E268AA077E8D9B8AAF2AC83"
+  },
+  "ruc": {
+    "bytes": 579372,
+    "observed_at_utc": "2026-11-29T09:38:52.833955+00:00",
+    "page_sha256": "ad5c6a7acca77c66402c33fc4ed8295e2a44b761869baa8e403045e1dc58976d",
+    "sha256": "6d71ed02af7c0615104702115554c99f52e470a022c461b6acb56d5c8c5c4072",
+    "sheets": [
+      {
+        "columns": 246,
+        "name": "ruc",
+        "rows": 959
+      }
+    ],
+    "status": "ORIGINAL_WORKBOOK_BYTES_OBSERVED",
+    "url": "https://www.philadelphiafed.org/-/media/FRBP/Assets/Surveys-And-Data/real-time-data/data-files/xlsx/rucQvMd.xlsx?sc_lang=en&hash=A96BC0C2253B04EAEB8C4DC42D4F5CBA"
+  }
+}
