@@ -236,6 +236,8 @@ REPOSITORY |= {"docs/mac02b-uniform-vintage-protocol.md", "data/mac02a-coverage-
 REPOSITORY |= {"docs/mac02-real-gdp-protocol.md", "scripts/experiment_mac02_real_gdp.py", "scripts/test_experiment_mac02_real_gdp.py", ".github/workflows/mac02-real-gdp.yml"}
 # MAC-01B fully future employment horizon, aggregate-only research.
 REPOSITORY |= {"data/mac01-fully-future.json", "docs/mac01-fully-future-protocol.md", "scripts/experiment_mac01_fully_future.py", "scripts/test_experiment_mac01_fully_future.py", ".github/workflows/mac01-fully-future.yml"}
+# FIN-MAC-01 matched incremental information research only.
+REPOSITORY |= {"data/fin-mac-employment-bridge.json", "docs/fin-mac-employment-bridge-protocol.md", "scripts/experiment_fin_mac_employment_bridge.py", "scripts/test_experiment_fin_mac_employment_bridge.py", ".github/workflows/fin-mac-employment-bridge.yml"}
 # MAC-01A real-time employment vintage research, no raw source observations.
 REPOSITORY |= {"data/mac01-realtime-employment.json", "data/mac01-source-census.json", "docs/mac01-realtime-employment-protocol.md", "scripts/experiment_mac01_realtime_employment.py", "scripts/test_experiment_mac01_realtime_employment.py", ".github/workflows/mac01-realtime-employment.yml"}
 # FIN-01 paired uncertainty, aggregate-only replay.

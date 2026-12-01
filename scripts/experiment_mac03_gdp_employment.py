@@ -17,6 +17,7 @@ def key(g,e,q):
 
 def conditional(train,key,predicate,prior):
     group=[y for k,y in train if predicate(k,key)]
+    if not group:return prior,0
     return (sum(group)+12*prior)/(len(group)+12),len(group)
 
 def predict(train,k):
