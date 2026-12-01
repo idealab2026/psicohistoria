@@ -227,7 +227,7 @@ REPOSITORY |= {"data/forecast-mac-dec2026-feb2027.json", "data/forecast-mac-dec2
 # MAC-DEC2026 pretarget candidate only, no raw payroll observations.
 REPOSITORY |= {"docs/mac-dec2026-feb2027-candidate-protocol.md", "scripts/generate_mac_dec2026_candidate.py", "scripts/test_generate_mac_dec2026_candidate.py", ".github/workflows/mac-dec2026-candidate.yml"}
 # MAC-02C availability-aware calendar and frozen second coverage failure.
-REPOSITORY |= {"docs/mac02c-availability-aware-protocol.md", "data/mac02b-coverage-blocked.json", "scripts/experiment_mac02c_availability_aware.py", "scripts/test_experiment_mac02c_availability_aware.py"}
+REPOSITORY |= {"data/mac02c-availability-aware.json", "data/mac02c-paired-uncertainty.json", "docs/mac02c-availability-aware-protocol.md", "data/mac02b-coverage-blocked.json", "scripts/experiment_mac02c_availability_aware.py", "scripts/test_experiment_mac02c_availability_aware.py"}
 # MAC-02B uniform alternative calendar and frozen coverage failure; no raw observations.
 REPOSITORY |= {"docs/mac02b-uniform-vintage-protocol.md", "data/mac02a-coverage-blocked.json", "scripts/experiment_mac02b_uniform_vintage.py", "scripts/test_experiment_mac02b_uniform_vintage.py"}
 # MAC-02A real GDP quarterly vintage research, no raw observations.
