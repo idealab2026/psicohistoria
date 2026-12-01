@@ -1,9 +1,13 @@
-name: MAC-02 GDP coverage replay and uniform alternative
+name: MAC-02 GDP availability-aware and coverage replay
 on:
   push:
     paths:
       - 'docs/mac02-real-gdp-protocol.md'
       - 'docs/mac02b-uniform-vintage-protocol.md'
+      - 'docs/mac02c-availability-aware-protocol.md'
+      - 'data/mac02b-coverage-blocked.json'
+      - 'scripts/experiment_mac02c_availability_aware.py'
+      - 'scripts/test_experiment_mac02c_availability_aware.py'
       - 'data/mac02a-coverage-blocked.json'
       - 'scripts/experiment_mac02b_uniform_vintage.py'
       - 'scripts/test_experiment_mac02b_uniform_vintage.py'
@@ -14,6 +18,10 @@ on:
     paths:
       - 'docs/mac02-real-gdp-protocol.md'
       - 'docs/mac02b-uniform-vintage-protocol.md'
+      - 'docs/mac02c-availability-aware-protocol.md'
+      - 'data/mac02b-coverage-blocked.json'
+      - 'scripts/experiment_mac02c_availability_aware.py'
+      - 'scripts/test_experiment_mac02c_availability_aware.py'
       - 'data/mac02a-coverage-blocked.json'
       - 'scripts/experiment_mac02b_uniform_vintage.py'
       - 'scripts/test_experiment_mac02b_uniform_vintage.py'
@@ -35,4 +43,5 @@ jobs:
       - run: python3 -B scripts/audit_public.py
       - run: python3 -B -m unittest discover -s scripts -p 'test_experiment_mac02_real_gdp.py' -v
       - run: python3 -B -m unittest discover -s scripts -p 'test_experiment_mac02b_uniform_vintage.py' -v
-      - run: python3 -B scripts/experiment_mac02b_uniform_vintage.py
+      - run: python3 -B -m unittest discover -s scripts -p 'test_experiment_mac02c_availability_aware.py' -v
+      - run: python3 -B scripts/experiment_mac02c_availability_aware.py
