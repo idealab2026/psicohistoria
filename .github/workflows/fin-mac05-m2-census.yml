@@ -1,0 +1,64 @@
+name: FIN-MAC-05 M2 source census
+on:
+  push:
+    branches:
+      - 'research/fin-mac05-m2-census'
+    paths:
+      - 'scripts/census_fin_mac05_m2.py'
+      - '.github/workflows/fin-mac05-m2-census.yml'
+permissions:
+  contents: read
+jobs:
+  source-probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python3 -B scripts/census_fin_mac05_m2.py --self-test
+      - run: |
+          python3 -B scripts/census_fin_mac05_m2.py > m2-probe.json
+          cat m2-probe.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: fin-mac05-m2-probe
+          path: m2-probe.json
+          if-no-files-found: warn
+      - run: |
+          python3 - <<'PY'
+          import json
+          with open('m2-probe.json') as f:
+              d=json.load(f)
+          assert len(d['months'])==5
+          assert d['new_forecasts']==d['modified_forecasts']==0
+          assert d['eligible']>=1 and d['vintage_list'].get('count',0)>0
+          PY
+  full-census:
+    needs: source-probe
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python3 -B scripts/census_fin_mac05_m2.py --full > m2-full.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: fin-mac05-m2-full
+          path: m2-full.json
+          if-no-files-found: warn
+      - run: |
+          python3 - <<'PY'
+          import json
+          with open('m2-full.json') as f:
+              d=json.load(f)
+          assert d['full'] and len(d['months'])==538
+          assert d['new_forecasts']==d['modified_forecasts']==0
+          print(json.dumps({k:v for k,v in d.items() if k!='months'},indent=2))
+          assert d['eligible']>=123
+          PY
