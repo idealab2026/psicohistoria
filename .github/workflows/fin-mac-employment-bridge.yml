@@ -1,0 +1,31 @@
+name: FIN-MAC-01 employment information bridge
+on:
+  push:
+    paths:
+      - 'docs/fin-mac-employment-bridge-protocol.md'
+      - 'data/fin-mac-employment-bridge.json'
+      - 'scripts/experiment_fin_mac_employment_bridge.py'
+      - 'scripts/test_experiment_fin_mac_employment_bridge.py'
+      - '.github/workflows/fin-mac-employment-bridge.yml'
+  pull_request:
+    paths:
+      - 'docs/fin-mac-employment-bridge-protocol.md'
+      - 'data/fin-mac-employment-bridge.json'
+      - 'scripts/experiment_fin_mac_employment_bridge.py'
+      - 'scripts/test_experiment_fin_mac_employment_bridge.py'
+      - '.github/workflows/fin-mac-employment-bridge.yml'
+permissions:
+  contents: read
+jobs:
+  benchmark:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python3 -m pip install openpyxl==3.1.5 et-xmlfile==2.0.0
+      - run: python3 -B scripts/audit_public.py
+      - run: python3 -B -m unittest discover -s scripts -p 'test_experiment_fin_mac_employment_bridge.py' -v
+      - run: python3 -B scripts/experiment_fin_mac_employment_bridge.py --check
