@@ -1,0 +1,51 @@
+name: MAC-02 GDP availability-aware and coverage replay
+on:
+  push:
+    paths:
+      - 'docs/mac02-real-gdp-protocol.md'
+      - 'docs/mac02b-uniform-vintage-protocol.md'
+      - 'docs/mac02c-availability-aware-protocol.md'
+      - 'data/mac02c-availability-aware.json'
+      - 'data/mac02c-paired-uncertainty.json'
+      - 'data/mac02b-coverage-blocked.json'
+      - 'scripts/experiment_mac02c_availability_aware.py'
+      - 'scripts/test_experiment_mac02c_availability_aware.py'
+      - 'data/mac02a-coverage-blocked.json'
+      - 'scripts/experiment_mac02b_uniform_vintage.py'
+      - 'scripts/test_experiment_mac02b_uniform_vintage.py'
+      - 'scripts/experiment_mac02_real_gdp.py'
+      - 'scripts/test_experiment_mac02_real_gdp.py'
+      - '.github/workflows/mac02-real-gdp.yml'
+  pull_request:
+    paths:
+      - 'docs/mac02-real-gdp-protocol.md'
+      - 'docs/mac02b-uniform-vintage-protocol.md'
+      - 'docs/mac02c-availability-aware-protocol.md'
+      - 'data/mac02c-availability-aware.json'
+      - 'data/mac02c-paired-uncertainty.json'
+      - 'data/mac02b-coverage-blocked.json'
+      - 'scripts/experiment_mac02c_availability_aware.py'
+      - 'scripts/test_experiment_mac02c_availability_aware.py'
+      - 'data/mac02a-coverage-blocked.json'
+      - 'scripts/experiment_mac02b_uniform_vintage.py'
+      - 'scripts/test_experiment_mac02b_uniform_vintage.py'
+      - 'scripts/experiment_mac02_real_gdp.py'
+      - 'scripts/test_experiment_mac02_real_gdp.py'
+      - '.github/workflows/mac02-real-gdp.yml'
+permissions:
+  contents: read
+jobs:
+  benchmark:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python3 -m pip install openpyxl==3.1.5 et-xmlfile==2.0.0
+      - run: python3 -B scripts/audit_public.py
+      - run: python3 -B -m unittest discover -s scripts -p 'test_experiment_mac02_real_gdp.py' -v
+      - run: python3 -B -m unittest discover -s scripts -p 'test_experiment_mac02b_uniform_vintage.py' -v
+      - run: python3 -B -m unittest discover -s scripts -p 'test_experiment_mac02c_availability_aware.py' -v
+      - run: python3 -B scripts/experiment_mac02c_availability_aware.py --check
