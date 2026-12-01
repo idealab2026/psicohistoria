@@ -1,0 +1,42 @@
+name: FIN-MAC-04 VIX matched benchmark
+on:
+  push:
+    branches:
+      - 'research/fin-mac04-vix-backtest'
+    paths:
+      - 'scripts/experiment_fin_mac04_vix.py'
+      - '.github/workflows/fin-mac04-vix-backtest.yml'
+permissions:
+  contents: read
+jobs:
+  synthetic:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          python3 -B scripts/census_fin_mac04_vix.py --self-test
+          python3 -B scripts/experiment_fin_mac04_vix.py --self-test
+  historical:
+    needs: synthetic
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Recover source and evaluate within the same runner
+        run: |
+          python3 -B scripts/census_fin_mac04_vix.py --full > /tmp/vix-full.json
+          python3 -B scripts/experiment_fin_mac04_vix.py /tmp/vix-full.json > vix-backtest.json
+          cat vix-backtest.json
+          rm /tmp/vix-full.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: fin-mac04-vix-backtest
+          path: vix-backtest.json
+          if-no-files-found: error
