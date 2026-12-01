@@ -44,3 +44,42 @@ jobs:
           for s in ('T10Y3M', 'DGS10', 'DGS3MO'):
               assert d['vintage_lists'][s].get('count', 0) > 0, s
           PY
+  full-census:
+    needs: source-probe
+    if: github.event_name == 'push'
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Complete source census
+        run: python3 -B scripts/census_fin_mac02_vintages.py --full > fin-mac02-full.json
+      - name: Preserve complete source evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: fin-mac02-full
+          path: fin-mac02-full.json
+          if-no-files-found: warn
+      - name: Summarize coverage and overlap
+        run: |
+          python3 - <<'PY'
+          import json
+          with open('fin-mac02-full.json') as f:
+              d = json.load(f)
+          assert d['full'] and len(d['months']) == 234
+          assert d['new_forecasts'] == d['modified_forecasts'] == 0
+          overlap = [r for r in d['months'] if r['direct_mean'] is not None and r['rebuilt_mean'] is not None]
+          print(json.dumps({
+              'direct_eligible': d['direct_eligible'],
+              'rebuilt_eligible': d['rebuilt_eligible'],
+              'overlap': len(overlap),
+              'max_abs_spread_difference_pp': max((abs(r['direct_mean']-r['rebuilt_mean']) for r in overlap), default=None),
+              'inversion_disagreements': sum(r['direct_inversion'] != r['rebuilt_inversion'] for r in overlap),
+              'reconstructed_inverted_months': sum(r['rebuilt_inversion'] is True for r in d['months']),
+              'failed_snapshots': sum(s['status'] in ('FETCH_OR_PARSE_FAILED','VINTAGE_LIST_UNAVAILABLE') for r in d['months'] for s in r['series'].values())
+          }, indent=2))
+          assert d['rebuilt_eligible'] >= 123, 'Insufficient eligible months for training plus embargo'
+          PY
