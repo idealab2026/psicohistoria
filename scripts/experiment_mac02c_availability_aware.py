@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """MAC-02C availability-aware, outcome-blind GDP feature calendar."""
-import json
+import json,sys
 from collections import Counter
 from pathlib import Path
 from experiment_mac02_real_gdp import capture,parse_gdp,quarter,end_vintage,qname,name,predict,summary,SHA,coverage
@@ -81,5 +81,8 @@ def run():
         "results":results,"new_forecasts":0,"modified_forecasts":0}
 if __name__=="__main__":
     print("MAC02C_GDP_BEGIN",flush=True)
-    print(json.dumps(run(),sort_keys=True,indent=2,allow_nan=False))
+    report=run()
+    if "--check" in sys.argv and report!=json.loads((ROOT/"data/mac02c-availability-aware.json").read_text()):
+        raise ValueError("Frozen GDP benchmark changed")
+    print(json.dumps(report,sort_keys=True,indent=2,allow_nan=False))
     print("MAC02C_GDP_END",flush=True)
