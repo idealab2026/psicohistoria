@@ -1,0 +1,18 @@
+{
+  "status": "BLOCKED_PREREGISTERED_COVERAGE",
+  "source_sha256": "0e56c98420f66bb9b317665fe64d7fcbacf93dc2fa770c9e17ab491f57a1757f",
+  "run_id": 46272767980,
+  "job_id": 141377150067,
+  "coverage": {
+    "target_quarters_checked": 220,
+    "missing_features": [
+      {
+        "missing_observation": "1995Q4",
+        "target_quarter": "1996Q2",
+        "vintage": "1996-02"
+      }
+    ],
+    "missing_resolution": []
+  },
+  "scores_emitted": 0
+}
