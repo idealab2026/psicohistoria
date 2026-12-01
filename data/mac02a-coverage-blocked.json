@@ -1,0 +1,24 @@
+{
+  "status": "BLOCKED_PREREGISTERED_COVERAGE",
+  "source_sha256": "0e56c98420f66bb9b317665fe64d7fcbacf93dc2fa770c9e17ab491f57a1757f",
+  "run_id": 46272320489,
+  "job_id": 141375757662,
+  "coverage": {
+    "target_quarters_checked": 220,
+    "missing_features": [
+      {
+        "missing_observation": "2003Q3",
+        "target_quarter": "2004Q1",
+        "vintage": "2003-12"
+      }
+    ],
+    "missing_resolution": [
+      {
+        "missing_observation": "2003Q3",
+        "target_quarter": "2003Q3",
+        "vintage": "2003-12"
+      }
+    ]
+  },
+  "scores_emitted": 0
+}
