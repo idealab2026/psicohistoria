@@ -1,0 +1,53 @@
+name: FIN-MAC-05 M2 matched benchmark
+on:
+  push:
+    branches:
+      - 'research/fin-mac05-m2-backtest'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  synthetic:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python3 -B scripts/experiment_fin_mac05_m2.py --self-test
+  historical:
+    needs: synthetic
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Confirm pinned source census succeeded
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api repos/idealab2026/psicohistoria/actions/runs/46748755058 > /tmp/m2-run.json
+          python3 - <<'PY'
+          import json
+          with open('/tmp/m2-run.json') as f:
+              d=json.load(f)
+          assert d['head_sha']=='c2ba3f3bda72b0ee9f256826c5a8f0e80d3b6aa0'
+          assert d['status']=='completed' and d['conclusion']=='success', 'BLOCKED: M2 census not yet successful'
+          PY
+      - uses: actions/download-artifact@v4
+        with:
+          name: fin-mac05-m2-full
+          github-token: ${{ github.token }}
+          run-id: 46748755058
+          path: /tmp/m2-source
+      - run: |
+          python3 -B scripts/experiment_fin_mac05_m2.py /tmp/m2-source/m2-full.json > m2-backtest.json
+          cat m2-backtest.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: fin-mac05-m2-backtest
+          path: m2-backtest.json
+          if-no-files-found: error
