@@ -273,6 +273,9 @@ REPOSITORY |= {
 # FIN-ECON-01 aggregate-only research; no Pages release changes.
 REPOSITORY |= {"scripts/experiment_fin_econ01_risk_targeting.py", ".github/workflows/fin-econ01-risk-targeting.yml"}
 
+# FIN-ECON-01 frozen aggregate and FIN-ECON-02 research only.
+REPOSITORY |= {"data/fin-econ01-risk-targeting.json", "scripts/experiment_fin_econ02_exposure_attribution.py", ".github/workflows/fin-econ02-exposure-attribution.yml"}
+
 issues = []
 # Historical research cells must never be admitted to a public release.
 BLOCKED = {"data/scientific-workbook.json", "src/scientific-archive.mjs"}
