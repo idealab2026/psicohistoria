@@ -1,0 +1,187 @@
+{
+  "status": "EXPLORATORY_NO_FORECAST_ISSUANCE",
+  "source_census_sha256": "447e45f0f4a639bddb4dab346e4038ac68f5e505036953ed2dc0a5fbd53922cc",
+  "market_sha256": "fc9e41cc3b66c62fa8f565a01fb4c8c0d7962c777303c46b8ab7102190b98ea2",
+  "variants": {
+    "primary": {
+      "n": 47,
+      "positives": 5,
+      "models": {
+        "global": {
+          "brier": 0.09595728365840482,
+          "log_loss": 0.3441426490474846,
+          "brier_skill_vs_price": -0.001639314886983323,
+          "brier_skill_vs_original_price_joint": -0.05072144633083164,
+          "brier_skill_vs_global": 0,
+          "brier_skill_vs_recent": 0.016875966714952284
+        },
+        "recent": {
+          "brier": 0.09760445316118409,
+          "log_loss": 0.3540671444714057,
+          "brier_skill_vs_price": -0.01883310851436315,
+          "brier_skill_vs_original_price_joint": -0.06875776683020507,
+          "brier_skill_vs_global": -0.01716565371569878,
+          "brier_skill_vs_recent": 0
+        },
+        "price": {
+          "brier": 0.09580023690387178,
+          "log_loss": 0.3430525541090332,
+          "brier_skill_vs_price": 0,
+          "brier_skill_vs_original_price_joint": -0.04900180206024207,
+          "brier_skill_vs_global": 0.0016366319318927847,
+          "brier_skill_vs_recent": 0.01848497890083789
+        },
+        "combined": {
+          "brier": 0.0976168438292449,
+          "log_loss": 0.35461431304743357,
+          "brier_skill_vs_price": -0.01896244710956152,
+          "brier_skill_vs_original_price_joint": -0.06889344324964397,
+          "brier_skill_vs_global": -0.01729478063122225,
+          "brier_skill_vs_recent": -0.00012694777399513413
+        },
+        "original_price_joint": {
+          "brier": 0.09132514044849102,
+          "log_loss": 0.32098107447107715,
+          "brier_skill_vs_price": 0.04671279111628057,
+          "brier_skill_vs_original_price_joint": 0,
+          "brier_skill_vs_global": 0.04827297140260467,
+          "brier_skill_vs_recent": 0.06433428505893479
+        },
+        "vix": {
+          "brier": 0.10006240218134642,
+          "log_loss": 0.3797271413083008,
+          "brier_skill_vs_price": -0.04449013296022852,
+          "brier_skill_vs_original_price_joint": -0.09567203170942151,
+          "brier_skill_vs_global": -0.04278068705607874,
+          "brier_skill_vs_recent": -0.025182754890325176
+        }
+      },
+      "status": "EXPLORATORY_MATCHED_REVISED_MARKET_SOURCE",
+      "eligible": 169,
+      "first_target": "2021-02",
+      "last_target": "2024-12",
+      "periods": {
+        "2020-2022": {
+          "n": 23,
+          "positives": 5,
+          "models": {
+            "global": {
+              "brier": 0.18524283570926145,
+              "log_loss": 0.5911326554275963,
+              "brier_skill_vs_price": 0.007789238807833776,
+              "brier_skill_vs_original_price_joint": -0.060110241109451845,
+              "brier_skill_vs_global": 0,
+              "brier_skill_vs_recent": 0.01335630149482847
+            },
+            "recent": {
+              "brier": 0.18775048783052709,
+              "log_loss": 0.6067506459645176,
+              "brier_skill_vs_price": -0.005642424611264518,
+              "brier_skill_vs_original_price_joint": -0.0744610670656356,
+              "brier_skill_vs_global": -0.013537107179688146,
+              "brier_skill_vs_recent": 0
+            },
+            "price": {
+              "brier": 0.1866970637233238,
+              "log_loss": 0.600817506353781,
+              "brier_skill_vs_price": 0,
+              "brier_skill_vs_original_price_joint": -0.06843251713547516,
+              "brier_skill_vs_global": -0.007850387349634058,
+              "brier_skill_vs_recent": 0.005610766285487179
+            },
+            "combined": {
+              "brier": 0.18904213339041667,
+              "log_loss": 0.6173287853447829,
+              "brier_skill_vs_price": -0.012560827794100504,
+              "brier_skill_vs_original_price_joint": -0.08185291399283123,
+              "brier_skill_vs_global": -0.02050982250735034,
+              "brier_skill_vs_recent": -0.006879585639508301
+            },
+            "original_price_joint": {
+              "brier": 0.1747392191168691,
+              "log_loss": 0.5425571606812277,
+              "brier_skill_vs_price": 0.06404945191947764,
+              "brier_skill_vs_original_price_joint": 0,
+              "brier_skill_vs_global": 0.05670187757694323,
+              "brier_skill_vs_recent": 0.06930085169953115
+            },
+            "vix": {
+              "brier": 0.19424450089580136,
+              "log_loss": 0.6672965658539031,
+              "brier_skill_vs_price": -0.04042611609394409,
+              "brier_skill_vs_original_price_joint": -0.11162509411173893,
+              "brier_skill_vs_global": -0.04859386411395694,
+              "brier_skill_vs_recent": -0.034588528319223766
+            }
+          }
+        },
+        "2023-2024": {
+          "n": 24,
+          "positives": 0,
+          "models": {
+            "global": {
+              "brier": 0.010391962943000549,
+              "log_loss": 0.1074438929332109,
+              "brier_skill_vs_price": -0.1957460080288671,
+              "brier_skill_vs_original_price_joint": 0.08735541962068594,
+              "brier_skill_vs_global": 0,
+              "brier_skill_vs_recent": 0.07334612215504621
+            },
+            "recent": {
+              "brier": 0.011214503269730357,
+              "log_loss": 0.11191212220717349,
+              "brier_skill_vs_price": -0.2903911985019907,
+              "brier_skill_vs_original_price_joint": 0.015118155549319057,
+              "brier_skill_vs_global": -0.07915158389626731,
+              "brier_skill_vs_recent": 0
+            },
+            "price": {
+              "brier": 0.008690777868563598,
+              "log_loss": 0.09602780820781665,
+              "brier_skill_vs_price": 0,
+              "brier_skill_vs_original_price_joint": 0.23675715891891858,
+              "brier_skill_vs_global": 0.163701995837348,
+              "brier_skill_vs_recent": 0.22504121140868327
+            },
+            "combined": {
+              "brier": 0.010000941333121956,
+              "log_loss": 0.10284627709580713,
+              "brier_skill_vs_price": -0.15075330245149865,
+              "brier_skill_vs_original_price_joint": 0.12169578005348125,
+              "brier_skill_vs_global": 0.037627309876231085,
+              "brier_skill_vs_recent": 0.10821361476472957
+            },
+            "original_price_joint": {
+              "brier": 0.011386648391295363,
+              "log_loss": 0.10863732518634954,
+              "brier_skill_vs_price": -0.31019899064309375,
+              "brier_skill_vs_original_price_joint": 0,
+              "brier_skill_vs_global": -0.09571680093074031,
+              "brier_skill_vs_recent": -0.01535022260233787
+            },
+            "vix": {
+              "brier": 0.00980455757999377,
+              "log_loss": 0.10413977611876536,
+              "brier_skill_vs_price": -0.12815650431694392,
+              "brier_skill_vs_original_price_joint": 0.13894262446103445,
+              "brier_skill_vs_global": 0.056524967056625464,
+              "brier_skill_vs_recent": 0.12572520207312643
+            }
+          }
+        }
+      },
+      "uncertainty": {
+        "1": {
+          "status": "INSUFFICIENT_YEAR_BLOCKS",
+          "calendar_years": 4
+        },
+        "3": {
+          "status": "INSUFFICIENT_YEAR_BLOCKS",
+          "calendar_years": 4
+        }
+      }
+    }
+  },
+  "new_forecasts": 0,
+  "modified_forecasts": 0
+}
