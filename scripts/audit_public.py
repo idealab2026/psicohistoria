@@ -270,6 +270,9 @@ REPOSITORY |= {
     ".github/workflows/candidate-30-90-day-asof.yml",
 }
 
+# FIN-ECON-01 aggregate-only research; no Pages release changes.
+REPOSITORY |= {"scripts/experiment_fin_econ01_risk_targeting.py", ".github/workflows/fin-econ01-risk-targeting.yml"}
+
 issues = []
 # Historical research cells must never be admitted to a public release.
 BLOCKED = {"data/scientific-workbook.json", "src/scientific-archive.mjs"}
