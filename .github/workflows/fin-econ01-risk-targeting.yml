@@ -1,0 +1,28 @@
+name: FIN-ECON-01 risk targeting
+on:
+  push:
+    branches:
+      - 'research/fin-econ01-risk-targeting'
+    paths:
+      - 'scripts/experiment_fin_econ01_risk_targeting.py'
+      - '.github/workflows/fin-econ01-risk-targeting.yml'
+permissions:
+  contents: read
+jobs:
+  benchmark:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python3 -B scripts/experiment_fin_econ01_risk_targeting.py --self-test
+      - run: |
+          python3 -B scripts/experiment_fin_econ01_risk_targeting.py > fin-econ01.json
+          cat fin-econ01.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: fin-econ01-result
+          path: fin-econ01.json
+          if-no-files-found: error
