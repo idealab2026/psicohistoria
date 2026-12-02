@@ -1,0 +1,1140 @@
+{
+  "status": "EXPLORATORY_REVISED_SOURCE_NOT_INVESTABLE_PROOF",
+  "source_hashes": {
+    "monthly": "fc9e41cc3b66c62fa8f565a01fb4c8c0d7962c777303c46b8ab7102190b98ea2",
+    "daily": "2ea687afb4b1b8f75c67bcb8b414a6bc5510e42d36b8671335b0fced2ae3b985"
+  },
+  "target_monthly_volatility": 0.04,
+  "feature_lag_months": 3,
+  "risk_aversion": 3,
+  "primary_cost_bps": 10,
+  "results": {
+    "0": {
+      "models": {
+        "global": {
+          "n": 420,
+          "certainty_equivalent": 0.07588643605866396,
+          "cagr": 0.10213498383984909,
+          "annualized_volatility": 0.14793052017057845,
+          "sharpe": 0.5561328128800768,
+          "max_drawdown_month_end": -0.5017785203986116,
+          "annualized_turnover": 0.04402937257320341,
+          "worst_month": -0.17149999999999999,
+          "mean_equity_weight": 0.967395937593941
+        },
+        "trailing12": {
+          "n": 420,
+          "certainty_equivalent": 0.072819564919133,
+          "cagr": 0.09181692842033451,
+          "annualized_volatility": 0.12408750706757599,
+          "sharpe": 0.5607931390937624,
+          "max_drawdown_month_end": -0.3653758941107862,
+          "annualized_turnover": 0.264842020481165,
+          "worst_month": -0.1371421079303896,
+          "mean_equity_weight": 0.8397525437126466
+        },
+        "last_month": {
+          "n": 420,
+          "certainty_equivalent": 0.07691394431909657,
+          "cagr": 0.09701779858703397,
+          "annualized_volatility": 0.1268885380994272,
+          "sharpe": 0.5881748261536466,
+          "max_drawdown_month_end": -0.36755545640612575,
+          "annualized_turnover": 1.1506771401507878,
+          "worst_month": -0.15649999999999997,
+          "mean_equity_weight": 0.8657834104069947
+        },
+        "ewma94": {
+          "n": 420,
+          "certainty_equivalent": 0.07199959328831869,
+          "cagr": 0.09039656877882751,
+          "annualized_volatility": 0.12220530715641495,
+          "sharpe": 0.5570883358260096,
+          "max_drawdown_month_end": -0.4067201684919811,
+          "annualized_turnover": 0.17265592248025607,
+          "worst_month": -0.15649999999999997,
+          "mean_equity_weight": 0.8205856818685746
+        },
+        "har_proxy": {
+          "n": 420,
+          "certainty_equivalent": 0.07379566262169915,
+          "cagr": 0.09288077262107697,
+          "annualized_volatility": 0.12416447149584788,
+          "sharpe": 0.568210337929772,
+          "max_drawdown_month_end": -0.32623349189610595,
+          "annualized_turnover": 0.5969257781206051,
+          "worst_month": -0.15649999999999997,
+          "mean_equity_weight": 0.84973224177296
+        },
+        "equity100": {
+          "n": 420,
+          "certainty_equivalent": 0.07829952057551023,
+          "cagr": 0.10641561892834805,
+          "annualized_volatility": 0.15289690145149898,
+          "sharpe": 0.5683716448396305,
+          "max_drawdown_month_end": -0.5039438244018954,
+          "annualized_turnover": 0.028571428571428574,
+          "worst_month": -0.17149999999999999,
+          "mean_equity_weight": 1
+        },
+        "equity50": {
+          "n": 420,
+          "certainty_equivalent": 0.06109545094285726,
+          "cagr": 0.06903450970429748,
+          "annualized_volatility": 0.07652689748118136,
+          "sharpe": 0.5683716448396318,
+          "max_drawdown_month_end": -0.27995968162030527,
+          "annualized_turnover": 0.11917296705033359,
+          "worst_month": -0.08535000000000004,
+          "mean_equity_weight": 0.5
+        },
+        "cash100": {
+          "n": 420,
+          "certainty_equivalent": 0.026330364289795835,
+          "cagr": 0.02669416801615232,
+          "annualized_volatility": 0.006527961626204394,
+          "sharpe": null,
+          "max_drawdown_month_end": 0,
+          "annualized_turnover": 0,
+          "worst_month": 0,
+          "mean_equity_weight": 0
+        }
+      },
+      "periods": {
+        "1990-2004": {
+          "global": {
+            "n": 180,
+            "certainty_equivalent": 0.08170664002222225,
+            "cagr": 0.10940833452025545,
+            "annualized_volatility": 0.1506431249552939,
+            "sharpe": 0.4961253916159996,
+            "max_drawdown_month_end": -0.4509106893994099,
+            "annualized_turnover": 0.06666666666666667,
+            "worst_month": -0.15649999999999997,
+            "mean_equity_weight": 1
+          },
+          "trailing12": {
+            "n": 180,
+            "certainty_equivalent": 0.08806081815007683,
+            "cagr": 0.10850052128825527,
+            "annualized_volatility": 0.12424173329607506,
+            "sharpe": 0.5656888432963643,
+            "max_drawdown_month_end": -0.30405081464809613,
+            "annualized_turnover": 0.22596091430505807,
+            "worst_month": -0.1371421079303896,
+            "mean_equity_weight": 0.8569341840694285
+          },
+          "last_month": {
+            "n": 180,
+            "certainty_equivalent": 0.08075033699906847,
+            "cagr": 0.10182617655533499,
+            "annualized_volatility": 0.12930303034991789,
+            "sharpe": 0.501476028251455,
+            "max_drawdown_month_end": -0.36755545640612575,
+            "annualized_turnover": 1.0788936281410524,
+            "worst_month": -0.15649999999999997,
+            "mean_equity_weight": 0.8772700349192956
+          },
+          "ewma94": {
+            "n": 180,
+            "certainty_equivalent": 0.08946284639380764,
+            "cagr": 0.11063727465325113,
+            "annualized_volatility": 0.12648673081403033,
+            "sharpe": 0.5733593658566983,
+            "max_drawdown_month_end": -0.30446660863806785,
+            "annualized_turnover": 0.16800571983367343,
+            "worst_month": -0.15649999999999997,
+            "mean_equity_weight": 0.8600137682690213
+          },
+          "har_proxy": {
+            "n": 180,
+            "certainty_equivalent": 0.08377822265388851,
+            "cagr": 0.10420302860354069,
+            "annualized_volatility": 0.12587050468456867,
+            "sharpe": 0.5288636515878775,
+            "max_drawdown_month_end": -0.3223208003741018,
+            "annualized_turnover": 0.5308839738606942,
+            "worst_month": -0.15649999999999997,
+            "mean_equity_weight": 0.8653983299619591
+          },
+          "equity100": {
+            "n": 180,
+            "certainty_equivalent": 0.08170664002222225,
+            "cagr": 0.10940833452025545,
+            "annualized_volatility": 0.1506431249552939,
+            "sharpe": 0.4961253916159996,
+            "max_drawdown_month_end": -0.4509106893994099,
+            "annualized_turnover": 0.06666666666666667,
+            "worst_month": -0.15649999999999997,
+            "mean_equity_weight": 1
+          },
+          "equity50": {
+            "n": 180,
+            "certainty_equivalent": 0.06984199086250012,
+            "cagr": 0.07818947323647385,
+            "annualized_volatility": 0.0754011898115673,
+            "sharpe": 0.496125391616001,
+            "max_drawdown_month_end": -0.22349475988067946,
+            "annualized_turnover": 0.13831154099657128,
+            "worst_month": -0.07610000000000006,
+            "mean_equity_weight": 0.5
+          },
+          "cash100": {
+            "n": 180,
+            "certainty_equivalent": 0.0409502890055554,
+            "cagr": 0.041757531374865486,
+            "annualized_volatility": 0.005356885150767976,
+            "sharpe": null,
+            "max_drawdown_month_end": 0,
+            "annualized_turnover": 0,
+            "worst_month": 0.0005999999999999339,
+            "mean_equity_weight": 0
+          }
+        },
+        "2005-2014": {
+          "global": {
+            "n": 120,
+            "certainty_equivalent": 0.05106555702515114,
+            "cagr": 0.07429078325319649,
+            "annualized_volatility": 0.14506076577236646,
+            "sharpe": 0.47128644743708803,
+            "max_drawdown_month_end": -0.5017785203986118,
+            "annualized_turnover": 0.020131831428524385,
+            "worst_month": -0.17149999999999999,
+            "mean_equity_weight": 0.9627999502135128
+          },
+          "trailing12": {
+            "n": 120,
+            "certainty_equivalent": 0.05103602678503065,
+            "cagr": 0.06497263868508396,
+            "annualized_volatility": 0.11011470648357236,
+            "sharpe": 0.4994802721057595,
+            "max_drawdown_month_end": -0.3653758941107863,
+            "annualized_turnover": 0.25442203912952666,
+            "worst_month": -0.11611869388680918,
+            "mean_equity_weight": 0.8117771510013287
+          },
+          "last_month": {
+            "n": 120,
+            "certainty_equivalent": 0.06569884942399803,
+            "cagr": 0.08073827820686597,
+            "annualized_volatility": 0.11062876887431872,
+            "sharpe": 0.6304179413852559,
+            "max_drawdown_month_end": -0.3048976906038259,
+            "annualized_turnover": 1.104760511326648,
+            "worst_month": -0.10475114776893002,
+            "mean_equity_weight": 0.8523272407955358
+          },
+          "ewma94": {
+            "n": 120,
+            "certainty_equivalent": 0.03825674267378137,
+            "cagr": 0.05014698918847316,
+            "annualized_volatility": 0.10443330295597215,
+            "sharpe": 0.38744257158268564,
+            "max_drawdown_month_end": -0.406720168491981,
+            "annualized_turnover": 0.16891815059583015,
+            "worst_month": -0.13972775865998988,
+            "mean_equity_weight": 0.757838650374588
+          },
+          "har_proxy": {
+            "n": 120,
+            "certainty_equivalent": 0.056122451448428104,
+            "cagr": 0.07027397963061377,
+            "annualized_volatility": 0.1097116435540665,
+            "sharpe": 0.5464208290618893,
+            "max_drawdown_month_end": -0.32623349189610584,
+            "annualized_turnover": 0.5503796521644464,
+            "worst_month": -0.11443168362168932,
+            "mean_equity_weight": 0.827866557419654
+          },
+          "equity100": {
+            "n": 120,
+            "certainty_equivalent": 0.05575850981250004,
+            "cagr": 0.08091639135481987,
+            "annualized_volatility": 0.15009217209768136,
+            "sharpe": 0.5013891245619689,
+            "max_drawdown_month_end": -0.5039438244018957,
+            "annualized_turnover": 0,
+            "worst_month": -0.17149999999999999,
+            "mean_equity_weight": 1
+          },
+          "equity50": {
+            "n": 120,
+            "certainty_equivalent": 0.04339590480000016,
+            "cagr": 0.05010217672522166,
+            "annualized_volatility": 0.07494039942959121,
+            "sharpe": 0.5013891245619706,
+            "max_drawdown_month_end": -0.2799596816203048,
+            "annualized_turnover": 0.10215963610900725,
+            "worst_month": -0.08535000000000004,
+            "mean_equity_weight": 0.5
+          },
+          "cash100": {
+            "n": 120,
+            "certainty_equivalent": 0.014045190512500002,
+            "cagr": 0.01416625098763502,
+            "annualized_volatility": 0.00546561905612409,
+            "sharpe": null,
+            "max_drawdown_month_end": 0,
+            "annualized_turnover": 0,
+            "worst_month": 0,
+            "mean_equity_weight": 0
+          }
+        },
+        "2015-2024": {
+          "global": {
+            "n": 120,
+            "certainty_equivalent": 0.09210146905817221,
+            "cagr": 0.11959969544310267,
+            "annualized_volatility": 0.14637762843976881,
+            "sharpe": 0.7344138565190957,
+            "max_drawdown_month_end": -0.22845853681690553,
+            "annualized_turnover": 0.03397097257768755,
+            "worst_month": -0.12446118875786738,
+            "mean_equity_weight": 0.9230858313652807
+          },
+          "trailing12": {
+            "n": 120,
+            "certainty_equivalent": 0.07187591937863447,
+            "cagr": 0.09416314024394579,
+            "annualized_volatility": 0.13609895100771563,
+            "sharpe": 0.6098615141220781,
+            "max_drawdown_month_end": -0.21525765583232936,
+            "annualized_turnover": 0.3335836610969638,
+            "worst_month": -0.13260000000000005,
+            "mean_equity_weight": 0.8419554758887917
+          },
+          "last_month": {
+            "n": 120,
+            "certainty_equivalent": 0.08242702194658554,
+            "cagr": 0.10626123877199345,
+            "annualized_volatility": 0.13783965695502992,
+            "sharpe": 0.6833544347796165,
+            "max_drawdown_month_end": -0.20207874000000003,
+            "annualized_turnover": 1.3042690369895305,
+            "worst_month": -0.13260000000000005,
+            "mean_equity_weight": 0.8620096432500022
+          },
+          "ewma94": {
+            "n": 120,
+            "certainty_equivalent": 0.0798291975421476,
+            "cagr": 0.10138005546511852,
+            "annualized_volatility": 0.1310613212743156,
+            "sharpe": 0.677975543164303,
+            "max_drawdown_month_end": -0.20024349625977445,
+            "annualized_turnover": 0.1833689983345559,
+            "worst_month": -0.13236064310031215,
+            "mean_equity_weight": 0.8241905837618911
+          },
+          "har_proxy": {
+            "n": 120,
+            "certainty_equivalent": 0.07658664535311721,
+            "cagr": 0.09884485918141706,
+            "annualized_volatility": 0.13452160003697292,
+            "sharpe": 0.6471731753911009,
+            "max_drawdown_month_end": -0.20207874000000003,
+            "annualized_turnover": 0.7425346104666299,
+            "worst_month": -0.13260000000000005,
+            "mean_equity_weight": 0.8480987938427673
+          },
+          "equity100": {
+            "n": 120,
+            "certainty_equivalent": 0.09585304251250004,
+            "cagr": 0.12793689777093586,
+            "annualized_volatility": 0.15865467213941942,
+            "sharpe": 0.7366733462830914,
+            "max_drawdown_month_end": -0.25006125351168984,
+            "annualized_turnover": 0,
+            "worst_month": -0.13260000000000005,
+            "mean_equity_weight": 1
+          },
+          "equity50": {
+            "n": 120,
+            "certainty_equivalent": 0.06573301712812506,
+            "cagr": 0.07447631759544215,
+            "annualized_volatility": 0.07946480508952795,
+            "sharpe": 0.7366733462830918,
+            "max_drawdown_month_end": -0.12689720399236737,
+            "annualized_turnover": 0.10747843707230337,
+            "worst_month": -0.06564999999999999,
+            "mean_equity_weight": 0.5
+          },
+          "cash100": {
+            "n": 120,
+            "certainty_equivalent": 0.01675604399999995,
+            "cagr": 0.016915121464384564,
+            "annualized_volatility": 0.005413316912947177,
+            "sharpe": null,
+            "max_drawdown_month_end": 0,
+            "annualized_turnover": 0,
+            "worst_month": 0,
+            "mean_equity_weight": 0
+          }
+        }
+      },
+      "har_minus_trailing12_ce": 0.0009760977025661532,
+      "bootstrap_ce_difference": {
+        "1": [
+          -0.005368900317838045,
+          0.007229539238796354
+        ],
+        "3": [
+          -0.005414508230124676,
+          0.007679998253688414
+        ]
+      }
+    },
+    "10": {
+      "models": {
+        "global": {
+          "n": 420,
+          "certainty_equivalent": 0.07583800689278064,
+          "cagr": 0.10208644279236223,
+          "annualized_volatility": 0.14794470235850185,
+          "sharpe": 0.5557930806004954,
+          "max_drawdown_month_end": -0.501791766982708,
+          "annualized_turnover": 0.04402937257320341,
+          "worst_month": -0.17149999999999999,
+          "mean_equity_weight": 0.967395937593941
+        },
+        "trailing12": {
+          "n": 420,
+          "certainty_equivalent": 0.0725472583846748,
+          "cagr": 0.09152777881403762,
+          "annualized_volatility": 0.12411112031628072,
+          "sharpe": 0.558564786789366,
+          "max_drawdown_month_end": -0.3657865275754233,
+          "annualized_turnover": 0.264842020481165,
+          "worst_month": -0.137158384433832,
+          "mean_equity_weight": 0.8397525437126466
+        },
+        "last_month": {
+          "n": 420,
+          "certainty_equivalent": 0.07575559444337966,
+          "cagr": 0.09575604082570122,
+          "annualized_volatility": 0.12688547374625347,
+          "sharpe": 0.57906241487212,
+          "max_drawdown_month_end": -0.37014989918173624,
+          "annualized_turnover": 1.1506771401507878,
+          "worst_month": -0.15649999999999997,
+          "mean_equity_weight": 0.8657834104069947
+        },
+        "ewma94": {
+          "n": 420,
+          "certainty_equivalent": 0.07182288431361575,
+          "cagr": 0.0902083045190134,
+          "annualized_volatility": 0.12221745460851505,
+          "sharpe": 0.5556220376583066,
+          "max_drawdown_month_end": -0.40705049515199054,
+          "annualized_turnover": 0.17265592248025607,
+          "worst_month": -0.15649999999999997,
+          "mean_equity_weight": 0.8205856818685746
+        },
+        "har_proxy": {
+          "n": 420,
+          "certainty_equivalent": 0.07319105223058574,
+          "cagr": 0.09222853431308775,
+          "annualized_volatility": 0.1241787299061786,
+          "sharpe": 0.5633208782449096,
+          "max_drawdown_month_end": -0.3275188231508952,
+          "annualized_turnover": 0.5969257781206051,
+          "worst_month": -0.15650672426217505,
+          "mean_equity_weight": 0.84973224177296
+        },
+        "equity100": {
+          "n": 420,
+          "certainty_equivalent": 0.07826645585745381,
+          "cagr": 0.10638399168908497,
+          "annualized_volatility": 0.15291123132870058,
+          "sharpe": 0.5681431062715253,
+          "max_drawdown_month_end": -0.5039438244018956,
+          "annualized_turnover": 0.028571428571428574,
+          "worst_month": -0.17149999999999999,
+          "mean_equity_weight": 1
+        },
+        "equity50": {
+          "n": 420,
+          "certainty_equivalent": 0.060974867346164884,
+          "cagr": 0.06890711265658633,
+          "annualized_volatility": 0.07653211328870545,
+          "sharpe": 0.5667682246862392,
+          "max_drawdown_month_end": -0.28010816624055246,
+          "annualized_turnover": 0.11917296705033359,
+          "worst_month": -0.08537211704700098,
+          "mean_equity_weight": 0.5
+        },
+        "cash100": {
+          "n": 420,
+          "certainty_equivalent": 0.026330364289795835,
+          "cagr": 0.02669416801615232,
+          "annualized_volatility": 0.006527961626204394,
+          "sharpe": null,
+          "max_drawdown_month_end": 0,
+          "annualized_turnover": 0,
+          "worst_month": 0,
+          "mean_equity_weight": 0
+        }
+      },
+      "periods": {
+        "1990-2004": {
+          "global": {
+            "n": 180,
+            "certainty_equivalent": 0.08162945249269372,
+            "cagr": 0.10933433942743553,
+            "annualized_volatility": 0.15067714013886255,
+            "sharpe": 0.49560020555164225,
+            "max_drawdown_month_end": -0.45091068939941015,
+            "annualized_turnover": 0.06666666666666667,
+            "worst_month": -0.15649999999999997,
+            "mean_equity_weight": 1
+          },
+          "trailing12": {
+            "n": 180,
+            "certainty_equivalent": 0.08782406594214898,
+            "cagr": 0.10825003055005666,
+            "annualized_volatility": 0.12427921250292338,
+            "sharpe": 0.5637219636851988,
+            "max_drawdown_month_end": -0.3045745256829363,
+            "annualized_turnover": 0.22596091430505807,
+            "worst_month": -0.137158384433832,
+            "mean_equity_weight": 0.8569341840694285
+          },
+          "last_month": {
+            "n": 180,
+            "certainty_equivalent": 0.07966446525240833,
+            "cagr": 0.10063789898991482,
+            "annualized_volatility": 0.12929887127883835,
+            "sharpe": 0.4930744684804871,
+            "max_drawdown_month_end": -0.37014989918173624,
+            "annualized_turnover": 1.0788936281410524,
+            "worst_month": -0.15649999999999997,
+            "mean_equity_weight": 0.8772700349192956
+          },
+          "ewma94": {
+            "n": 180,
+            "certainty_equivalent": 0.08928720984053341,
+            "cagr": 0.11045066782454382,
+            "annualized_volatility": 0.12651217030294148,
+            "sharpe": 0.5719263747967932,
+            "max_drawdown_month_end": -0.3047318533945642,
+            "annualized_turnover": 0.16800571983367343,
+            "worst_month": -0.15649999999999997,
+            "mean_equity_weight": 0.8600137682690213
+          },
+          "har_proxy": {
+            "n": 180,
+            "certainty_equivalent": 0.08323946860386806,
+            "cagr": 0.10361691462335498,
+            "annualized_volatility": 0.12588572631047806,
+            "sharpe": 0.5245579378127115,
+            "max_drawdown_month_end": -0.32389764692028733,
+            "annualized_turnover": 0.5308839738606942,
+            "worst_month": -0.15650672426217505,
+            "mean_equity_weight": 0.8653983299619591
+          },
+          "equity100": {
+            "n": 180,
+            "certainty_equivalent": 0.08162945249269372,
+            "cagr": 0.10933433942743553,
+            "annualized_volatility": 0.15067714013886255,
+            "sharpe": 0.49560020555164225,
+            "max_drawdown_month_end": -0.45091068939941015,
+            "annualized_turnover": 0.06666666666666667,
+            "worst_month": -0.15649999999999997,
+            "mean_equity_weight": 1
+          },
+          "equity50": {
+            "n": 180,
+            "certainty_equivalent": 0.06970056604880907,
+            "cagr": 0.07804034773230395,
+            "annualized_volatility": 0.07541644755292233,
+            "sharpe": 0.4941861451315532,
+            "max_drawdown_month_end": -0.22372726316574432,
+            "annualized_turnover": 0.13831154099657128,
+            "worst_month": -0.07610572954018358,
+            "mean_equity_weight": 0.5
+          },
+          "cash100": {
+            "n": 180,
+            "certainty_equivalent": 0.0409502890055554,
+            "cagr": 0.041757531374865486,
+            "annualized_volatility": 0.005356885150767976,
+            "sharpe": null,
+            "max_drawdown_month_end": 0,
+            "annualized_turnover": 0,
+            "worst_month": 0.0005999999999999339,
+            "mean_equity_weight": 0
+          }
+        },
+        "2005-2014": {
+          "global": {
+            "n": 120,
+            "certainty_equivalent": 0.05104536154477289,
+            "cagr": 0.07426915597080175,
+            "annualized_volatility": 0.1450606994211716,
+            "sharpe": 0.47114810429397297,
+            "max_drawdown_month_end": -0.5017917669827081,
+            "annualized_turnover": 0.020131831428524385,
+            "worst_month": -0.17149999999999999,
+            "mean_equity_weight": 0.9627999502135128
+          },
+          "trailing12": {
+            "n": 120,
+            "certainty_equivalent": 0.05077695666912138,
+            "cagr": 0.06470170726058089,
+            "annualized_volatility": 0.11013062048476842,
+            "sharpe": 0.4971191960131631,
+            "max_drawdown_month_end": -0.3657865275754233,
+            "annualized_turnover": 0.25442203912952666,
+            "worst_month": -0.1161227727085542,
+            "mean_equity_weight": 0.8117771510013287
+          },
+          "last_month": {
+            "n": 120,
+            "certainty_equivalent": 0.0645769516519965,
+            "cagr": 0.07954483154374481,
+            "annualized_volatility": 0.11067574948230902,
+            "sharpe": 0.6202099340115518,
+            "max_drawdown_month_end": -0.3073293939751476,
+            "annualized_turnover": 1.104760511326648,
+            "worst_month": -0.10481701388838238,
+            "mean_equity_weight": 0.8523272407955358
+          },
+          "ewma94": {
+            "n": 120,
+            "certainty_equivalent": 0.038085713539087705,
+            "cagr": 0.049969610842730994,
+            "annualized_volatility": 0.10444061041180841,
+            "sharpe": 0.3858064472509215,
+            "max_drawdown_month_end": -0.40705049515199054,
+            "annualized_turnover": 0.16891815059583015,
+            "worst_month": -0.13973396138505345,
+            "mean_equity_weight": 0.757838650374588
+          },
+          "har_proxy": {
+            "n": 120,
+            "certainty_equivalent": 0.05555742692324576,
+            "cagr": 0.06968503040925578,
+            "annualized_volatility": 0.10976496173709845,
+            "sharpe": 0.5411953473908014,
+            "max_drawdown_month_end": -0.3275188231508953,
+            "annualized_turnover": 0.5503796521644464,
+            "worst_month": -0.11446880408330273,
+            "mean_equity_weight": 0.827866557419654
+          },
+          "equity100": {
+            "n": 120,
+            "certainty_equivalent": 0.05575850981250004,
+            "cagr": 0.08091639135481987,
+            "annualized_volatility": 0.15009217209768136,
+            "sharpe": 0.5013891245619689,
+            "max_drawdown_month_end": -0.5039438244018957,
+            "annualized_turnover": 0,
+            "worst_month": -0.17149999999999999,
+            "mean_equity_weight": 1
+          },
+          "equity50": {
+            "n": 120,
+            "certainty_equivalent": 0.043293107027639145,
+            "cagr": 0.04999490337152368,
+            "annualized_volatility": 0.0749422110722328,
+            "sharpe": 0.5000200647509724,
+            "max_drawdown_month_end": -0.28010816624055246,
+            "annualized_turnover": 0.10215963610900725,
+            "worst_month": -0.08537211704700098,
+            "mean_equity_weight": 0.5
+          },
+          "cash100": {
+            "n": 120,
+            "certainty_equivalent": 0.014045190512500002,
+            "cagr": 0.01416625098763502,
+            "annualized_volatility": 0.00546561905612409,
+            "sharpe": null,
+            "max_drawdown_month_end": 0,
+            "annualized_turnover": 0,
+            "worst_month": 0,
+            "mean_equity_weight": 0
+          }
+        },
+        "2015-2024": {
+          "global": {
+            "n": 120,
+            "certainty_equivalent": 0.09206777864237695,
+            "cagr": 0.11956166208478258,
+            "annualized_volatility": 0.14637572130527213,
+            "sharpe": 0.7341873615713551,
+            "max_drawdown_month_end": -0.22848784839016967,
+            "annualized_turnover": 0.03397097257768755,
+            "worst_month": -0.12446596250897413,
+            "mean_equity_weight": 0.9230858313652807
+          },
+          "trailing12": {
+            "n": 120,
+            "certainty_equivalent": 0.07153714855766521,
+            "cagr": 0.09379817963977621,
+            "annualized_volatility": 0.1361098510894377,
+            "sharpe": 0.6073546291445906,
+            "max_drawdown_month_end": -0.2155519813944966,
+            "annualized_turnover": 0.3335836610969638,
+            "worst_month": -0.1326958324106967,
+            "mean_equity_weight": 0.8419554758887917
+          },
+          "last_month": {
+            "n": 120,
+            "certainty_equivalent": 0.08112301219817877,
+            "cagr": 0.10481911699844204,
+            "annualized_volatility": 0.1377991022766716,
+            "sharpe": 0.6739771741724312,
+            "max_drawdown_month_end": -0.20207874000000003,
+            "annualized_turnover": 1.3042690369895305,
+            "worst_month": -0.13260000000000005,
+            "mean_equity_weight": 0.8620096432500022
+          },
+          "ewma94": {
+            "n": 120,
+            "certainty_equivalent": 0.07964517382373448,
+            "cagr": 0.1011781025438756,
+            "annualized_volatility": 0.13105837922774027,
+            "sharpe": 0.6765796054497358,
+            "max_drawdown_month_end": -0.2002807724608947,
+            "annualized_turnover": 0.1833689983345559,
+            "worst_month": -0.13238066958192518,
+            "mean_equity_weight": 0.8241905837618911
+          },
+          "har_proxy": {
+            "n": 120,
+            "certainty_equivalent": 0.07584338046543465,
+            "cagr": 0.09802915955759839,
+            "annualized_volatility": 0.13450350706969547,
+            "sharpe": 0.6416763148275485,
+            "max_drawdown_month_end": -0.2021695972612304,
+            "annualized_turnover": 0.7425346104666299,
+            "worst_month": -0.13260000000000005,
+            "mean_equity_weight": 0.8480987938427673
+          },
+          "equity100": {
+            "n": 120,
+            "certainty_equivalent": 0.09585304251250004,
+            "cagr": 0.12793689777093586,
+            "annualized_volatility": 0.15865467213941942,
+            "sharpe": 0.7366733462830914,
+            "max_drawdown_month_end": -0.25006125351168984,
+            "annualized_turnover": 0,
+            "worst_month": -0.13260000000000005,
+            "mean_equity_weight": 1
+          },
+          "equity50": {
+            "n": 120,
+            "certainty_equivalent": 0.06562578822711147,
+            "cagr": 0.0743608398968314,
+            "annualized_volatility": 0.0794594677930169,
+            "sharpe": 0.7353537107246347,
+            "max_drawdown_month_end": -0.12699950602238563,
+            "annualized_turnover": 0.10747843707230337,
+            "worst_month": -0.06566977061449164,
+            "mean_equity_weight": 0.5
+          },
+          "cash100": {
+            "n": 120,
+            "certainty_equivalent": 0.01675604399999995,
+            "cagr": 0.016915121464384564,
+            "annualized_volatility": 0.005413316912947177,
+            "sharpe": null,
+            "max_drawdown_month_end": 0,
+            "annualized_turnover": 0,
+            "worst_month": 0,
+            "mean_equity_weight": 0
+          }
+        }
+      },
+      "har_minus_trailing12_ce": 0.0006437938459109421,
+      "bootstrap_ce_difference": {
+        "1": [
+          -0.00573393021465921,
+          0.006903289768679117
+        ],
+        "3": [
+          -0.005784106004292624,
+          0.007367222123970371
+        ]
+      }
+    },
+    "25": {
+      "models": {
+        "global": {
+          "n": 420,
+          "certainty_equivalent": 0.07576522529613938,
+          "cagr": 0.10201357587014082,
+          "annualized_volatility": 0.14796628363077013,
+          "sharpe": 0.5552824546024591,
+          "max_drawdown_month_end": -0.5018116365296028,
+          "annualized_turnover": 0.04402937257320341,
+          "worst_month": -0.17149999999999999,
+          "mean_equity_weight": 0.967395937593941
+        },
+        "trailing12": {
+          "n": 420,
+          "certainty_equivalent": 0.07213855490560599,
+          "cagr": 0.09109408955656373,
+          "annualized_volatility": 0.12414718603989722,
+          "sharpe": 0.5552208978690301,
+          "max_drawdown_month_end": -0.36640204689038913,
+          "annualized_turnover": 0.264842020481165,
+          "worst_month": -0.13718279918899567,
+          "mean_equity_weight": 0.8397525437126466
+        },
+        "last_month": {
+          "n": 420,
+          "certainty_equivalent": 0.07401692699573728,
+          "cagr": 0.09386548632582525,
+          "annualized_volatility": 0.12688387889743108,
+          "sharpe": 0.5653791967279961,
+          "max_drawdown_month_end": -0.3749403752190873,
+          "annualized_turnover": 1.1506771401507878,
+          "worst_month": -0.15649999999999997,
+          "mean_equity_weight": 0.8657834104069947
+        },
+        "ewma94": {
+          "n": 420,
+          "certainty_equivalent": 0.07155767145732378,
+          "cagr": 0.0899259049487442,
+          "annualized_volatility": 0.12223608091651535,
+          "sharpe": 0.5534212987411986,
+          "max_drawdown_month_end": -0.4075457034591151,
+          "annualized_turnover": 0.17265592248025607,
+          "worst_month": -0.15649999999999997,
+          "mean_equity_weight": 0.8205856818685746
+        },
+        "har_proxy": {
+          "n": 420,
+          "certainty_equivalent": 0.07228364707131249,
+          "cagr": 0.09125066569452134,
+          "annualized_volatility": 0.12420142838047324,
+          "sharpe": 0.5559828029955091,
+          "max_drawdown_month_end": -0.329442647331905,
+          "annualized_turnover": 0.5969257781206051,
+          "worst_month": -0.15651681065543765,
+          "mean_equity_weight": 0.84973224177296
+        },
+        "equity100": {
+          "n": 420,
+          "certainty_equivalent": 0.07821672094329024,
+          "cagr": 0.1063364931187123,
+          "annualized_volatility": 0.1529330240573642,
+          "sharpe": 0.5677992784845425,
+          "max_drawdown_month_end": -0.5039438244018957,
+          "annualized_turnover": 0.028571428571428574,
+          "worst_month": -0.17149999999999999,
+          "mean_equity_weight": 1
+        },
+        "equity50": {
+          "n": 420,
+          "certainty_equivalent": 0.06079395249330431,
+          "cagr": 0.06871602820040068,
+          "annualized_volatility": 0.07654010817316528,
+          "sharpe": 0.5643622891383384,
+          "max_drawdown_month_end": -0.28033084230214145,
+          "annualized_turnover": 0.11917296705033359,
+          "worst_month": -0.0854052926175024,
+          "mean_equity_weight": 0.5
+        },
+        "cash100": {
+          "n": 420,
+          "certainty_equivalent": 0.026330364289795835,
+          "cagr": 0.02669416801615232,
+          "annualized_volatility": 0.006527961626204394,
+          "sharpe": null,
+          "max_drawdown_month_end": 0,
+          "annualized_turnover": 0,
+          "worst_month": 0,
+          "mean_equity_weight": 0
+        }
+      },
+      "periods": {
+        "1990-2004": {
+          "global": {
+            "n": 180,
+            "certainty_equivalent": 0.08151335060200227,
+            "cagr": 0.10922321706469695,
+            "annualized_volatility": 0.1507288575142599,
+            "sharpe": 0.49481060634698604,
+            "max_drawdown_month_end": -0.45091068939941015,
+            "annualized_turnover": 0.06666666666666667,
+            "worst_month": -0.15649999999999997,
+            "mean_equity_weight": 1
+          },
+          "trailing12": {
+            "n": 180,
+            "certainty_equivalent": 0.08746859392405835,
+            "cagr": 0.10787424572604976,
+            "annualized_volatility": 0.12433633157574395,
+            "sharpe": 0.5607698307577398,
+            "max_drawdown_month_end": -0.30535939088824693,
+            "annualized_turnover": 0.22596091430505807,
+            "worst_month": -0.13718279918899567,
+            "mean_equity_weight": 0.8569341840694285
+          },
+          "last_month": {
+            "n": 180,
+            "certainty_equivalent": 0.0780344980909884,
+            "cagr": 0.09885726556683738,
+            "annualized_volatility": 0.12929562183641843,
+            "sharpe": 0.4804604029228662,
+            "max_drawdown_month_end": -0.3749403752190873,
+            "annualized_turnover": 1.0788936281410524,
+            "worst_month": -0.15649999999999997,
+            "mean_equity_weight": 0.8772700349192956
+          },
+          "ewma94": {
+            "n": 180,
+            "certainty_equivalent": 0.0890235048892324,
+            "cagr": 0.11017070717115485,
+            "annualized_volatility": 0.12655097876532992,
+            "sharpe": 0.5697750890146218,
+            "max_drawdown_month_end": -0.30512954135402537,
+            "annualized_turnover": 0.16800571983367343,
+            "worst_month": -0.15649999999999997,
+            "mean_equity_weight": 0.8600137682690213
+          },
+          "har_proxy": {
+            "n": 180,
+            "certainty_equivalent": 0.08243081457663703,
+            "cagr": 0.10273807995491024,
+            "annualized_volatility": 0.12590993976755643,
+            "sharpe": 0.5180958383278851,
+            "max_drawdown_month_end": -0.3262564078435013,
+            "annualized_turnover": 0.5308839738606942,
+            "worst_month": -0.15651681065543765,
+            "mean_equity_weight": 0.8653983299619591
+          },
+          "equity100": {
+            "n": 180,
+            "certainty_equivalent": 0.08151335060200227,
+            "cagr": 0.10922321706469695,
+            "annualized_volatility": 0.1507288575142599,
+            "sharpe": 0.49481060634698604,
+            "max_drawdown_month_end": -0.45091068939941015,
+            "annualized_turnover": 0.06666666666666667,
+            "worst_month": -0.15649999999999997,
+            "mean_equity_weight": 1
+          },
+          "equity50": {
+            "n": 180,
+            "certainty_equivalent": 0.06948834187546975,
+            "cagr": 0.07781666149366129,
+            "annualized_volatility": 0.07543971258423325,
+            "sharpe": 0.49127639915001053,
+            "max_drawdown_month_end": -0.22407589519512405,
+            "annualized_turnover": 0.13831154099657128,
+            "worst_month": -0.07611432385045891,
+            "mean_equity_weight": 0.5
+          },
+          "cash100": {
+            "n": 180,
+            "certainty_equivalent": 0.0409502890055554,
+            "cagr": 0.041757531374865486,
+            "annualized_volatility": 0.005356885150767976,
+            "sharpe": null,
+            "max_drawdown_month_end": 0,
+            "annualized_turnover": 0,
+            "worst_month": 0.0005999999999999339,
+            "mean_equity_weight": 0
+          }
+        },
+        "2005-2014": {
+          "global": {
+            "n": 120,
+            "certainty_equivalent": 0.05101506791361278,
+            "cagr": 0.07423671564180045,
+            "annualized_volatility": 0.1450606008378197,
+            "sharpe": 0.47094058573868547,
+            "max_drawdown_month_end": -0.5018116365296027,
+            "annualized_turnover": 0.020131831428524385,
+            "worst_month": -0.17149999999999999,
+            "mean_equity_weight": 0.9627999502135128
+          },
+          "trailing12": {
+            "n": 120,
+            "certainty_equivalent": 0.05038824200157829,
+            "cagr": 0.0642953891873741,
+            "annualized_volatility": 0.11015481850895717,
+            "sharpe": 0.49357721683985284,
+            "max_drawdown_month_end": -0.36640204689038924,
+            "annualized_turnover": 0.25442203912952666,
+            "worst_month": -0.11612889094117151,
+            "mean_equity_weight": 0.8117771510013287
+          },
+          "last_month": {
+            "n": 120,
+            "certainty_equivalent": 0.06289313521052478,
+            "cagr": 0.07775657416217618,
+            "annualized_volatility": 0.11074910192420899,
+            "sharpe": 0.6048970456771624,
+            "max_drawdown_month_end": -0.31096229889107807,
+            "annualized_turnover": 1.104760511326648,
+            "worst_month": -0.10491581306756093,
+            "mean_equity_weight": 0.8523272407955358
+          },
+          "ewma94": {
+            "n": 120,
+            "certainty_equivalent": 0.037829136839994934,
+            "cagr": 0.0497035828508281,
+            "annualized_volatility": 0.10445167593950798,
+            "sharpe": 0.3833522425205172,
+            "max_drawdown_month_end": -0.4075457034591151,
+            "annualized_turnover": 0.16891815059583015,
+            "worst_month": -0.1397432654726487,
+            "mean_equity_weight": 0.757838650374588
+          },
+          "har_proxy": {
+            "n": 120,
+            "certainty_equivalent": 0.054709469711708786,
+            "cagr": 0.0688020107216667,
+            "annualized_volatility": 0.10984616628892462,
+            "sharpe": 0.5333600952159402,
+            "max_drawdown_month_end": -0.3294426473319051,
+            "annualized_turnover": 0.5503796521644464,
+            "worst_month": -0.11452448477572297,
+            "mean_equity_weight": 0.827866557419654
+          },
+          "equity100": {
+            "n": 120,
+            "certainty_equivalent": 0.05575850981250004,
+            "cagr": 0.08091639135481987,
+            "annualized_volatility": 0.15009217209768136,
+            "sharpe": 0.5013891245619689,
+            "max_drawdown_month_end": -0.5039438244018957,
+            "annualized_turnover": 0,
+            "worst_month": -0.17149999999999999,
+            "mean_equity_weight": 1
+          },
+          "equity50": {
+            "n": 120,
+            "certainty_equivalent": 0.043138906988374914,
+            "cagr": 0.04983401097444373,
+            "annualized_volatility": 0.07494494349055761,
+            "sharpe": 0.49796646251382604,
+            "max_drawdown_month_end": -0.28033084230214167,
+            "annualized_turnover": 0.10215963610900725,
+            "worst_month": -0.0854052926175024,
+            "mean_equity_weight": 0.5
+          },
+          "cash100": {
+            "n": 120,
+            "certainty_equivalent": 0.014045190512500002,
+            "cagr": 0.01416625098763502,
+            "annualized_volatility": 0.00546561905612409,
+            "sharpe": null,
+            "max_drawdown_month_end": 0,
+            "annualized_turnover": 0,
+            "worst_month": 0,
+            "mean_equity_weight": 0
+          }
+        },
+        "2015-2024": {
+          "global": {
+            "n": 120,
+            "certainty_equivalent": 0.09201724238095524,
+            "cagr": 0.11950461404313018,
+            "annualized_volatility": 0.14637286200922833,
+            "sharpe": 0.7338476010773731,
+            "max_drawdown_month_end": -0.2285318140029401,
+            "annualized_turnover": 0.03397097257768755,
+            "worst_month": -0.12447312313563419,
+            "mean_equity_weight": 0.9230858313652807
+          },
+          "trailing12": {
+            "n": 120,
+            "certainty_equivalent": 0.07102876806918419,
+            "cagr": 0.09325086747520883,
+            "annualized_volatility": 0.13612674871441063,
+            "sharpe": 0.6035925806939054,
+            "max_drawdown_month_end": -0.21599329401193335,
+            "annualized_turnover": 0.3335836610969638,
+            "worst_month": -0.13283958102674165,
+            "mean_equity_weight": 0.8419554758887917
+          },
+          "last_month": {
+            "n": 120,
+            "certainty_equivalent": 0.0791657246173999,
+            "cagr": 0.10265870943397637,
+            "annualized_volatility": 0.1377413284573671,
+            "sharpe": 0.6598855800922004,
+            "max_drawdown_month_end": -0.20207874000000015,
+            "annualized_turnover": 1.3042690369895305,
+            "worst_month": -0.13260000000000005,
+            "mean_equity_weight": 0.8620096432500022
+          },
+          "ewma94": {
+            "n": 120,
+            "certainty_equivalent": 0.07936902365719169,
+            "cagr": 0.10087519577964588,
+            "annualized_volatility": 0.13105425748851754,
+            "sharpe": 0.6744840585949857,
+            "max_drawdown_month_end": -0.2003366851338526,
+            "annualized_turnover": 0.1833689983345559,
+            "worst_month": -0.13241070930434473,
+            "mean_equity_weight": 0.8241905837618911
+          },
+          "har_proxy": {
+            "n": 120,
+            "certainty_equivalent": 0.07472798955686671,
+            "cagr": 0.09680647498286254,
+            "annualized_volatility": 0.1344775865031825,
+            "sharpe": 0.6334223474293544,
+            "max_drawdown_month_end": -0.20230588315307585,
+            "annualized_turnover": 0.7425346104666299,
+            "worst_month": -0.13260000000000005,
+            "mean_equity_weight": 0.8480987938427673
+          },
+          "equity100": {
+            "n": 120,
+            "certainty_equivalent": 0.09585304251250004,
+            "cagr": 0.12793689777093586,
+            "annualized_volatility": 0.15865467213941942,
+            "sharpe": 0.7366733462830914,
+            "max_drawdown_month_end": -0.25006125351168984,
+            "annualized_turnover": 0,
+            "worst_month": -0.13260000000000005,
+            "mean_equity_weight": 1
+          },
+          "equity50": {
+            "n": 120,
+            "certainty_equivalent": 0.06546494101699096,
+            "cagr": 0.07418764336013228,
+            "annualized_volatility": 0.0794514773644816,
+            "sharpe": 0.733373784148886,
+            "max_drawdown_month_end": -0.12715294006669264,
+            "annualized_turnover": 0.10747843707230337,
+            "worst_month": -0.06569942653622918,
+            "mean_equity_weight": 0.5
+          },
+          "cash100": {
+            "n": 120,
+            "certainty_equivalent": 0.01675604399999995,
+            "cagr": 0.016915121464384564,
+            "annualized_volatility": 0.005413316912947177,
+            "sharpe": null,
+            "max_drawdown_month_end": 0,
+            "annualized_turnover": 0,
+            "worst_month": 0,
+            "mean_equity_weight": 0
+          }
+        }
+      },
+      "har_minus_trailing12_ce": 0.00014509216570650352,
+      "bootstrap_ce_difference": {
+        "1": [
+          -0.00628537182397231,
+          0.006444313812938335
+        ],
+        "3": [
+          -0.006362127228595812,
+          0.0069093327411759164
+        ]
+      }
+    }
+  },
+  "new_forecasts": 0,
+  "modified_forecasts": 0
+}
