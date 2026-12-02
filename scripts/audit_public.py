@@ -273,6 +273,9 @@ REPOSITORY |= {
 # FIN-MAC-02 aggregate research and reproducible source checks; not a Pages release.
 REPOSITORY |= {"scripts/census_fin_mac02_vintages.py", ".github/workflows/fin-mac02-vintage-census.yml", "scripts/experiment_fin_mac02_yield_curve.py", ".github/workflows/fin-mac02-backtest.yml", "data/fin-mac02-yield-curve.json"}
 
+# FIN-MAC-06 research only; no Pages release or raw source observations.
+REPOSITORY |= {"scripts/experiment_fin_mac06_common_ridge.py", "scripts/census_fin_mac04_vix.py", ".github/workflows/fin-mac06-common-ridge.yml"}
+
 issues = []
 # Historical research cells must never be admitted to a public release.
 BLOCKED = {"data/scientific-workbook.json", "src/scientific-archive.mjs"}
