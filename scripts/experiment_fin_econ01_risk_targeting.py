@@ -64,6 +64,8 @@ def metrics(rows):
     for x in r:
         nav*=1+x;peak=max(peak,nav);dd=min(dd,nav/peak-1)
     sd=statistics.pstdev(ex)
+    # Identically risk-free excess returns can have machine-rounding residuals.
+    if max(abs(x) for x in ex)<1e-14: sd=0.
     return {"n":len(r),"certainty_equivalent":ce(r),"cagr":nav**(12/len(r))-1,
             "annualized_volatility":math.sqrt(12)*statistics.pstdev(r),
             "sharpe":math.sqrt(12)*statistics.mean(ex)/sd if sd else None,
@@ -98,7 +100,9 @@ def self_test():
     assert abs(ce([.01]*12)-.12)<1e-12
     x=[(FIRST+i,.01,0,0,.5) for i in range(24)]
     assert bootstrap(x,x,1,100)==[0.,0.]
-    print("Exposure, costs, drift, utility and paired bootstrap tests passed")
+    cash=[(FIRST+i,(1+c)-1,c,0.,0.) for i,c in enumerate((.001,.002,.003,.004))]
+    assert metrics(cash)["sharpe"] is None
+    print("Exposure, costs, drift, utility, zero excess return and paired bootstrap tests passed")
 
 def main():
     p=argparse.ArgumentParser();p.add_argument("--self-test",action="store_true");a=p.parse_args()
