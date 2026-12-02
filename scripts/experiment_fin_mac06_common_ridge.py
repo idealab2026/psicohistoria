@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """FIN-MAC-06 issue 190: common-sample additive ridge, aggregate output."""
-import argparse,hashlib,json,math
+import argparse,calendar,hashlib,json,math
+from datetime import date
 from pathlib import Path
 import numpy as np
 from scipy.optimize import minimize
@@ -24,20 +25,44 @@ def read(path,kind):
     return json.loads(raw),h
 
 def binary_states(d,key,count):
-    if d["full"] is not True or d["new_forecasts"] or d["modified_forecasts"]:
+    specs={
+        "rebuilt_widening":("CREDIT_SOURCE_CENSUS_ONLY","199701",("BAA","GS10"),2),
+        "deceleration":("M2_SOURCE_CENSUS_ONLY","198003",(),3),
+        "high_vix":("VIX_SOURCE_CENSUS_ONLY","201012",(),15)}
+    status,first,series,minimum=specs[key]
+    if d["status"]!=status or d["full"] is not True or d["new_forecasts"] or d["modified_forecasts"]:
         raise ValueError("Invalid source census")
+    rows=d["months"]
+    if [index(r["target"]) for r in rows]!=list(range(month_index(first),month_index("202412")+1)):
+        raise ValueError("Incomplete or duplicate source calendar")
     keys={}
-    seen=set()
-    for r in d["months"]:
+    for r in rows:
         t=index(r["target"])
-        if t in seen: raise ValueError("Duplicate target")
-        seen.add(t)
+        cut=date.fromisoformat(r["cutoff"])
+        if cut.year*12+cut.month-1!=t-1 or cut.day!=calendar.monthrange(cut.year,cut.month)[1]:
+            raise ValueError("Invalid source cutoff")
+        if key=="rebuilt_widening":
+            observed=[index(r["old_feature_month"]),index(r["new_feature_month"])]
+            expected=[t-6,t-3]
+        elif key=="deceleration":
+            observed=[index(d) for d in r["feature_months"]]
+            expected=[t-3,t-6,t-9]
+        else:
+            observed=[index(r["feature_month"])]
+            expected=[t-3]
+        if observed!=expected:raise ValueError("Invalid feature lag")
         k=r[key]
-        if k is None: continue
+        if k is None:continue
         if type(k) is not int or k not in (0,1):
             raise ValueError("Invalid state")
+        evidence=[r["series"][s] for s in series] if series else [r["source"]]
+        for e in evidence:
+            if e["status"]!="OK" or date.fromisoformat(e["vintage"])>cut or e["nonmissing"]<minimum:
+                raise ValueError("Ineligible source snapshot")
+            if len(e["sha256"])!=64 or any(c not in "0123456789abcdef" for c in e["sha256"]):
+                raise ValueError("Invalid source digest")
         keys[t]=k
-    if len(keys)!=d[count]: raise ValueError("Eligibility mismatch")
+    if len(keys)!=d[count]:raise ValueError("Eligibility mismatch")
     return keys
 
 def ridge(x,y,z):
@@ -97,17 +122,18 @@ def summary(rows):
 def evaluate(values,states,employment):
     common=sorted(set.intersection(set(employment),*(set(s) for s in states)))
     keys={t:tuple(features(values,t,3)[1])+tuple(employment[t])+tuple(s[t] for s in states) for t in common}
-    rows=[]; blocked=0
+    rows=[]; blocked=0; warmup=0
     for t in common:
         hist=[j for j in common if j<=t-3]
-        if len(hist)<120:continue
+        if len(hist)<120:
+            warmup+=1;continue
         p=predict(values,keys,t,hist)
         if p is None:blocked+=1;continue
         rows.append((t,label(values[t]),p))
     out=summary(rows)
     if out is None:return {"status":"BLOCKED_NO_EVALUABLE_TARGETS","eligible":len(common),"single_class_blocked":blocked}
     out.update({"status":"EXPLORATORY_NOT_INDEPENDENT","eligible":len(common),
-                "single_class_blocked":blocked,"first_target":month_name(rows[0][0]),
+                "warmup_excluded":warmup,"single_class_blocked":blocked,"first_target":month_name(rows[0][0]),
                 "last_target":month_name(rows[-1][0]),
                 "periods":{f"{a}-{b}":summary([r for r in rows if a<=r[0]//12<=b]) for a,b in [(2015,2019),(2020,2024)]},
                 "uncertainty":{str(k):bootstrap(rows,k) for k in (1,3)}})
@@ -128,7 +154,21 @@ def self_test():
     p=predict(vals,keys,t,hist)
     vals[t]=vals[t-1]=vals[t-2]=-.9
     assert predict(vals,keys,t,hist)==p
-    print("Ridge, embargo and target mutation tests passed")
+    # Synthetic calendar verifies the independent source admission gate.
+    from census_fin_mac04_vix import month,end
+    rr=[]
+    for j in range(month_index("201012"),month_index("202412")+1):
+        cut=end(month(j-1))
+        rr.append({"target":str(month(j)),"cutoff":str(cut),"feature_month":str(month(j-3)),
+            "high_vix":j%2,"source":{"status":"OK","vintage":str(cut),"nonmissing":20,"sha256":"a"*64}})
+    c={"status":"VIX_SOURCE_CENSUS_ONLY","full":True,"new_forecasts":0,"modified_forecasts":0,
+        "months":rr,"eligible":len(rr)}
+    assert len(binary_states(c,"high_vix","eligible"))==169
+    rr[0]["source"]["vintage"]=rr[0]["target"]
+    try:binary_states(c,"high_vix","eligible")
+    except ValueError:pass
+    else:raise AssertionError("Future source vintage accepted")
+    print("Ridge, embargo, target mutation and source admission tests passed")
 
 def main():
     a=argparse.ArgumentParser()
