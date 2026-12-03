@@ -13,7 +13,8 @@ FILES={"sector":"12_industry_portfolios_csv.zip","market":"f-f_research_data_fac
 END=2026*12+8
 
 class Links(HTMLParser):
-    def __init__(self):super().__init__();self.urls={k:set() for k in FILES}
+    def __init__(self):super().__init__();self.urls={k:set() for k in FILES};self.parts=[]
+    def handle_data(self,data):self.parts.append(data)
     def handle_starttag(self,tag,attrs):
         href=dict(attrs).get("href")
         if tag!="a" or not href:return
@@ -22,8 +23,11 @@ class Links(HTMLParser):
         for k,name in FILES.items():
             if p.path.lower().endswith("/ftp/"+name):self.urls[k].add(u)
 
-def locate(page):
+def locate(page,require_provenance=True):
     p=Links();p.feed(page.decode("utf-8"))
+    words=" ".join(" ".join(p.parts).lower().split())
+    if require_provenance and not re.search(r"beginning with the january 2025 data release,? we use the new stock and indexes flat file format 2\.0\s*\(ciz\) files to generate us research returns",words):
+        raise ValueError("Missing official live-page CIZ provenance statement")
     if any(len(v)!=1 for v in p.urls.values()):raise ValueError("Missing or ambiguous live source links")
     return {k:next(iter(v)) for k,v in p.urls.items()}
 
@@ -38,7 +42,7 @@ def csv_text(raw):
 
 def parse(raw,kind):
     text,member=csv_text(raw)
-    if "CIZ" not in text[:2000].upper():raise ValueError("Missing CIZ source provenance")
+    csv_ciz_marker="CIZ" in text[:2000].upper()
     expected=("",*old.NAMES) if kind=="sector" else ("","Mkt-RF","SMB","HML","RF")
     started=False;section=kind=="market";rows={};seen=set();prior=-1
     for row in csv.reader(io.StringIO(text)):
@@ -62,7 +66,7 @@ def parse(raw,kind):
         rows[t]=tuple(float(x) for x in v) if kind=="sector" else (float(v[0]+v[3]),float(v[3]))
     if set(rows)!=set(range(old.FIRST,END+1)) or min(seen)!=1926*12+6:
         raise ValueError("Incomplete fixed source coverage")
-    return rows,{"csv_member":member,"last_available_month":f"{prior//12:04d}-{prior%12+1:02d}",
+    return rows,{"csv_member":member,"csv_preamble_mentions_ciz":csv_ciz_marker,"last_available_month":f"{prior//12:04d}-{prior%12+1:02d}",
                  "admitted_months":len(rows),"first_admitted":"1979-01","last_admitted":"2026-09"}
 
 def capture():
@@ -70,7 +74,7 @@ def capture():
     for k,u in urls.items():
         raw=old.get(u);data[k],info=parse(raw,k)
         meta[k]={"url":u,"sha256":hashlib.sha256(raw).hexdigest(),"bytes":len(raw),**info}
-    return data,{"page_url":PAGE,"page_sha256":hashlib.sha256(page).hexdigest(),**meta}
+    return data,{"official_live_page_ciz_statement_verified":True,"page_url":PAGE,"page_sha256":hashlib.sha256(page).hexdigest(),**meta}
 
 def bridge(a,b):
     months=range(model.FIRST,model.LAST+1)
@@ -88,7 +92,12 @@ def self_test():
     from unittest.mock import patch
     b={t:(.01,)*12 for t in range(old.FIRST,old.LAST+1)}
     assert bridge(b,b)["months_with_different_top3_weights"]==0
-    assert locate(b'<a href="ftp/12_Industry_Portfolios_CSV.zip">A</a><a href="ftp/F-F_Research_Data_Factors_CSV.zip">B</a>')["sector"].endswith("12_Industry_Portfolios_CSV.zip")
+    links=b'<a href="ftp/12_Industry_Portfolios_CSV.zip">A</a><a href="ftp/F-F_Research_Data_Factors_CSV.zip">B</a>'
+    statement=b'Beginning with the January 2025 data release, we use the new Stock and Indexes Flat File Format 2.0 (CIZ) files to generate US research returns.'
+    assert locate(statement+links)["sector"].endswith("12_Industry_Portfolios_CSV.zip")
+    try:locate(links)
+    except ValueError:pass
+    else:raise AssertionError("Missing provenance accepted")
     print("Source link and identical-bridge tests passed")
 
 def main():
