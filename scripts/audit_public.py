@@ -291,6 +291,9 @@ REPOSITORY |= {"scripts/census_fin_sector03_ciz.py", ".github/workflows/fin-sect
 # FIN-SECTOR-03 reviewed source registry and aggregate extension research.
 REPOSITORY |= {"data/fin-sector03-ciz-source.json", "scripts/experiment_fin_sector03_ciz_extension.py", ".github/workflows/fin-sector03-ciz-extension.yml"}
 
+# FIN-SECTOR-03 frozen aggregate extension report, research only.
+REPOSITORY |= {"data/fin-sector03-ciz-extension.json"}
+
 issues = []
 # Historical research cells must never be admitted to a public release.
 BLOCKED = {"data/scientific-workbook.json", "src/scientific-archive.mjs"}
