@@ -1,0 +1,47 @@
+{
+  "status": "REVIEWED_CIZ_SOURCE_CENSUS",
+  "observed_utc": "2026-12-03T17:24:30.791920+00:00",
+  "sources": {
+    "official_live_page_ciz_statement_verified": true,
+    "page_url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/data_library.html",
+    "page_sha256": "dd48316327898aea2e3ad3dd070b34c3325ce3b25ced7f719245efd5ad36146a",
+    "sector": {
+      "url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/12_Industry_Portfolios_CSV.zip",
+      "sha256": "78ff32de9b3b308c96beb48a5f6f8ae06209495ef63ee6efa274d6bdbb491b86",
+      "bytes": 139127,
+      "csv_member": "12_Industry_Portfolios.csv",
+      "csv_preamble_mentions_ciz": false,
+      "last_available_month": "2026-09",
+      "admitted_months": 573,
+      "first_admitted": "1979-01",
+      "last_admitted": "2026-09"
+    },
+    "market": {
+      "url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/F-F_Research_Data_Factors_CSV.zip",
+      "sha256": "b03d39e4bb253dda0f14893db3b78e64b40b8d6549a0fc0fd4111dae84c98618",
+      "bytes": 13078,
+      "csv_member": "F-F_Research_Data_Factors.csv",
+      "csv_preamble_mentions_ciz": false,
+      "last_available_month": "2026-09",
+      "admitted_months": 573,
+      "first_admitted": "1979-01",
+      "last_admitted": "2026-09"
+    }
+  },
+  "fiz_sha256": "27aa7e47d7c525a9ad00ee6fc498d96f96d5536b018cd17d6db54f117171a3eb",
+  "overlap_diagnostic": {
+    "overlap_months": 420,
+    "cells": 5040,
+    "mean_abs_return_difference": 0.00042480158730158723,
+    "max_abs_return_difference": 0.033999999999999996,
+    "months_with_different_top3_weights": 24,
+    "mean_l1_weight_difference": 0.03809523809523809
+  },
+  "extension_outcome_statistics_computed": false,
+  "new_forecasts": 0,
+  "modified_forecasts": 0,
+  "source_run_id": 47161945999,
+  "source_job_id": 144451562940,
+  "source_commit": "47b2faec3b47f7d227d49dac5503d7aff667e536",
+  "review_note": "Official page provenance statement and exact live links verified by successful census; source hashes and fixed coverage checked before scoring; no post-2024 outcome statistics computed."
+}
