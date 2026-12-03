@@ -285,6 +285,9 @@ REPOSITORY |= {"scripts/experiment_fin_sector02_factor_attribution.py", ".github
 # FIN-SECTOR-02 frozen aggregate research report only.
 REPOSITORY |= {"data/fin-sector02-factor-attribution.json"}
 
+# FIN-SECTOR-03 source-only admission, no release extension.
+REPOSITORY |= {"scripts/census_fin_sector03_ciz.py", ".github/workflows/fin-sector03-ciz-source.yml"}
+
 issues = []
 # Historical research cells must never be admitted to a public release.
 BLOCKED = {"data/scientific-workbook.json", "src/scientific-archive.mjs"}
