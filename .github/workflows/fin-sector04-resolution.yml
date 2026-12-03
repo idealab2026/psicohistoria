@@ -1,0 +1,23 @@
+name: FIN-SECTOR-04 January resolution gates
+on:
+  push:
+    branches:
+      - 'research/fin-sector04-jan2027'
+    paths:
+      - 'scripts/resolve_fin_sector04_jan2027.py'
+      - '.github/workflows/fin-sector04-resolution.yml'
+permissions:
+  contents: read
+jobs:
+  synthetic-and-issuance-audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          python3 -B scripts/generate_fin_sector04_jan2027.py --self-test
+          python3 -B scripts/resolve_fin_sector04_jan2027.py --self-test
+          python3 -B scripts/resolve_fin_sector04_jan2027.py
