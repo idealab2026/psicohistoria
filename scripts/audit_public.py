@@ -273,6 +273,9 @@ REPOSITORY |= {
 # FIN-ASSET-01 metadata-only research.
 REPOSITORY |= {"scripts/census_fin_asset01_sources.py", ".github/workflows/fin-asset01-source.yml"}
 
+# FIN-ASSET-01 synthetic normalized outcome gates, no data release.
+REPOSITORY |= {"scripts/audit_fin_asset01_outcome_contract.py", ".github/workflows/fin-asset01-outcome-contract.yml"}
+
 issues = []
 # Historical research cells must never be admitted to a public release.
 BLOCKED = {"data/scientific-workbook.json", "src/scientific-archive.mjs"}
