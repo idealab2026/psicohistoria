@@ -1,0 +1,234 @@
+{
+  "status": "EXPLORATORY_REVISED_ACADEMIC_PORTFOLIOS_NOT_STOCK_PREDICTIONS",
+  "source_sha256": "c5facfa3f26a4eccf70d3cad87865e8128ed040f8a8f902b9732560a908d820e",
+  "feature_lag_months": 3,
+  "solver": "DAMPED_NEWTON_SAME_RIDGE_OBJECTIVE",
+  "warmup_exclusions": [
+    "1990-01",
+    "1990-02",
+    "1990-03",
+    "1990-04"
+  ],
+  "results": {
+    "months": 416,
+    "portfolio_months": 10400,
+    "models": {
+      "trailing_logit": {
+        "brier": 0.250521876120837,
+        "log_loss": 0.6941974540774376,
+        "auc": 0.5039720116344387,
+        "top3_overlap_fraction": 0.1546474358974359,
+        "brier_skill_vs_prevalence": -0.0015619697269941835,
+        "economic_gross": {
+          "cagr": 0.11177922003466523,
+          "annualized_volatility": 0.20782290626538194,
+          "max_drawdown_month_end": -0.5799998515434202,
+          "annualized_arithmetic_active_return": 0.0017339615384615367
+        }
+      },
+      "static_logit": {
+        "brier": 0.24851410529928641,
+        "log_loss": 0.6901903730960811,
+        "auc": 0.5502822354791388,
+        "top3_overlap_fraction": 0.19567307692307695,
+        "brier_skill_vs_prevalence": 0.006464901738005735,
+        "economic_gross": {
+          "cagr": 0.14861794000351347,
+          "annualized_volatility": 0.19842697244536392,
+          "max_drawdown_month_end": -0.5438895792907762,
+          "annualized_arithmetic_active_return": 0.03282992307692308
+        }
+      },
+      "prevalence": {
+        "brier": 0.25013117879178687,
+        "log_loss": 0.6934096557689705,
+        "auc": 0.5,
+        "top3_overlap_fraction": 0.11999999999999998,
+        "brier_skill_vs_prevalence": 0,
+        "economic_gross": {
+          "cagr": 0.11461369235296637,
+          "annualized_volatility": 0.18515172617868997,
+          "max_drawdown_month_end": -0.5676182225843494,
+          "annualized_arithmetic_active_return": 5.5309948328094655e-18
+        }
+      }
+    },
+    "raw_rank_auc": 0.5039720116344387,
+    "equal25_economic_gross": {
+      "cagr": 0.11461369235296637,
+      "annualized_volatility": 0.18515172617868997,
+      "max_drawdown_month_end": -0.5676182225843494,
+      "annualized_arithmetic_active_return": 0
+    }
+  },
+  "periods": {
+    "1990-2004": {
+      "months": 176,
+      "portfolio_months": 4400,
+      "models": {
+        "trailing_logit": {
+          "brier": 0.24964897783125317,
+          "log_loss": 0.6924527080904291,
+          "auc": 0.5334709108274142,
+          "top3_overlap_fraction": 0.1893939393939394,
+          "brier_skill_vs_prevalence": 0.002233602642906618,
+          "economic_gross": {
+            "cagr": 0.18326323723897686,
+            "annualized_volatility": 0.2075499438218203,
+            "max_drawdown_month_end": -0.29504569926472357,
+            "annualized_arithmetic_active_return": 0.04708690909090908
+          }
+        },
+        "static_logit": {
+          "brier": 0.24690420469190072,
+          "log_loss": 0.686958376699561,
+          "auc": 0.5687131599929763,
+          "top3_overlap_fraction": 0.2056818181818182,
+          "brier_skill_vs_prevalence": 0.01320357508423331,
+          "economic_gross": {
+            "cagr": 0.21425002230223433,
+            "annualized_volatility": 0.2020592761710703,
+            "max_drawdown_month_end": -0.27274330127151414,
+            "annualized_arithmetic_active_return": 0.072276
+          }
+        },
+        "prevalence": {
+          "brier": 0.250207842730051,
+          "log_loss": 0.6935631185724727,
+          "auc": 0.5,
+          "top3_overlap_fraction": 0.11999999999999998,
+          "brier_skill_vs_prevalence": 0,
+          "economic_gross": {
+            "cagr": 0.13795753456469972,
+            "annualized_volatility": 0.16505065014510642,
+            "max_drawdown_month_end": -0.27321398815906284,
+            "annualized_arithmetic_active_return": -7.66395410675691e-18
+          }
+        }
+      },
+      "raw_rank_auc": 0.5334709108274142,
+      "equal25_economic_gross": {
+        "cagr": 0.13795753456469972,
+        "annualized_volatility": 0.16505065014510642,
+        "max_drawdown_month_end": -0.27321398815906284,
+        "annualized_arithmetic_active_return": 0
+      }
+    },
+    "2005-2014": {
+      "months": 120,
+      "portfolio_months": 3000,
+      "models": {
+        "trailing_logit": {
+          "brier": 0.2511879622200629,
+          "log_loss": 0.6955313668766937,
+          "auc": 0.4920071433196433,
+          "top3_overlap_fraction": 0.11666666666666665,
+          "brier_skill_vs_prevalence": -0.004430112429590016,
+          "economic_gross": {
+            "cagr": 0.07645111139226901,
+            "annualized_volatility": 0.20787649449363665,
+            "max_drawdown_month_end": -0.5799998515434199,
+            "annualized_arithmetic_active_return": -0.015182533333333324
+          }
+        },
+        "static_logit": {
+          "brier": 0.2489019596760247,
+          "log_loss": 0.6909693010800719,
+          "auc": 0.5468790353165354,
+          "top3_overlap_fraction": 0.20333333333333334,
+          "brier_skill_vs_prevalence": 0.004710969698824341,
+          "economic_gross": {
+            "cagr": 0.08433323854285568,
+            "annualized_volatility": 0.19378232885035382,
+            "max_drawdown_month_end": -0.5438895792907761,
+            "annualized_arithmetic_active_return": -0.010381199999999983
+          }
+        },
+        "prevalence": {
+          "brier": 0.25008007935213217,
+          "log_loss": 0.6933073639688546,
+          "auc": 0.5,
+          "top3_overlap_fraction": 0.11999999999999998,
+          "brier_skill_vs_prevalence": 0,
+          "economic_gross": {
+            "cagr": 0.09536674246337218,
+            "annualized_volatility": 0.19614641819861675,
+            "max_drawdown_month_end": -0.5676182225843494,
+            "annualized_arithmetic_active_return": 2.4429785451529627e-17
+          }
+        }
+      },
+      "raw_rank_auc": 0.4920071433196433,
+      "equal25_economic_gross": {
+        "cagr": 0.09536674246337218,
+        "annualized_volatility": 0.19614641819861678,
+        "max_drawdown_month_end": -0.5676182225843492,
+        "annualized_arithmetic_active_return": 0
+      }
+    },
+    "2015-2024": {
+      "months": 120,
+      "portfolio_months": 3000,
+      "models": {
+        "trailing_logit": {
+          "brier": 0.25113604084633406,
+          "log_loss": 0.6954225020591275,
+          "auc": 0.47267182779953676,
+          "top3_overlap_fraction": 0.14166666666666666,
+          "brier_skill_vs_prevalence": -0.004263621183218991,
+          "economic_gross": {
+            "cagr": 0.047974366119035494,
+            "annualized_volatility": 0.2060786308399997,
+            "max_drawdown_month_end": -0.35745005789884277,
+            "annualized_arithmetic_active_return": -0.0478672
+          }
+        },
+        "static_logit": {
+          "brier": 0.2504874384800471,
+          "log_loss": 0.6941517064936534,
+          "auc": 0.5266534130214471,
+          "top3_overlap_fraction": 0.17333333333333334,
+          "brier_skill_vs_prevalence": -0.001669936266947225,
+          "economic_gross": {
+            "cagr": 0.12148649906680364,
+            "annualized_volatility": 0.19577589173252835,
+            "max_drawdown_month_end": -0.2605990939724965,
+            "annualized_arithmetic_active_return": 0.018186800000000006
+          }
+        },
+        "prevalence": {
+          "brier": 0.2500698377886542,
+          "log_loss": 0.6932868687906163,
+          "auc": 0.5,
+          "top3_overlap_fraction": 0.11999999999999998,
+          "brier_skill_vs_prevalence": 0,
+          "economic_gross": {
+            "cagr": 0.10023822686947947,
+            "annualized_volatility": 0.20086786684504818,
+            "max_drawdown_month_end": -0.312573180489639,
+            "annualized_arithmetic_active_return": 5.984795992119984e-18
+          }
+        }
+      },
+      "raw_rank_auc": 0.47267182779953676,
+      "equal25_economic_gross": {
+        "cagr": 0.10023822686947947,
+        "annualized_volatility": 0.20086786684504815,
+        "max_drawdown_month_end": -0.312573180489639,
+        "annualized_arithmetic_active_return": 0
+      }
+    }
+  },
+  "paired_brier_difference_bootstrap95": {
+    "1": [
+      -0.0006973998050687136,
+      0.0013930479379359094
+    ],
+    "3": [
+      -0.0004090990439965117,
+      0.0011656609654124117
+    ]
+  },
+  "new_forecasts": 0,
+  "modified_forecasts": 0
+}
