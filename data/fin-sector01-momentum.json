@@ -1,0 +1,699 @@
+{
+  "status": "EXPLORATORY_REVISED_SOURCE_NOT_INVESTABLE_PROOF",
+  "source_hashes": {
+    "sector": "27aa7e47d7c525a9ad00ee6fc498d96f96d5536b018cd17d6db54f117171a3eb",
+    "market": "fc9e41cc3b66c62fa8f565a01fb4c8c0d7962c777303c46b8ab7102190b98ea2"
+  },
+  "primary_cost_bps": 10,
+  "feature_lag_months": 3,
+  "diagnostics": {
+    "momentum12": {
+      "n": 420,
+      "top3_overlap_fraction": 0.29007936507936505,
+      "mean_spearman": 0.035587586528342666,
+      "spearman_valid_months": 420
+    },
+    "momentum3": {
+      "n": 420,
+      "top3_overlap_fraction": 0.278968253968254,
+      "mean_spearman": 0.00015620517222179805,
+      "spearman_valid_months": 420
+    },
+    "bottom12": {
+      "n": 420,
+      "top3_overlap_fraction": 0.2630952380952381,
+      "mean_spearman": -0.035587586528342666,
+      "spearman_valid_months": 420
+    }
+  },
+  "results": {
+    "0": {
+      "models": {
+        "momentum12": {
+          "n": 420,
+          "cagr": 0.1272708843628092,
+          "annualized_volatility": 0.1609583328109637,
+          "sharpe": 0.6637515220232485,
+          "max_drawdown_month_end": -0.40770534793751845,
+          "annualized_turnover": 5.12300227394597,
+          "annualized_net_active_return": 0.018973333333333346,
+          "information_ratio": 0.23371378941817558
+        },
+        "momentum3": {
+          "n": 420,
+          "cagr": 0.11520609951830219,
+          "annualized_volatility": 0.15827024213247165,
+          "sharpe": 0.6038672443297977,
+          "max_drawdown_month_end": -0.46442322538127756,
+          "annualized_turnover": 10.189004690324792,
+          "annualized_net_active_return": 0.007719999999999993,
+          "information_ratio": 0.09890538499577142
+        },
+        "bottom12": {
+          "n": 420,
+          "cagr": 0.09310391799810325,
+          "annualized_volatility": 0.18557354307645013,
+          "sharpe": 0.4316754962022185,
+          "max_drawdown_month_end": -0.6340924388640465,
+          "annualized_turnover": 5.523093075423656,
+          "annualized_net_active_return": -0.007798095238095138,
+          "information_ratio": -0.09527975546196255
+        },
+        "equal12": {
+          "n": 420,
+          "cagr": 0.10864523050677088,
+          "annualized_volatility": 0.14655559942643825,
+          "sharpe": 0.5998690185551488,
+          "max_drawdown_month_end": -0.49580191658105555,
+          "annualized_turnover": 0.3195669813014963,
+          "annualized_net_active_return": 0,
+          "information_ratio": null
+        },
+        "market": {
+          "n": 420,
+          "cagr": 0.10641561892834805,
+          "annualized_volatility": 0.15289690145149898,
+          "sharpe": 0.5683716448396305,
+          "max_drawdown_month_end": -0.5039438244018954,
+          "annualized_turnover": 0.028571428571428574,
+          "annualized_net_active_return": -0.0010457142857135647,
+          "information_ratio": -0.029709825414995557
+        }
+      },
+      "periods": {
+        "1990-2004": {
+          "momentum12": {
+            "n": 180,
+            "cagr": 0.12761115007891033,
+            "annualized_volatility": 0.1449187203100286,
+            "sharpe": 0.6227228756837919,
+            "max_drawdown_month_end": -0.3389172811541341,
+            "annualized_turnover": 4.687165938695907,
+            "annualized_net_active_return": 0.010533888888888931,
+            "information_ratio": 0.13315580800930854
+          },
+          "momentum3": {
+            "n": 180,
+            "cagr": 0.10641146346242092,
+            "annualized_volatility": 0.1518499838764963,
+            "sharpe": 0.4752524908918223,
+            "max_drawdown_month_end": -0.35429377408487683,
+            "annualized_turnover": 10.401943629000668,
+            "annualized_net_active_return": -0.007474999999999973,
+            "information_ratio": -0.09315124431529428
+          },
+          "bottom12": {
+            "n": 180,
+            "cagr": 0.07251206351052808,
+            "annualized_volatility": 0.16945632897726978,
+            "sharpe": 0.25750708675766004,
+            "max_drawdown_month_end": -0.5690510109430296,
+            "annualized_turnover": 5.67853655142272,
+            "annualized_net_active_return": -0.03604388888888877,
+            "information_ratio": -0.45169739437516165
+          },
+          "equal12": {
+            "n": 180,
+            "cagr": 0.11754205813165686,
+            "annualized_volatility": 0.13404366287086636,
+            "sharpe": 0.594464951012062,
+            "max_drawdown_month_end": -0.295390420892253,
+            "annualized_turnover": 0.3730971002677393,
+            "annualized_net_active_return": 0,
+            "information_ratio": null
+          },
+          "market": {
+            "n": 180,
+            "cagr": 0.10940833452025545,
+            "annualized_volatility": 0.1506431249552939,
+            "sharpe": 0.4961253916159996,
+            "max_drawdown_month_end": -0.4509106893994099,
+            "annualized_turnover": 0.06666666666666667,
+            "annualized_net_active_return": -0.004946111111110377,
+            "information_ratio": -0.11156018846054025
+          }
+        },
+        "2005-2014": {
+          "momentum12": {
+            "n": 120,
+            "cagr": 0.10291482642504102,
+            "annualized_volatility": 0.16028161178930594,
+            "sharpe": 0.6063327472363941,
+            "max_drawdown_month_end": -0.40770534793751834,
+            "annualized_turnover": 5.501761374257749,
+            "annualized_net_active_return": 0.01166249999999993,
+            "information_ratio": 0.1588276649860602
+          },
+          "momentum3": {
+            "n": 120,
+            "cagr": 0.08382338932440381,
+            "annualized_volatility": 0.1496720127726203,
+            "sharpe": 0.5206352051527802,
+            "max_drawdown_month_end": -0.46442322538127745,
+            "annualized_turnover": 9.989741631362405,
+            "annualized_net_active_return": -0.007624166666666642,
+            "information_ratio": -0.10638712002197138
+          },
+          "bottom12": {
+            "n": 120,
+            "cagr": 0.08718522229090553,
+            "annualized_volatility": 0.19989930186267585,
+            "sharpe": 0.44950286279703366,
+            "max_drawdown_month_end": -0.6340924388640465,
+            "annualized_turnover": 5.06608800726584,
+            "annualized_net_active_return": 0.00436916666666678,
+            "information_ratio": 0.05299908383212482
+          },
+          "equal12": {
+            "n": 120,
+            "cagr": 0.09181024271208793,
+            "annualized_volatility": 0.15089022650140677,
+            "sharpe": 0.5663302184876245,
+            "max_drawdown_month_end": -0.49580191658105555,
+            "annualized_turnover": 0.25088707180548653,
+            "annualized_net_active_return": 0,
+            "information_ratio": null
+          },
+          "market": {
+            "n": 120,
+            "cagr": 0.08091639135481987,
+            "annualized_volatility": 0.15009217209768136,
+            "sharpe": 0.5013891245619689,
+            "max_drawdown_month_end": -0.5039438244018957,
+            "annualized_turnover": 0,
+            "annualized_net_active_return": -0.010207499999999325,
+            "information_ratio": -0.6121202911995146
+          }
+        },
+        "2015-2024": {
+          "momentum12": {
+            "n": 120,
+            "cagr": 0.15164333261311147,
+            "annualized_volatility": 0.18273063352823363,
+            "sharpe": 0.774286726830746,
+            "max_drawdown_month_end": -0.2407038622222224,
+            "annualized_turnover": 5.397997676509286,
+            "annualized_net_active_return": 0.038943333333333385,
+            "information_ratio": 0.4289876658535257
+          },
+          "momentum3": {
+            "n": 120,
+            "cagr": 0.16120649703800227,
+            "annualized_volatility": 0.17447678180459683,
+            "sharpe": 0.8510261310089469,
+            "max_drawdown_month_end": -0.19744020777777793,
+            "annualized_turnover": 10.068859341273368,
+            "annualized_net_active_return": 0.04585666666666658,
+            "information_ratio": 0.575046352031078
+          },
+          "bottom12": {
+            "n": 120,
+            "cagr": 0.13085848005234313,
+            "annualized_volatility": 0.1932175999479075,
+            "sharpe": 0.6485855744130857,
+            "max_drawdown_month_end": -0.28211546844044466,
+            "annualized_turnover": 5.7469329295828775,
+            "annualized_net_active_return": 0.022403333333333397,
+            "information_ratio": 0.2695241053536389
+          },
+          "equal12": {
+            "n": 120,
+            "cagr": 0.11232345801872778,
+            "annualized_volatility": 0.15946905484961535,
+            "sharpe": 0.6442834984878518,
+            "max_drawdown_month_end": -0.23206839923802325,
+            "annualized_turnover": 0.30795171234814156,
+            "annualized_net_active_return": 0,
+            "information_ratio": null
+          },
+          "market": {
+            "n": 120,
+            "cagr": 0.12793689777093586,
+            "annualized_volatility": 0.15865467213941942,
+            "sharpe": 0.7366733462830914,
+            "max_drawdown_month_end": -0.25006125351168984,
+            "annualized_turnover": 0,
+            "annualized_net_active_return": 0.013966666666667415,
+            "information_ratio": 0.4246391850813913
+          }
+        }
+      },
+      "primary_bootstrap_active_return": {
+        "1": [
+          -0.007992380952381015,
+          0.04669928571428565
+        ],
+        "3": [
+          -0.0019954761904761565,
+          0.04281523809523811
+        ]
+      }
+    },
+    "10": {
+      "models": {
+        "momentum12": {
+          "n": 420,
+          "cagr": 0.12150832513973109,
+          "annualized_volatility": 0.16096837298133113,
+          "sharpe": 0.6316702784865462,
+          "max_drawdown_month_end": -0.41260767256264363,
+          "annualized_turnover": 5.12300227394597,
+          "annualized_net_active_return": 0.014125540465874284,
+          "information_ratio": 0.1737303747311996
+        },
+        "momentum3": {
+          "n": 420,
+          "cagr": 0.10389434321623292,
+          "annualized_volatility": 0.15824061017177377,
+          "sharpe": 0.5391242296466087,
+          "max_drawdown_month_end": -0.470957713989527,
+          "annualized_turnover": 10.189004690324792,
+          "annualized_net_active_return": -0.0022375487527758896,
+          "information_ratio": -0.02869846162120756
+        },
+        "bottom12": {
+          "n": 420,
+          "cagr": 0.087080726202589,
+          "annualized_volatility": 0.1854369730068334,
+          "sharpe": 0.40192799884191316,
+          "max_drawdown_month_end": -0.6376995781394352,
+          "annualized_turnover": 5.523093075423656,
+          "annualized_net_active_return": -0.01306101992789494,
+          "information_ratio": -0.15950892891090288
+        },
+        "equal12": {
+          "n": 420,
+          "cagr": 0.10829098005368443,
+          "annualized_volatility": 0.14656466155249948,
+          "sharpe": 0.5976444180551841,
+          "max_drawdown_month_end": -0.4960513177713236,
+          "annualized_turnover": 0.3195669813014963,
+          "annualized_net_active_return": 0,
+          "information_ratio": null
+        },
+        "market": {
+          "n": 420,
+          "cagr": 0.10638399168908497,
+          "annualized_volatility": 0.15291123132870058,
+          "sharpe": 0.5681431062715253,
+          "max_drawdown_month_end": -0.5039438244018956,
+          "annualized_turnover": 0.028571428571428574,
+          "annualized_net_active_return": -0.0007516645509701991,
+          "information_ratio": -0.02135764792846476
+        }
+      },
+      "periods": {
+        "1990-2004": {
+          "momentum12": {
+            "n": 180,
+            "cagr": 0.12233600122567712,
+            "annualized_volatility": 0.14503014771342077,
+            "sharpe": 0.5897671229855371,
+            "max_drawdown_month_end": -0.3485268940424602,
+            "annualized_turnover": 4.687165938695907,
+            "annualized_net_active_return": 0.006190834952906421,
+            "information_ratio": 0.07806021549406418
+          },
+          "momentum3": {
+            "n": 180,
+            "cagr": 0.0949556214100542,
+            "annualized_volatility": 0.151757918629517,
+            "sharpe": 0.40645915670831395,
+            "max_drawdown_month_end": -0.37031913586870424,
+            "annualized_turnover": 10.401943629000668,
+            "annualized_net_active_return": -0.01759684132027044,
+            "information_ratio": -0.2200919176912908
+          },
+          "bottom12": {
+            "n": 180,
+            "cagr": 0.06643635447087481,
+            "annualized_volatility": 0.16941751115979994,
+            "sharpe": 0.22385384793083818,
+            "max_drawdown_month_end": -0.5775640241944138,
+            "annualized_turnover": 5.67853655142272,
+            "annualized_net_active_return": -0.041388048017233565,
+            "information_ratio": -0.5181257752869826
+          },
+          "equal12": {
+            "n": 180,
+            "cagr": 0.11712514165032717,
+            "annualized_volatility": 0.1340790117577735,
+            "sharpe": 0.5915344189151976,
+            "max_drawdown_month_end": -0.29603071257769076,
+            "annualized_turnover": 0.3730971002677393,
+            "annualized_net_active_return": 0,
+            "information_ratio": null
+          },
+          "market": {
+            "n": 180,
+            "cagr": 0.10933433942743553,
+            "annualized_volatility": 0.15067714013886255,
+            "sharpe": 0.49560020555164225,
+            "max_drawdown_month_end": -0.45091068939941015,
+            "annualized_turnover": 0.06666666666666667,
+            "annualized_net_active_return": -0.004636632358191976,
+            "information_ratio": -0.10458886521641365
+          }
+        },
+        "2005-2014": {
+          "momentum12": {
+            "n": 120,
+            "cagr": 0.09686129784551434,
+            "annualized_volatility": 0.1601309155130602,
+            "sharpe": 0.5721881206801127,
+            "max_drawdown_month_end": -0.4126076725626435,
+            "annualized_turnover": 5.501761374257749,
+            "annualized_net_active_return": 0.0063487260487835925,
+            "information_ratio": 0.0863531114770438
+          },
+          "momentum3": {
+            "n": 120,
+            "cagr": 0.07304378670744627,
+            "annualized_volatility": 0.14973818705210776,
+            "sharpe": 0.4534421097974047,
+            "max_drawdown_month_end": -0.47095771398952724,
+            "annualized_turnover": 9.989741631362405,
+            "annualized_net_active_return": -0.01740947615858801,
+            "information_ratio": -0.24254882761352692
+          },
+          "bottom12": {
+            "n": 120,
+            "cagr": 0.08168903196829058,
+            "annualized_volatility": 0.19965921931066533,
+            "sharpe": 0.42432721005876217,
+            "max_drawdown_month_end": -0.6364669900837356,
+            "annualized_turnover": 5.06608800726584,
+            "annualized_net_active_return": -0.0005212938188160932,
+            "information_ratio": -0.006332774909458982
+          },
+          "equal12": {
+            "n": 120,
+            "cagr": 0.0915363524956978,
+            "annualized_volatility": 0.15088709119030455,
+            "sharpe": 0.5646710215790174,
+            "max_drawdown_month_end": -0.4960513177713235,
+            "annualized_turnover": 0.25088707180548653,
+            "annualized_net_active_return": 0,
+            "information_ratio": null
+          },
+          "market": {
+            "n": 120,
+            "cagr": 0.08091639135481987,
+            "annualized_volatility": 0.15009217209768136,
+            "sharpe": 0.5013891245619689,
+            "max_drawdown_month_end": -0.5039438244018957,
+            "annualized_turnover": 0,
+            "annualized_net_active_return": -0.009954661495550977,
+            "information_ratio": -0.5968782820957386
+          }
+        },
+        "2015-2024": {
+          "momentum12": {
+            "n": 120,
+            "cagr": 0.1454409420349072,
+            "annualized_volatility": 0.18276090515071222,
+            "sharpe": 0.7443966788762056,
+            "max_drawdown_month_end": -0.24175145982894453,
+            "annualized_turnover": 5.397997676509286,
+            "annualized_net_active_return": 0.033804413152416765,
+            "information_ratio": 0.3721100512759367
+          },
+          "momentum3": {
+            "n": 120,
+            "cagr": 0.14956638780856224,
+            "annualized_volatility": 0.1744464040358048,
+            "sharpe": 0.7927915914850547,
+            "max_drawdown_month_end": -0.19904461397574025,
+            "annualized_turnover": 10.068859341273368,
+            "annualized_net_active_return": 0.035973317504278055,
+            "information_ratio": 0.4508856586492412
+          },
+          "bottom12": {
+            "n": 120,
+            "cagr": 0.1243756891285639,
+            "annualized_volatility": 0.19306015367823806,
+            "sharpe": 0.6189282688507235,
+            "max_drawdown_month_end": -0.28313939418697065,
+            "annualized_turnover": 5.7469329295828775,
+            "annualized_net_active_return": 0.016889796097034157,
+            "information_ratio": 0.20287113699781797
+          },
+          "equal12": {
+            "n": 120,
+            "cagr": 0.11198096343961383,
+            "annualized_volatility": 0.1594573387474603,
+            "sharpe": 0.6423749537298847,
+            "max_drawdown_month_end": -0.23211870501061638,
+            "annualized_turnover": 0.30795171234814156,
+            "annualized_net_active_return": 0,
+            "information_ratio": null
+          },
+          "market": {
+            "n": 120,
+            "cagr": 0.12793689777093586,
+            "annualized_volatility": 0.15865467213941942,
+            "sharpe": 0.7366733462830914,
+            "max_drawdown_month_end": -0.25006125351168984,
+            "annualized_turnover": 0,
+            "annualized_net_active_return": 0.014278784104443245,
+            "information_ratio": 0.4342299241385572
+          }
+        }
+      },
+      "primary_bootstrap_active_return": {
+        "1": [
+          -0.01294460029503571,
+          0.04207741683727472
+        ],
+        "3": [
+          -0.006963376541527157,
+          0.03799088732196611
+        ]
+      }
+    },
+    "25": {
+      "models": {
+        "momentum12": {
+          "n": 420,
+          "cagr": 0.11291104340468605,
+          "annualized_volatility": 0.16100656266555083,
+          "sharpe": 0.5834681848559109,
+          "max_drawdown_month_end": -0.42023934739940627,
+          "annualized_turnover": 5.12300227394597,
+          "annualized_net_active_return": 0.0068538511646857,
+          "information_ratio": 0.08405441569103841
+        },
+        "momentum3": {
+          "n": 420,
+          "cagr": 0.08711701770469249,
+          "annualized_volatility": 0.158236157081045,
+          "sharpe": 0.44185937119285046,
+          "max_drawdown_month_end": -0.4806236407855011,
+          "annualized_turnover": 10.189004690324792,
+          "annualized_net_active_return": -0.017173871881939827,
+          "information_ratio": -0.22040716258673612
+        },
+        "bottom12": {
+          "n": 420,
+          "cagr": 0.07809872765571035,
+          "annualized_volatility": 0.18525383574858098,
+          "sharpe": 0.3571820505555162,
+          "max_drawdown_month_end": -0.6671496696625637,
+          "annualized_turnover": 5.523093075423656,
+          "annualized_net_active_return": -0.020955406962594708,
+          "information_ratio": -0.25558526835082246
+        },
+        "equal12": {
+          "n": 420,
+          "cagr": 0.10775973911623438,
+          "annualized_volatility": 0.14657857497433735,
+          "sharpe": 0.5943067809014888,
+          "max_drawdown_month_end": -0.496425204970776,
+          "annualized_turnover": 0.3195669813014963,
+          "annualized_net_active_return": 0,
+          "information_ratio": null
+        },
+        "market": {
+          "n": 420,
+          "cagr": 0.1063364931187123,
+          "annualized_volatility": 0.1529330240573642,
+          "sharpe": 0.5677992784845425,
+          "max_drawdown_month_end": -0.5039438244018957,
+          "annualized_turnover": 0.028571428571428574,
+          "annualized_net_active_return": -0.0003105899488551429,
+          "information_ratio": -0.008826308645161835
+        }
+      },
+      "periods": {
+        "1990-2004": {
+          "momentum12": {
+            "n": 180,
+            "cagr": 0.11446124998135465,
+            "annualized_volatility": 0.14522499542554285,
+            "sharpe": 0.5403182886629031,
+            "max_drawdown_month_end": -0.36269501538522875,
+            "annualized_turnover": 4.687165938695907,
+            "annualized_net_active_return": -0.0003237459510673002,
+            "information_ratio": -0.004064269924216102
+          },
+          "momentum3": {
+            "n": 180,
+            "cagr": 0.07796922292163622,
+            "annualized_volatility": 0.15165948073967664,
+            "sharpe": 0.3030287139744074,
+            "max_drawdown_month_end": -0.39364834883731903,
+            "annualized_turnover": 10.401943629000668,
+            "annualized_net_active_return": -0.03277960330067613,
+            "information_ratio": -0.4118733438182433
+          },
+          "bottom12": {
+            "n": 180,
+            "cagr": 0.05737732197058465,
+            "annualized_volatility": 0.16938558808427107,
+            "sharpe": 0.17331326129123278,
+            "max_drawdown_month_end": -0.5900329974032323,
+            "annualized_turnover": 5.67853655142272,
+            "annualized_net_active_return": -0.04940428670975064,
+            "information_ratio": -0.6170800011493905
+          },
+          "equal12": {
+            "n": 180,
+            "cagr": 0.11649989882701939,
+            "annualized_volatility": 0.1341328005203644,
+            "sharpe": 0.5871382681472223,
+            "max_drawdown_month_end": -0.2969901095553137,
+            "annualized_turnover": 0.3730971002677393,
+            "annualized_net_active_return": 0,
+            "information_ratio": null
+          },
+          "market": {
+            "n": 180,
+            "cagr": 0.10922321706469695,
+            "annualized_volatility": 0.1507288575142599,
+            "sharpe": 0.49481060634698604,
+            "max_drawdown_month_end": -0.45091068939941015,
+            "annualized_turnover": 0.06666666666666667,
+            "annualized_net_active_return": -0.004172414228814203,
+            "information_ratio": -0.09412948123729328
+          }
+        },
+        "2005-2014": {
+          "momentum12": {
+            "n": 120,
+            "cagr": 0.08783499334330291,
+            "annualized_volatility": 0.1599229486161999,
+            "sharpe": 0.5207928136173564,
+            "max_drawdown_month_end": -0.42023934739940616,
+            "annualized_turnover": 5.501761374257749,
+            "annualized_net_active_return": -0.0016219348780407874,
+            "information_ratio": -0.022007905364356203
+          },
+          "momentum3": {
+            "n": 120,
+            "cagr": 0.05705142308193989,
+            "annualized_volatility": 0.14988192134801598,
+            "sharpe": 0.3526744747922409,
+            "max_drawdown_month_end": -0.48062364078550124,
+            "annualized_turnover": 9.989741631362405,
+            "annualized_net_active_return": -0.03208744039647017,
+            "information_ratio": -0.4454204878314608
+          },
+          "bottom12": {
+            "n": 120,
+            "cagr": 0.07348806956921905,
+            "annualized_volatility": 0.19932017314342157,
+            "sharpe": 0.38641099067160145,
+            "max_drawdown_month_end": -0.6400027704623741,
+            "annualized_turnover": 5.06608800726584,
+            "annualized_net_active_return": -0.007856984547040435,
+            "information_ratio": -0.09559939781885836
+          },
+          "equal12": {
+            "n": 120,
+            "cagr": 0.09112563287060182,
+            "annualized_volatility": 0.15088240287649038,
+            "sharpe": 0.5621820367682079,
+            "max_drawdown_month_end": -0.49642520497077613,
+            "annualized_turnover": 0.25088707180548653,
+            "annualized_net_active_return": 0,
+            "information_ratio": null
+          },
+          "market": {
+            "n": 120,
+            "cagr": 0.08091639135481987,
+            "annualized_volatility": 0.15009217209768136,
+            "sharpe": 0.5013891245619689,
+            "max_drawdown_month_end": -0.5039438244018957,
+            "annualized_turnover": 0,
+            "annualized_net_active_return": -0.009575403738878418,
+            "information_ratio": -0.574018334448315
+          }
+        },
+        "2015-2024": {
+          "momentum12": {
+            "n": 120,
+            "cagr": 0.13619035390900103,
+            "annualized_volatility": 0.1828278810473273,
+            "sharpe": 0.6994978369234278,
+            "max_drawdown_month_end": -0.24332150031181154,
+            "annualized_turnover": 5.397997676509286,
+            "annualized_net_active_return": 0.02609603288104169,
+            "information_ratio": 0.2868102236148763
+          },
+          "momentum3": {
+            "n": 120,
+            "cagr": 0.13229964808337047,
+            "annualized_volatility": 0.17443760375948672,
+            "sharpe": 0.705259794628704,
+            "max_drawdown_month_end": -0.20144854807337653,
+            "annualized_turnover": 10.068859341273368,
+            "annualized_net_active_return": 0.021148293760694967,
+            "information_ratio": 0.2646068160304363
+          },
+          "bottom12": {
+            "n": 120,
+            "cagr": 0.11471195169136283,
+            "annualized_volatility": 0.19284014968917015,
+            "sharpe": 0.5743021759787539,
+            "max_drawdown_month_end": -0.28467382287799425,
+            "annualized_turnover": 5.7469329295828775,
+            "annualized_net_active_return": 0.008619490242584916,
+            "information_ratio": 0.10324060057906695
+          },
+          "equal12": {
+            "n": 120,
+            "cagr": 0.1114673990387558,
+            "annualized_volatility": 0.15943978648515864,
+            "sharpe": 0.6395115275631035,
+            "max_drawdown_month_end": -0.2321941598493762,
+            "annualized_turnover": 0.30795171234814156,
+            "annualized_net_active_return": 0,
+            "information_ratio": null
+          },
+          "market": {
+            "n": 120,
+            "cagr": 0.12793689777093586,
+            "annualized_volatility": 0.15865467213941942,
+            "sharpe": 0.7366733462830914,
+            "max_drawdown_month_end": -0.25006125351168984,
+            "annualized_turnover": 0,
+            "annualized_net_active_return": 0.014746960261106723,
+            "information_ratio": 0.4486229089179592
+          }
+        }
+      },
+      "primary_bootstrap_active_return": {
+        "1": [
+          -0.02038222853183261,
+          0.034893333014048365
+        ],
+        "3": [
+          -0.014377977846720577,
+          0.03071718770614448
+        ]
+      }
+    }
+  },
+  "new_forecasts": 0,
+  "modified_forecasts": 0
+}
