@@ -60,6 +60,9 @@ def compare(a,b,path="root"):
     if isinstance(b,dict):
         if set(a)!=set(b):raise ValueError("Replay keys mismatch "+path)
         for k in b:compare(a[k],b[k],path+"."+k)
+    elif isinstance(b,list):
+        if not isinstance(a,list) or len(a)!=len(b):raise ValueError("Replay list mismatch "+path)
+        for i,(av,bv) in enumerate(zip(a,b)):compare(av,bv,path+"."+str(i))
     elif b is None:
         if a is not None:raise ValueError("Replay null mismatch "+path)
     elif isinstance(b,(float,int)):
@@ -104,6 +107,11 @@ def paired(t,columns,block,reps=20000):
             "reps":reps}
 
 def self_test():
+    compare({"ci":[.001+1e-14,-.002]},{"ci":[.001,-.002]})
+    for bad in ([.001,.002],[.001],["wrong",-.002]):
+        try:compare(bad,[.001,-.002])
+        except (ValueError,TypeError):pass
+        else:raise AssertionError("Invalid replay list accepted")
     rng=np.random.default_rng(42)
     x=np.column_stack([np.ones(120),rng.normal(0,.04,(120,4))])
     y=x@np.array([.002,.5,-.2,.3,.8]);t=np.arange(1990*12,2000*12)
