@@ -273,6 +273,9 @@ REPOSITORY |= {
 # FIN-SECTOR-01 source census only; no release or raw data.
 REPOSITORY |= {"scripts/census_fin_sector01.py", ".github/workflows/fin-sector01-source.yml"}
 
+# FIN-SECTOR-01 aggregate-only experiment, no release extension.
+REPOSITORY |= {"scripts/experiment_fin_sector01_momentum.py", ".github/workflows/fin-sector01-momentum.yml"}
+
 issues = []
 # Historical research cells must never be admitted to a public release.
 BLOCKED = {"data/scientific-workbook.json", "src/scientific-archive.mjs"}
