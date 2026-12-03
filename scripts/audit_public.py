@@ -282,6 +282,9 @@ REPOSITORY |= {"data/fin-asset01-source-census.json"}
 # FIN-ASSET-02 local baseline and synthetic tests only.
 REPOSITORY |= {"scripts/experiment_fin_asset02_baseline.py", ".github/workflows/fin-asset02-baseline.yml"}
 
+# FIN-FACTOR-01 metadata-only source census.
+REPOSITORY |= {"scripts/census_fin_factor01.py", ".github/workflows/fin-factor01-source.yml"}
+
 issues = []
 # Historical research cells must never be admitted to a public release.
 BLOCKED = {"data/scientific-workbook.json", "src/scientific-archive.mjs"}
