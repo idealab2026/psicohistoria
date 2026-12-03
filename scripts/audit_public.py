@@ -270,6 +270,9 @@ REPOSITORY |= {
     ".github/workflows/candidate-30-90-day-asof.yml",
 }
 
+# FIN-SECTOR-01 source census only; no release or raw data.
+REPOSITORY |= {"scripts/census_fin_sector01.py", ".github/workflows/fin-sector01-source.yml"}
+
 issues = []
 # Historical research cells must never be admitted to a public release.
 BLOCKED = {"data/scientific-workbook.json", "src/scientific-archive.mjs"}
