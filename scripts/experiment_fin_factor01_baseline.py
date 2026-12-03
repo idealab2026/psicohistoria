@@ -42,6 +42,38 @@ def select(scores,k=3):
 def loss(p,y):
     return float(np.mean((p-y)**2)),float(np.mean(-y*np.log(p)-(1-y)*np.log1p(-p)))
 
+def fit(train):
+    # Same objective as asset.fit; solve the two-dimensional strictly convex
+    # problem with a damped Newton method rather than changing the model.
+    x=np.array([r[1] for c in train for r in c["rows"]],dtype=float)
+    y=np.array([r[2] for c in train for r in c["rows"]],dtype=float)
+    w=np.array([1/len(c["rows"]) for c in train for r in c["rows"]],dtype=float)
+    if len(set(y))!=2:raise ValueError("Training lacks both classes")
+    a=np.column_stack([np.ones(len(x)),x])
+    penalty=np.array([[0.,0.],[0.,1.]])
+    def terms(beta):
+        z=a@beta;p=expit(z)
+        value=float(np.sum(w*(np.logaddexp(0,z)-y*z))+.5*beta[1]**2)
+        gradient=a.T@(w*(p-y))+penalty@beta
+        hessian=a.T@((w*p*(1-p))[:,None]*a)+penalty
+        return value,gradient,hessian
+    beta=np.zeros(2)
+    for _ in range(100):
+        value,g,h=terms(beta)
+        if not np.all(np.isfinite(h)) or np.min(np.linalg.eigvalsh(h))<=0:
+            raise ValueError("Nonpositive logistic Hessian")
+        if np.max(np.abs(g))<=1e-6:return beta
+        step=np.linalg.solve(h,g);slope=float(g@step)
+        for k in range(40):
+            scale=2.**(-k);candidate=beta-scale*step
+            cv,cg,_=terms(candidate)
+            # Roundoff may obscure tiny objective decrements near the optimum;
+            # accept only if the original gradient gate is satisfied.
+            if cv<=value-1e-4*scale*slope or (cv<=value+1e-12 and np.max(np.abs(cg))<=1e-6):
+                beta=candidate;break
+        else:raise ValueError("Newton line search failed")
+    raise ValueError("Newton optimization did not converge")
+
 def evaluate(values,start=FIRST,end=LAST):
     cs={t:cohort(values,t) for t in range(min(values)+14,max(values)+1)}
     rows=[];skipped=[]
@@ -52,7 +84,7 @@ def evaluate(values,start=FIRST,end=LAST):
             continue
         c=cs[t];y=c["y"];actual=c["actual"]
         prevalence=(1+sum(float(np.mean(x["y"])) for x in train))/(len(train)+2)
-        b1=asset.fit([x["trailing"] for x in train]);b2=asset.fit([x["static"] for x in train])
+        b1=fit([x["trailing"] for x in train]);b2=fit([x["static"] for x in train])
         p={"trailing_logit":np.clip(expit(b1[0]+b1[1]*c["rank"]),1e-12,1-1e-12),
            "static_logit":np.clip(expit(b2[0]+b2[1]*np.array([(i%5)/4 for i in range(N)])),1e-12,1-1e-12),
            "prevalence":np.full(N,prevalence)}
@@ -109,6 +141,8 @@ def self_test():
     start=1979*12
     v={t:tuple((i-12)/1000 for i in range(N)) for t in range(start,start+150)}
     t=start+136
+    train=[cohort(v,j)["trailing"] for j in range(start+14,t-2)]
+    assert np.allclose(fit(train),asset.fit(train),atol=2e-6,rtol=0)
     a,skip=evaluate(v,t-1,t)
     assert len(skip)==1 and len(a)==1 and a[0]["train_months"]==120
     assert a[0]["models"]["trailing_logit"]["auc"]==1
@@ -126,7 +160,7 @@ def main():
     rows,skipped=evaluate(values)
     if len(rows)!=416 or len(skipped)!=4:raise ValueError("Unexpected warmup coverage")
     print(json.dumps({"status":"EXPLORATORY_REVISED_ACADEMIC_PORTFOLIOS_NOT_STOCK_PREDICTIONS",
-        "source_sha256":PIN,"feature_lag_months":3,"warmup_exclusions":skipped,
+        "source_sha256":PIN,"feature_lag_months":3,"solver":"DAMPED_NEWTON_SAME_RIDGE_OBJECTIVE","warmup_exclusions":skipped,
         "results":summarize(rows),"periods":{f"{lo}-{hi}":summarize([r for r in rows if lo<=r["t"]//12<=hi]) for lo,hi in PERIODS},
         "paired_brier_difference_bootstrap95":{str(k):bootstrap(rows,k) for k in (1,3)},
         "new_forecasts":0,"modified_forecasts":0},indent=2,allow_nan=False))
