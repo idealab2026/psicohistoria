@@ -270,6 +270,9 @@ REPOSITORY |= {
     ".github/workflows/candidate-30-90-day-asof.yml",
 }
 
+# FIN-ASSET-01 metadata-only research.
+REPOSITORY |= {"scripts/census_fin_asset01_sources.py", ".github/workflows/fin-asset01-source.yml"}
+
 issues = []
 # Historical research cells must never be admitted to a public release.
 BLOCKED = {"data/scientific-workbook.json", "src/scientific-archive.mjs"}
