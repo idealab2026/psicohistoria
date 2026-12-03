@@ -1,0 +1,162 @@
+{
+  "status": "SOURCE_METADATA_ONLY_OUTCOME_NOT_ADMITTED",
+  "observed_utc": "2026-12-03T20:00:25.260101+00:00",
+  "repository": "OpenSourceAP/CrossSection",
+  "release": "Data-Release-2026.10",
+  "immutable_commit": "dd1054254c4501776432caa6d7ce5ecd9586f6a9",
+  "declared_license": "cc-by-4.0",
+  "revision_license": null,
+  "license_status": "MAIN_CARD_ONLY_REVISION_SPECIFIC_RIGHTS_UNRESOLVED",
+  "main_card_license": "cc-by-4.0",
+  "main_card_commit": "ad1dfba5a6d80c4ce53ce6b8127f5a949dda1e40",
+  "files": {
+    "firm_characteristics": {
+      "path": "Firm Level Characteristics/Predictors.parquet",
+      "bytes": 1934347395,
+      "lfs_sha256": "8ed1aae86e820bfe0233dcc49d8bee057e087c64afabd3a15dbe016d96171edd"
+    },
+    "signal_documentation": {
+      "path": "SignalDoc.parquet",
+      "bytes": 65672,
+      "lfs_sha256": "81a30a0e85e12cb74b219a43d6e6044159ef3ed3a90d00d561645140948dcb53"
+    },
+    "portfolio_returns": {
+      "path": "Portfolios/Full Sets OP/PredictorPortsFull.parquet",
+      "bytes": 18651119,
+      "lfs_sha256": "76599d94beab94cc8973d8a126e8efbed98ee79f677738c55b2389f17387ba96"
+    },
+    "long_short_returns": {
+      "path": "Portfolios/Full Sets OP/PredictorLSretWide.parquet",
+      "bytes": 1439671,
+      "lfs_sha256": "fc01df25d4383153cb3ae9e0dd730cc34b6d15a5207abeff09f34beda45bca58"
+    }
+  },
+  "signal_documentation": {
+    "sha256": "81a30a0e85e12cb74b219a43d6e6044159ef3ed3a90d00d561645140948dcb53",
+    "rows": 331,
+    "row_groups": 1,
+    "schema": [
+      {
+        "name": "Acronym",
+        "type": "large_string"
+      },
+      {
+        "name": "Cat.Signal",
+        "type": "large_string"
+      },
+      {
+        "name": "Predictability in OP",
+        "type": "large_string"
+      },
+      {
+        "name": "Signal Rep Quality",
+        "type": "large_string"
+      },
+      {
+        "name": "Authors",
+        "type": "large_string"
+      },
+      {
+        "name": "Year",
+        "type": "int64"
+      },
+      {
+        "name": "LongDescription",
+        "type": "large_string"
+      },
+      {
+        "name": "Journal",
+        "type": "large_string"
+      },
+      {
+        "name": "Cat.Form",
+        "type": "large_string"
+      },
+      {
+        "name": "Cat.Data",
+        "type": "large_string"
+      },
+      {
+        "name": "Cat.Economic",
+        "type": "large_string"
+      },
+      {
+        "name": "SampleStartYear",
+        "type": "int64"
+      },
+      {
+        "name": "SampleEndYear",
+        "type": "int64"
+      },
+      {
+        "name": "Acronym2",
+        "type": "large_string"
+      },
+      {
+        "name": "Evidence Summary",
+        "type": "large_string"
+      },
+      {
+        "name": "Key Table in OP",
+        "type": "large_string"
+      },
+      {
+        "name": "Test in OP",
+        "type": "large_string"
+      },
+      {
+        "name": "Sign",
+        "type": "double"
+      },
+      {
+        "name": "Return",
+        "type": "double"
+      },
+      {
+        "name": "T-Stat",
+        "type": "double"
+      },
+      {
+        "name": "Stock Weight",
+        "type": "large_string"
+      },
+      {
+        "name": "LS Quantile",
+        "type": "double"
+      },
+      {
+        "name": "Quantile Filter",
+        "type": "large_string"
+      },
+      {
+        "name": "Portfolio Period",
+        "type": "double"
+      },
+      {
+        "name": "Start Month",
+        "type": "double"
+      },
+      {
+        "name": "Filter",
+        "type": "large_string"
+      },
+      {
+        "name": "Notes",
+        "type": "large_string"
+      },
+      {
+        "name": "Detailed Definition",
+        "type": "large_string"
+      },
+      {
+        "name": "GScholarCites202509",
+        "type": "double"
+      }
+    ]
+  },
+  "security_panel_downloaded": false,
+  "portfolio_returns_downloaded": false,
+  "individual_outcomes_admitted": false,
+  "new_forecasts": 0,
+  "modified_forecasts": 0
+}
