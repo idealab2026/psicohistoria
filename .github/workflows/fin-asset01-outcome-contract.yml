@@ -1,0 +1,16 @@
+name: FIN-ASSET-01 outcome contract
+on:
+  push:
+    branches:
+      - 'research/fin-asset01-source-admission'
+    paths:
+      - 'scripts/audit_fin_asset01_outcome_contract.py'
+      - '.github/workflows/fin-asset01-outcome-contract.yml'
+permissions:
+  contents: read
+jobs:
+  synthetic:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 -B scripts/audit_fin_asset01_outcome_contract.py --self-test
