@@ -279,6 +279,9 @@ REPOSITORY |= {"scripts/audit_fin_asset01_outcome_contract.py", ".github/workflo
 # FIN-ASSET-01 frozen metadata-only report.
 REPOSITORY |= {"data/fin-asset01-source-census.json"}
 
+# FIN-ASSET-02 local baseline and synthetic tests only.
+REPOSITORY |= {"scripts/experiment_fin_asset02_baseline.py", ".github/workflows/fin-asset02-baseline.yml"}
+
 issues = []
 # Historical research cells must never be admitted to a public release.
 BLOCKED = {"data/scientific-workbook.json", "src/scientific-archive.mjs"}
