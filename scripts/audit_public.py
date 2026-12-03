@@ -294,6 +294,9 @@ REPOSITORY |= {"data/fin-sector03-ciz-source.json", "scripts/experiment_fin_sect
 # FIN-SECTOR-03 frozen aggregate extension report, research only.
 REPOSITORY |= {"data/fin-sector03-ciz-extension.json"}
 
+# FIN-SECTOR-04 January source and candidate tooling only; no release extension.
+REPOSITORY |= {"scripts/generate_fin_sector04_jan2027.py", ".github/workflows/fin-sector04-jan2027.yml"}
+
 issues = []
 # Historical research cells must never be admitted to a public release.
 BLOCKED = {"data/scientific-workbook.json", "src/scientific-archive.mjs"}
