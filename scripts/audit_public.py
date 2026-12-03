@@ -297,6 +297,9 @@ REPOSITORY |= {"data/fin-sector03-ciz-extension.json"}
 # FIN-SECTOR-04 January source and candidate tooling only; no release extension.
 REPOSITORY |= {"scripts/generate_fin_sector04_jan2027.py", ".github/workflows/fin-sector04-jan2027.yml"}
 
+# FIN-SECTOR-04 offline resolver and synthetic validation only.
+REPOSITORY |= {"scripts/resolve_fin_sector04_jan2027.py", ".github/workflows/fin-sector04-resolution.yml"}
+
 issues = []
 # Historical research cells must never be admitted to a public release.
 BLOCKED = {"data/scientific-workbook.json", "src/scientific-archive.mjs"}
