@@ -1,0 +1,45 @@
+name: FIN-SECTOR-04 January 2027 source and candidate
+on:
+  push:
+    branches:
+      - 'research/fin-sector04-jan2027'
+    paths:
+      - 'scripts/generate_fin_sector04_jan2027.py'
+      - '.github/workflows/fin-sector04-jan2027.yml'
+      - 'data/fin-sector04-jan2027-source.json'
+permissions:
+  contents: read
+jobs:
+  source-census:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          python3 -B scripts/experiment_fin_sector01_momentum.py --self-test
+          python3 -B scripts/generate_fin_sector04_jan2027.py --self-test
+      - run: python3 -B scripts/generate_fin_sector04_jan2027.py
+  candidate:
+    if: ${{ github.event_name == 'push' }}
+    needs: source-census
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - id: registry
+        run: |
+          if test -f data/fin-sector04-jan2027-source.json; then
+            echo "ready=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "ready=false" >> "$GITHUB_OUTPUT"
+            echo "No reviewed source registry; no candidate generated."
+          fi
+      - if: steps.registry.outputs.ready == 'true'
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - if: steps.registry.outputs.ready == 'true'
+        run: python3 -B scripts/generate_fin_sector04_jan2027.py --candidate
