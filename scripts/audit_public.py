@@ -291,6 +291,9 @@ REPOSITORY |= {"scripts/experiment_fin_factor01_baseline.py", ".github/workflows
 # FIN-FACTOR-01 frozen aggregate research report.
 REPOSITORY |= {"data/fin-factor01-baseline.json"}
 
+# FIN-FACTOR-02 four-factor source-only admission.
+REPOSITORY |= {"scripts/census_fin_factor02.py", ".github/workflows/fin-factor02-source.yml"}
+
 issues = []
 # Historical research cells must never be admitted to a public release.
 BLOCKED = {"data/scientific-workbook.json", "src/scientific-archive.mjs"}
