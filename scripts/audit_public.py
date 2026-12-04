@@ -302,6 +302,8 @@ REPOSITORY |= {"data/fin-factor02-attribution.json"}
 
 REPOSITORY |= {"scripts/census_fin_factor03.py", ".github/workflows/fin-factor03-source.yml"}
 
+REPOSITORY |= {"scripts/experiment_fin_factor03_fundamentals.py", ".github/workflows/fin-factor03-fundamentals.yml"}
+
 issues = []
 # Historical research cells must never be admitted to a public release.
 BLOCKED = {"data/scientific-workbook.json", "src/scientific-archive.mjs"}
