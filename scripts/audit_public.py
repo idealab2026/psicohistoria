@@ -297,6 +297,9 @@ REPOSITORY |= {"scripts/census_fin_factor02.py", ".github/workflows/fin-factor02
 # FIN-FACTOR-02 aggregate attribution experiment only.
 REPOSITORY |= {"scripts/experiment_fin_factor02_attribution.py", ".github/workflows/fin-factor02-attribution.yml"}
 
+# FIN-FACTOR-02 frozen aggregate research report.
+REPOSITORY |= {"data/fin-factor02-attribution.json"}
+
 issues = []
 # Historical research cells must never be admitted to a public release.
 BLOCKED = {"data/scientific-workbook.json", "src/scientific-archive.mjs"}
