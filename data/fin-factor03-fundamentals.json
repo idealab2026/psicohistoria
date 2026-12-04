@@ -1,0 +1,397 @@
+{
+  "status": "EXPLORATORY_REVISED_ACADEMIC_PORTFOLIOS_NOT_STOCK_PREDICTIONS",
+  "source_sha256": "c8caf5c34e858c595d4cf8c7970707add704a613a0ce5bc6ddebc1efe19d59e3",
+  "feature_lag_months": 3,
+  "primary_comparison": "M4-M3",
+  "results": {
+    "months": 416,
+    "portfolio_months": 10400,
+    "models": {
+      "M0": {
+        "brier": 0.2500300283063116,
+        "log_loss": 0.6932072385114031,
+        "auc": 0.5,
+        "brier_skill_vs_M0": 0,
+        "economic_gross": {
+          "cagr": 0.11636133105971336,
+          "annualized_volatility": 0.1655272564303157,
+          "max_drawdown_month_end": -0.5342652430431967,
+          "annualized_arithmetic_active_return": 3.177497499768252e-18
+        }
+      },
+      "M1": {
+        "brier": 0.2504119879672164,
+        "log_loss": 0.6939725525433136,
+        "auc": 0.4970919952502249,
+        "brier_skill_vs_M0": -0.0015276551520317927,
+        "economic_gross": {
+          "cagr": 0.13957469431291702,
+          "annualized_volatility": 0.2073451456435933,
+          "max_drawdown_month_end": -0.5028340566206935,
+          "annualized_arithmetic_active_return": 0.028756323461538467
+        }
+      },
+      "M2": {
+        "brier": 0.2499375259628693,
+        "log_loss": 0.6930228145102262,
+        "auc": 0.5171202252137631,
+        "brier_skill_vs_M0": 0.0003699649360874302,
+        "economic_gross": {
+          "cagr": 0.1234998601851971,
+          "annualized_volatility": 0.18630690593649918,
+          "max_drawdown_month_end": -0.4988096574843792,
+          "annualized_arithmetic_active_return": 0.01018688884615386
+        }
+      },
+      "M3": {
+        "brier": 0.2503189835617662,
+        "log_loss": 0.6937896267603818,
+        "auc": 0.5127592313849737,
+        "brier_skill_vs_M0": -0.0011556822091007835,
+        "economic_gross": {
+          "cagr": 0.13394336514025817,
+          "annualized_volatility": 0.2374289215254179,
+          "max_drawdown_month_end": -0.5824860349120634,
+          "annualized_arithmetic_active_return": 0.030566017692307688
+        }
+      },
+      "M4": {
+        "brier": 0.25037134533873523,
+        "log_loss": 0.693894825109791,
+        "auc": 0.5109520042159323,
+        "brier_skill_vs_M0": -0.0013651041626308036,
+        "economic_gross": {
+          "cagr": 0.1373595000475698,
+          "annualized_volatility": 0.22024473958319302,
+          "max_drawdown_month_end": -0.535729434515335,
+          "annualized_arithmetic_active_return": 0.029547392692307693
+        }
+      },
+      "M5": {
+        "brier": 0.25039990522090194,
+        "log_loss": 0.6939523580776785,
+        "auc": 0.5110522537417334,
+        "brier_skill_vs_M0": -0.001479329971267207,
+        "economic_gross": {
+          "cagr": 0.12946984194368927,
+          "annualized_volatility": 0.22415170907704504,
+          "max_drawdown_month_end": -0.5775225482707342,
+          "annualized_arithmetic_active_return": 0.023428142692307693
+        }
+      }
+    },
+    "equal25_economic_gross": {
+      "cagr": 0.11636133105971336,
+      "annualized_volatility": 0.1655272564303157,
+      "max_drawdown_month_end": -0.5342652430431967,
+      "annualized_arithmetic_active_return": 0
+    }
+  },
+  "periods": {
+    "1990-2004": {
+      "months": 176,
+      "portfolio_months": 4400,
+      "models": {
+        "M0": {
+          "brier": 0.25005974108360074,
+          "log_loss": 0.6932666656224786,
+          "auc": 0.5,
+          "brier_skill_vs_M0": 0,
+          "economic_gross": {
+            "cagr": 0.14229500600952738,
+            "annualized_volatility": 0.15075538774308478,
+            "max_drawdown_month_end": -0.2917575804455318,
+            "annualized_arithmetic_active_return": 1.3320902146492356e-17
+          }
+        },
+        "M1": {
+          "brier": 0.24990381547392243,
+          "log_loss": 0.6929564340323907,
+          "auc": 0.5234055828307165,
+          "brier_skill_vs_M0": 0.000623553431682522,
+          "economic_gross": {
+            "cagr": 0.19446715480780563,
+            "annualized_volatility": 0.16737718528581144,
+            "max_drawdown_month_end": -0.30156940186850845,
+            "annualized_arithmetic_active_return": 0.04791473454545456
+          }
+        },
+        "M2": {
+          "brier": 0.2496763340396732,
+          "log_loss": 0.6925004391202902,
+          "auc": 0.5260545882370748,
+          "brier_skill_vs_M0": 0.0015332617808292426,
+          "economic_gross": {
+            "cagr": 0.17351455008282013,
+            "annualized_volatility": 0.16468676726166293,
+            "max_drawdown_month_end": -0.30219090941975235,
+            "annualized_arithmetic_active_return": 0.02957142545454547
+          }
+        },
+        "M3": {
+          "brier": 0.24952014022702038,
+          "log_loss": 0.6921892685570759,
+          "auc": 0.5335281283259224,
+          "brier_skill_vs_M0": 0.002157887768107214,
+          "economic_gross": {
+            "cagr": 0.22252945980932926,
+            "annualized_volatility": 0.20718553317291133,
+            "max_drawdown_month_end": -0.361072086320945,
+            "annualized_arithmetic_active_return": 0.07915095272727272
+          }
+        },
+        "M4": {
+          "brier": 0.24971055745330337,
+          "log_loss": 0.6925704963936807,
+          "auc": 0.528077543371661,
+          "brier_skill_vs_M0": 0.0013964008311943,
+          "economic_gross": {
+            "cagr": 0.20329609741392662,
+            "annualized_volatility": 0.1974957964583733,
+            "max_drawdown_month_end": -0.32594873177694794,
+            "annualized_arithmetic_active_return": 0.061096861818181816
+          }
+        },
+        "M5": {
+          "brier": 0.24973415249541853,
+          "log_loss": 0.692618242888584,
+          "auc": 0.5274986147245505,
+          "brier_skill_vs_M0": 0.0013020432108395985,
+          "economic_gross": {
+            "cagr": 0.20435395029548453,
+            "annualized_volatility": 0.19680453685738405,
+            "max_drawdown_month_end": -0.32594873177694783,
+            "annualized_arithmetic_active_return": 0.06185733909090908
+          }
+        }
+      },
+      "equal25_economic_gross": {
+        "cagr": 0.14229500600952738,
+        "annualized_volatility": 0.15075538774308478,
+        "max_drawdown_month_end": -0.2917575804455317,
+        "annualized_arithmetic_active_return": 0
+      }
+    },
+    "2005-2014": {
+      "months": 120,
+      "portfolio_months": 3000,
+      "models": {
+        "M0": {
+          "brier": 0.2500178641286804,
+          "log_loss": 0.6931829090895469,
+          "auc": 0.5,
+          "brier_skill_vs_M0": 0,
+          "economic_gross": {
+            "cagr": 0.08773087186025696,
+            "annualized_volatility": 0.1724394618214705,
+            "max_drawdown_month_end": -0.5342652430431967,
+            "annualized_arithmetic_active_return": -1.5058551736286953e-18
+          }
+        },
+        "M1": {
+          "brier": 0.25074081853839475,
+          "log_loss": 0.6946306862470483,
+          "auc": 0.49237118681971626,
+          "brier_skill_vs_M0": -0.0028916110144123763,
+          "economic_gross": {
+            "cagr": 0.11849093791071019,
+            "annualized_volatility": 0.21603372615819008,
+            "max_drawdown_month_end": -0.5028340566206935,
+            "annualized_arithmetic_active_return": 0.03667461600000001
+          }
+        },
+        "M2": {
+          "brier": 0.24988492949236338,
+          "log_loss": 0.6929171243306105,
+          "auc": 0.5180536735867618,
+          "brier_skill_vs_M0": 0.0005317005517997409,
+          "economic_gross": {
+            "cagr": 0.12037155856842197,
+            "annualized_volatility": 0.19337052074865152,
+            "max_drawdown_month_end": -0.4988096574843791,
+            "annualized_arithmetic_active_return": 0.03380397600000001
+          }
+        },
+        "M3": {
+          "brier": 0.2506067262549251,
+          "log_loss": 0.6943683776287124,
+          "auc": 0.5090099080521875,
+          "brier_skill_vs_M0": -0.0023552802048640853,
+          "economic_gross": {
+            "cagr": 0.1570952209677594,
+            "annualized_volatility": 0.24807458738120286,
+            "max_drawdown_month_end": -0.49961723509227485,
+            "annualized_arithmetic_active_return": 0.07854884266666665
+          }
+        },
+        "M4": {
+          "brier": 0.25064882901947394,
+          "log_loss": 0.6944543813168802,
+          "auc": 0.5092939590366061,
+          "brier_skill_vs_M0": -0.0025236792298521937,
+          "economic_gross": {
+            "cagr": 0.13853817566981008,
+            "annualized_volatility": 0.23897677902565695,
+            "max_drawdown_month_end": -0.5101243283800989,
+            "annualized_arithmetic_active_return": 0.05996734266666666
+          }
+        },
+        "M5": {
+          "brier": 0.25063487156319014,
+          "log_loss": 0.6944267155465655,
+          "auc": 0.5101824318111082,
+          "brier_skill_vs_M0": -0.0024678533938367053,
+          "economic_gross": {
+            "cagr": 0.13104727861441545,
+            "annualized_volatility": 0.24245961326066298,
+            "max_drawdown_month_end": -0.5101243283800989,
+            "annualized_arithmetic_active_return": 0.05419907599999999
+          }
+        }
+      },
+      "equal25_economic_gross": {
+        "cagr": 0.08773087186025696,
+        "annualized_volatility": 0.1724394618214705,
+        "max_drawdown_month_end": -0.5342652430431967,
+        "annualized_arithmetic_active_return": 0
+      }
+    },
+    "2015-2024": {
+      "months": 120,
+      "portfolio_months": 3000,
+      "models": {
+        "M0": {
+          "brier": 0.24999861374391877,
+          "log_loss": 0.6931444081703483,
+          "auc": 0.5,
+          "brier_skill_vs_M0": 0,
+          "economic_gross": {
+            "cagr": 0.10779735704777371,
+            "annualized_volatility": 0.17834907553551846,
+            "max_drawdown_month_end": -0.26023724427089356,
+            "annualized_arithmetic_active_return": -7.016143308696821e-18
+          }
+        },
+        "M1": {
+          "brier": 0.25082847705286926,
+          "log_loss": 0.6948047259889325,
+          "auc": 0.4632195418960125,
+          "brier_skill_vs_M0": -0.0033194716423530224,
+          "economic_gross": {
+            "cagr": 0.08364503978073401,
+            "annualized_volatility": 0.24681068981550694,
+            "max_drawdown_month_end": -0.3936627020550164,
+            "annualized_arithmetic_active_return": -0.007260971999999994
+          }
+        },
+        "M2": {
+          "brier": 0.2503732039207295,
+          "log_loss": 0.6938946552617478,
+          "auc": 0.5030830444065738,
+          "brier_skill_vs_M0": -0.0014983690157355234,
+          "economic_gross": {
+            "cagr": 0.05691801699922405,
+            "annualized_volatility": 0.20659865714365708,
+            "max_drawdown_month_end": -0.3758055976122996,
+            "annualized_arithmetic_active_return": -0.04186085199999998
+          }
+        },
+        "M3": {
+          "brier": 0.25120287775956784,
+          "log_loss": 0.6955580679235667,
+          "auc": 0.4860475058710353,
+          "brier_skill_vs_M0": -0.004817082773437509,
+          "economic_gross": {
+            "cagr": -0.0048223651700711745,
+            "annualized_volatility": 0.26266409762335025,
+            "max_drawdown_month_end": -0.5562504570482492,
+            "annualized_arithmetic_active_return": -0.088674712
+          }
+        },
+        "M4": {
+          "brier": 0.25106301722329655,
+          "log_loss": 0.6952776176863299,
+          "auc": 0.4874925919668567,
+          "brier_skill_vs_M0": -0.004257637526214664,
+          "economic_gross": {
+            "cagr": 0.04604802463826729,
+            "annualized_volatility": 0.23008827052176686,
+            "max_drawdown_month_end": -0.5023436282632401,
+            "annualized_arithmetic_active_return": -0.04714511199999999
+          }
+        },
+        "M5": {
+          "brier": 0.2511413762093228,
+          "log_loss": 0.6954347028861301,
+          "auc": 0.4878007462308933,
+          "brier_skill_vs_M0": -0.004571075208339437,
+          "economic_gross": {
+            "cagr": 0.02654639667043246,
+            "annualized_volatility": 0.23965808967649732,
+            "max_drawdown_month_end": -0.546153887413416,
+            "annualized_arithmetic_active_return": -0.063705612
+          }
+        }
+      },
+      "equal25_economic_gross": {
+        "cagr": 0.10779735704777371,
+        "annualized_volatility": 0.17834907553551846,
+        "max_drawdown_month_end": -0.26023724427089356,
+        "annualized_arithmetic_active_return": 0
+      }
+    }
+  },
+  "paired_brier_difference_bootstrap95": {
+    "1": {
+      "M4-M3": [
+        -0.00030559046482328274,
+        0.00042249869696944564
+      ],
+      "M5-M4": [
+        -0.000012235698384616067,
+        0.00006727969783864709
+      ],
+      "M1-M0": [
+        -0.00031323573788825834,
+        0.0011256442786523276
+      ],
+      "M2-M0": [
+        -0.0006291633652981504,
+        0.0004446055495170402
+      ],
+      "M3-M0": [
+        -0.0006899968486665786,
+        0.0013032548772702694
+      ]
+    },
+    "3": {
+      "M4-M3": [
+        -0.00020109295656807404,
+        0.00031665057355257986
+      ],
+      "M5-M4": [
+        -0.0000182985409511704,
+        0.00007686960970579053
+      ],
+      "M1-M0": [
+        -0.00031495059344619153,
+        0.0010227340548757155
+      ],
+      "M2-M0": [
+        -0.0005789026317182348,
+        0.0003611964081220962
+      ],
+      "M3-M0": [
+        -0.0006925332374488543,
+        0.0011849063858540435
+      ]
+    }
+  },
+  "new_forecasts": 0,
+  "modified_forecasts": 0,
+  "provenance": {
+    "run_id": 47330951863,
+    "job_id": 145034137024,
+    "head_sha": "e799eb0c76cfd44f77576e4ca638b328a0881bcc"
+  }
+}
