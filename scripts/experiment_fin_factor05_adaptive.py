@@ -124,11 +124,60 @@ def self_test():
     assert len(bootstrap(a,3,100))==len(COMPARISONS)
     print("Fixed weights, solver agreement, embargo/future invariance tests passed")
 
+def diagnose(values):
+    import experiment_fin_factor04_horizons as original
+    tol=1e-12
+    calls=[]
+    saved=original.auc
+    def record(q,y):
+        calls.append((q.copy(),y.copy()))
+        return saved(q,y)
+    original.auc=record
+    try:
+        raw=original_evaluate(values,H)
+    finally:
+        original.auc=saved
+    order=["M0",*original.MODELS]
+    if len(calls)!=len(raw)*len(order):raise ValueError("Unexpected scorer call count")
+    rows=[{"t":r["t"],"models":{"E_"+m:r["models"][m] for m in ("M0","M2","M3")}} for r in raw]
+    old=json.loads((Path(__file__).resolve().parents[1]/"data/fin-factor04-horizons.json").read_text())["horizons"]["12"]["results"]
+    new=summarize(rows)
+    deltas={m:{k:{"expected":v,"observed":new["models"]["E_"+m][k],
+        "delta":new["models"]["E_"+m][k]-v} for k,v in old["models"][m].items()}
+        for m in ("M0","M2","M3")}
+    lo=[];hi=[];retlo=[];rethi=[];near=exact=boundary=0
+    for i,r in enumerate(raw):
+        q,y=calls[i*len(order)+order.index("M3")]
+        if not np.any(y==1) or not np.any(y==0):raise ValueError("Undefined AUC")
+        d=q[y==1,None]-q[None,y==0]
+        if abs(float(np.mean((d>0)+.5*(d==0)))-r["models"]["M3"]["auc"])>1e-12:
+            raise ValueError("AUC pair reconstruction mismatch")
+        near+=int(np.sum(np.abs(d)<=tol));exact+=int(np.sum(d==0))
+        lo.append(float(np.mean(d>tol)));hi.append(float(np.mean(d>=-tol)))
+        cut=sorted(q,reverse=True)[2]
+        fixed=q>cut+tol;amb=np.abs(q-cut)<=tol
+        k=3-int(sum(fixed))
+        if not 0<=k<=sum(amb):raise ValueError("Invalid boundary envelope")
+        _,_,actual=cohort(values,r["t"],H);a=sorted(actual[amb])
+        if sum(amb)>k:boundary+=1
+        ref=float(np.mean(actual));base=float(sum(actual[fixed]))
+        retlo.append((base+sum(a[:k]))/3-ref)
+        rethi.append((base+sum(a[len(a)-k:]))/3-ref)
+    envelopes={"auc":[avg(lo),avg(hi)],"gross_active_horizon_return":[avg(retlo),avg(rethi)]}
+    print(json.dumps({"status":"REPLAY_DIAGNOSTIC_ONLY","source_sha256":PIN,
+       "origins":len(rows),"absolute_probability_tolerance":tol,
+       "m3_near_class_pairs_including_exact":near,"m3_exact_class_pairs":exact,
+       "m3_ambiguous_top3_origins":boundary,"m3_envelopes":envelopes,
+       "m3_original_inside_envelopes":{k:bounds[0]-1e-12<=old["models"]["M3"][k]<=bounds[1]+1e-12 for k,bounds in envelopes.items()},
+       "replay_deltas":deltas,"adaptive_scoring_performed":False,"new_forecasts":0,"modified_forecasts":0},
+       indent=2,allow_nan=False))
+
 def main():
-    p=argparse.ArgumentParser();p.add_argument("--self-test",action="store_true");a=p.parse_args()
+    p=argparse.ArgumentParser();p.add_argument("--self-test",action="store_true");p.add_argument("--diagnose-only",action="store_true");a=p.parse_args()
     if a.self_test:self_test();return
     values,meta=source.capture()
     if meta["sha256"]!=PIN:raise ValueError("Frozen archive mismatch")
+    if a.diagnose_only:diagnose(values);return
     original=original_evaluate(values,H)
     prior=[{"t":r["t"],"models":{"E_"+m:r["models"][m] for m in ("M0","M2","M3")}} for r in original]
     replay(prior)
