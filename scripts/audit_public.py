@@ -300,6 +300,8 @@ REPOSITORY |= {"scripts/experiment_fin_factor02_attribution.py", ".github/workfl
 # FIN-FACTOR-02 frozen aggregate research report.
 REPOSITORY |= {"data/fin-factor02-attribution.json"}
 
+REPOSITORY |= {"scripts/census_fin_factor03.py", ".github/workflows/fin-factor03-source.yml"}
+
 issues = []
 # Historical research cells must never be admitted to a public release.
 BLOCKED = {"data/scientific-workbook.json", "src/scientific-archive.mjs"}
