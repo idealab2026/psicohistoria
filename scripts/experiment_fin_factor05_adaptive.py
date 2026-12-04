@@ -5,7 +5,8 @@ from pathlib import Path
 import numpy as np
 from scipy.special import expit
 from experiment_fin_factor04_horizons import (
-    FIRST,LAST,PERIODS,cohort,PIN,N,source,design,fit,loss,auc,select,avg)
+    FIRST,LAST,PERIODS,cohort,PIN,N,source,design,fit,loss,auc,select,avg,
+    evaluate as original_evaluate)
 H=12
 MODES=("E","R","D")
 COLS={"M2":[1],"M3":[0,1]}
@@ -89,7 +90,7 @@ def replay(rows):
     for m in ("M0","M2","M3"):
         for k,v in old["models"][m].items():
             if abs(v-new["models"]["E_"+m][k])>1e-10:
-                raise ValueError("Replay mismatch "+m+" "+k)
+                raise ValueError(f"Replay mismatch {m} {k}: expected {v!r}, observed {new['models']['E_'+m][k]!r}")
     return True
 
 def bootstrap(rows,block,reps=20000):
@@ -128,10 +129,16 @@ def main():
     if a.self_test:self_test();return
     values,meta=source.capture()
     if meta["sha256"]!=PIN:raise ValueError("Frozen archive mismatch")
-    prior=evaluate(values,("E",))
+    original=original_evaluate(values,H)
+    prior=[{"t":r["t"],"models":{"E_"+m:r["models"][m] for m in ("M0","M2","M3")}} for r in original]
     replay(prior)
-    rows=evaluate(values)
-    if len(rows)!=385:raise ValueError("Unexpected coverage")
+    print("Original FIN-FACTOR-04 replay passed",file=__import__("sys").stderr)
+    adaptive=evaluate(values,("R","D"))
+    if len(prior)!=385 or len(adaptive)!=385:raise ValueError("Unexpected coverage")
+    rows=[]
+    for p,a in zip(prior,adaptive):
+        if p["t"]!=a["t"]:raise ValueError("Origin alignment mismatch")
+        rows.append({"t":p["t"],"models":{**p["models"],**a["models"]}})
     replay(rows)
     print(json.dumps({"status":"EXPLORATORY_ADAPTIVE_REVISED_PORTFOLIOS",
       "source_sha256":PIN,"primary_comparison":"R_M3-E_M3","primary_block_years":5,
