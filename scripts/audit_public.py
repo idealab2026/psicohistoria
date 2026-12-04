@@ -308,6 +308,8 @@ REPOSITORY |= {"data/fin-factor03-fundamentals.json"}
 
 REPOSITORY |= {"scripts/experiment_fin_factor04_horizons.py", ".github/workflows/fin-factor04-horizons.yml"}
 
+REPOSITORY |= {"data/fin-factor04-horizons.json"}
+
 issues = []
 # Historical research cells must never be admitted to a public release.
 BLOCKED = {"data/scientific-workbook.json", "src/scientific-archive.mjs"}
