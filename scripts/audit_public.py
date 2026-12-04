@@ -318,6 +318,8 @@ REPOSITORY |= {"data/fin-factor05-adaptive.json"}
 
 REPOSITORY |= {"scripts/experiment_fin_factor06_switching.py", ".github/workflows/fin-factor06-switching.yml"}
 
+REPOSITORY |= {"data/fin-factor06-switching.json"}
+
 issues = []
 # Historical research cells must never be admitted to a public release.
 BLOCKED = {"data/scientific-workbook.json", "src/scientific-archive.mjs"}
