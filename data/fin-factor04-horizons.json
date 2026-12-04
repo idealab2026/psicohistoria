@@ -1,0 +1,818 @@
+{
+  "status": "EXPLORATORY_MULTI_HORIZON_REVISED_PORTFOLIOS",
+  "source_sha256": "c8caf5c34e858c595d4cf8c7970707add704a613a0ce5bc6ddebc1efe19d59e3",
+  "primary_comparison": "H12 M3-M0",
+  "primary_block_years": 5,
+  "origins_overlap": true,
+  "independent_holdout": false,
+  "horizons": {
+    "3": {
+      "results": {
+        "origins": 385,
+        "portfolio_origins": 9625,
+        "models": {
+          "M0": {
+            "brier": 0.25004795916820927,
+            "log_loss": 0.6932431071382879,
+            "auc": 0.5,
+            "gross_active_horizon_return": 7.997751090542422e-19,
+            "brier_skill_vs_M0": 0
+          },
+          "M1": {
+            "brier": 0.25078584916851954,
+            "log_loss": 0.6947243064663597,
+            "auc": 0.5004037834671906,
+            "gross_active_horizon_return": 0.008021866447144062,
+            "brier_skill_vs_M0": -0.002950993892391285
+          },
+          "M2": {
+            "brier": 0.2494456875348534,
+            "log_loss": 0.6920415723855166,
+            "auc": 0.5334526622685523,
+            "gross_active_horizon_return": 0.0028517942124678883,
+            "brier_skill_vs_M0": 0.00240862447091883
+          },
+          "M3": {
+            "brier": 0.250184258141595,
+            "log_loss": 0.6935336065417494,
+            "auc": 0.5259796366946864,
+            "gross_active_horizon_return": 0.008957706536163524,
+            "brier_skill_vs_M0": -0.0005450913250366618
+          },
+          "M4": {
+            "brier": 0.25036925741975696,
+            "log_loss": 0.6939095151186109,
+            "auc": 0.52575927277035,
+            "gross_active_horizon_return": 0.008501858752878432,
+            "brier_skill_vs_M0": -0.0012849465063282661
+          },
+          "M5": {
+            "brier": 0.25039970007997997,
+            "log_loss": 0.693973824047462,
+            "auc": 0.5266784893656551,
+            "gross_active_horizon_return": 0.008967755410823227,
+            "brier_skill_vs_M0": -0.001406693791626168
+          }
+        }
+      },
+      "first_train_origins": 138,
+      "january_nonoverlapping_sensitivity": {
+        "origins": 33,
+        "portfolio_origins": 825,
+        "models": {
+          "M0": {
+            "brier": 0.2500117776505601,
+            "log_loss": 0.6931707362588214,
+            "auc": 0.5,
+            "gross_active_horizon_return": -6.8469009923023974e-18,
+            "brier_skill_vs_M0": 0
+          },
+          "M1": {
+            "brier": 0.24988369625306614,
+            "log_loss": 0.692910299045918,
+            "auc": 0.5075183580531174,
+            "gross_active_horizon_return": 0.013180540490145783,
+            "brier_skill_vs_M0": 0.0005123014551456917
+          },
+          "M2": {
+            "brier": 0.25057096259754297,
+            "log_loss": 0.6942993828844676,
+            "auc": 0.5157185357720118,
+            "gross_active_horizon_return": 0.00439357340172241,
+            "brier_skill_vs_M0": -0.0022366344187370046
+          },
+          "M3": {
+            "brier": 0.25045097096249314,
+            "log_loss": 0.694045421062283,
+            "auc": 0.5167993370266097,
+            "gross_active_horizon_return": 0.014205009496624088,
+            "brier_skill_vs_M0": -0.0017566904889851909
+          },
+          "M4": {
+            "brier": 0.25119176704420787,
+            "log_loss": 0.695553636086859,
+            "auc": 0.5130185718421012,
+            "gross_active_horizon_return": 0.014100974993944951,
+            "brier_skill_vs_M0": -0.004719735225022337
+          },
+          "M5": {
+            "brier": 0.2511129579015765,
+            "log_loss": 0.6954002214041881,
+            "auc": 0.5132728021631765,
+            "gross_active_horizon_return": 0.013405074750223785,
+            "brier_skill_vs_M0": -0.004404513504781882
+          }
+        }
+      },
+      "periods": {
+        "1992-2004": {
+          "origins": 156,
+          "portfolio_origins": 3900,
+          "models": {
+            "M0": {
+              "brier": 0.2500457822175014,
+              "log_loss": 0.6932387604986288,
+              "auc": 0.5,
+              "gross_active_horizon_return": 8.71531746344117e-19,
+              "brier_skill_vs_M0": 0
+            },
+            "M1": {
+              "brier": 0.2488362965953433,
+              "log_loss": 0.6908200002449107,
+              "auc": 0.5494350169689536,
+              "gross_active_horizon_return": 0.015042807314213525,
+              "brier_skill_vs_M0": 0.00483705668390777
+            },
+            "M2": {
+              "brier": 0.2482189363748656,
+              "log_loss": 0.689583003669579,
+              "auc": 0.5553279577176636,
+              "gross_active_horizon_return": 0.00789147844295223,
+              "brier_skill_vs_M0": 0.0073060454227006355
+            },
+            "M3": {
+              "brier": 0.24701584846765515,
+              "log_loss": 0.6871515727363764,
+              "auc": 0.5702654475363751,
+              "gross_active_horizon_return": 0.02348497761283374,
+              "brier_skill_vs_M0": 0.012117515932385081
+            },
+            "M4": {
+              "brier": 0.2473301182103574,
+              "log_loss": 0.6877904359240261,
+              "auc": 0.5703679173390712,
+              "gross_active_horizon_return": 0.02256871347765257,
+              "brier_skill_vs_M0": 0.010860667126877499
+            },
+            "M5": {
+              "brier": 0.24731122455392301,
+              "log_loss": 0.6877519686737465,
+              "auc": 0.5701112242458396,
+              "gross_active_horizon_return": 0.022559228701212623,
+              "brier_skill_vs_M0": 0.010936227915253283
+            }
+          }
+        },
+        "2005-2014": {
+          "origins": 120,
+          "portfolio_origins": 3000,
+          "models": {
+            "M0": {
+              "brier": 0.25009600785332825,
+              "log_loss": 0.693339202558299,
+              "auc": 0.5,
+              "gross_active_horizon_return": 1.1022722086935961e-18,
+              "brier_skill_vs_M0": 0
+            },
+            "M1": {
+              "brier": 0.2515117309578066,
+              "log_loss": 0.6961820635512195,
+              "auc": 0.4975322390028272,
+              "gross_active_horizon_return": 0.008143034129924457,
+              "brier_skill_vs_M0": -0.005660718524178154
+            },
+            "M2": {
+              "brier": 0.2494979953321584,
+              "log_loss": 0.6921460997260246,
+              "auc": 0.5331430647239471,
+              "gross_active_horizon_return": 0.008183749725206902,
+              "brier_skill_vs_M0": 0.002391131814948988
+            },
+            "M3": {
+              "brier": 0.25090778164279437,
+              "log_loss": 0.6950099291078164,
+              "auc": 0.5213224520577462,
+              "gross_active_horizon_return": 0.018684340363694846,
+              "brier_skill_vs_M0": -0.003245848650019978
+            },
+            "M4": {
+              "brier": 0.25098126913358526,
+              "log_loss": 0.6951596715727091,
+              "auc": 0.5208733348623055,
+              "gross_active_horizon_return": 0.01864908095658422,
+              "brier_skill_vs_M0": -0.0035396857704990126
+            },
+            "M5": {
+              "brier": 0.25092137250240293,
+              "log_loss": 0.6950445380069573,
+              "auc": 0.5215969297586944,
+              "gross_active_horizon_return": 0.018684340363694846,
+              "brier_skill_vs_M0": -0.0033001912192005545
+            }
+          }
+        },
+        "2015-2024": {
+          "origins": 109,
+          "portfolio_origins": 2725,
+          "models": {
+            "M0": {
+              "brier": 0.2499981771690914,
+              "log_loss": 0.6931435348941178,
+              "auc": 0.5,
+              "gross_active_horizon_return": 3.6405320654100423e-19,
+              "brier_skill_vs_M0": 0
+            },
+            "M1": {
+              "brier": 0.25277689858779523,
+              "log_loss": 0.6987072506898722,
+              "auc": 0.4333919752969942,
+              "gross_active_horizon_return": -0.002159848206034689,
+              "brier_skill_vs_M0": -0.0111149667176349
+            },
+            "M2": {
+              "brier": 0.25114381822550924,
+              "log_loss": 0.6954451819160237,
+              "auc": 0.5024857413079216,
+              "gross_active_horizon_return": -0.010231007636011369,
+              "brier_skill_vs_M0": -0.004582597638873809
+            },
+            "M3": {
+              "brier": 0.2539223231782069,
+              "log_loss": 0.7010422172363381,
+              "auc": 0.46772528499862553,
+              "gross_active_horizon_return": -0.02254183793415127,
+              "brier_skill_vs_M0": -0.015696698486170613
+            },
+            "M4": {
+              "brier": 0.2540450767867931,
+              "log_loss": 0.701290777319193,
+              "auc": 0.46729472227718316,
+              "gross_active_horizon_return": -0.022801774288492758,
+              "brier_skill_vs_M0": -0.016187716500686733
+            },
+            "M5": {
+              "brier": 0.2542455853219445,
+              "log_loss": 0.7016997301315001,
+              "auc": 0.47011225552644875,
+              "gross_active_horizon_return": -0.02118141915473035,
+              "brier_skill_vs_M0": -0.016989756489225627
+            }
+          }
+        }
+      },
+      "paired_brier_difference_bootstrap95": {
+        "3": {
+          "M3-M0": [
+            -0.0029314585820283475,
+            0.003135532011917237
+          ],
+          "M4-M3": [
+            -0.0000477672175670732,
+            0.0004603085603144623
+          ]
+        },
+        "5": {
+          "M3-M0": [
+            -0.0027644399991563692,
+            0.0028968865941271654
+          ],
+          "M4-M3": [
+            -0.00003573526194406833,
+            0.0004522645279161187
+          ]
+        }
+      }
+    },
+    "6": {
+      "results": {
+        "origins": 385,
+        "portfolio_origins": 9625,
+        "models": {
+          "M0": {
+            "brier": 0.24998161734730565,
+            "log_loss": 0.6931104270750043,
+            "auc": 0.5,
+            "gross_active_horizon_return": -4.2875267730108585e-19,
+            "brier_skill_vs_M0": 0
+          },
+          "M1": {
+            "brier": 0.25193229951464396,
+            "log_loss": 0.6970439789454782,
+            "auc": 0.5000586201846706,
+            "gross_active_horizon_return": 0.01595320474075641,
+            "brier_skill_vs_M0": -0.007803302450948513
+          },
+          "M2": {
+            "brier": 0.24859472636541516,
+            "log_loss": 0.6903459294782059,
+            "auc": 0.548988358640765,
+            "gross_active_horizon_return": 0.005314291840229357,
+            "brier_skill_vs_M0": 0.005547971873322344
+          },
+          "M3": {
+            "brier": 0.25053936045518976,
+            "log_loss": 0.6943448859341912,
+            "auc": 0.5395020329810246,
+            "gross_active_horizon_return": 0.01729209234820139,
+            "brier_skill_vs_M0": -0.0022311364883651486
+          },
+          "M4": {
+            "brier": 0.2508178951097132,
+            "log_loss": 0.6949156841684964,
+            "auc": 0.537301001731483,
+            "gross_active_horizon_return": 0.01775928265758672,
+            "brier_skill_vs_M0": -0.0033453570357762086
+          },
+          "M5": {
+            "brier": 0.25089981191187477,
+            "log_loss": 0.6951066759772377,
+            "auc": 0.5390103796127478,
+            "gross_active_horizon_return": 0.020699490734831662,
+            "brier_skill_vs_M0": -0.003673048339764229
+          }
+        }
+      },
+      "first_train_origins": 135,
+      "january_nonoverlapping_sensitivity": {
+        "origins": 33,
+        "portfolio_origins": 825,
+        "models": {
+          "M0": {
+            "brier": 0.24994806269229217,
+            "log_loss": 0.6930433277067588,
+            "auc": 0.5,
+            "gross_active_horizon_return": 4.731064025391292e-19,
+            "brier_skill_vs_M0": 0
+          },
+          "M1": {
+            "brier": 0.24841531251262736,
+            "log_loss": 0.6899425738359996,
+            "auc": 0.5293535588990135,
+            "gross_active_horizon_return": 0.025156104377639103,
+            "brier_skill_vs_M0": 0.00613227469401012
+          },
+          "M2": {
+            "brier": 0.24681565837707684,
+            "log_loss": 0.6867384200966178,
+            "auc": 0.5648908330726512,
+            "gross_active_horizon_return": 0.014579842848054215,
+            "brier_skill_vs_M0": 0.012532220820097306
+          },
+          "M3": {
+            "brier": 0.2452794961977138,
+            "log_loss": 0.6835430402436332,
+            "auc": 0.5688015351651715,
+            "gross_active_horizon_return": 0.03585882440750676,
+            "brier_skill_vs_M0": 0.018678146348850788
+          },
+          "M4": {
+            "brier": 0.2456098197669262,
+            "log_loss": 0.6842136236203036,
+            "auc": 0.568039393266666,
+            "gross_active_horizon_return": 0.03578531637116871,
+            "brier_skill_vs_M0": 0.017356577517092964
+          },
+          "M5": {
+            "brier": 0.24545241847383184,
+            "log_loss": 0.68388648496994,
+            "auc": 0.5674326851599579,
+            "gross_active_horizon_return": 0.04100130405237419,
+            "brier_skill_vs_M0": 0.01798631351663993
+          }
+        }
+      },
+      "periods": {
+        "1992-2004": {
+          "origins": 156,
+          "portfolio_origins": 3900,
+          "models": {
+            "M0": {
+              "brier": 0.2502197278947721,
+              "log_loss": 0.6935866916194291,
+              "auc": 0.5,
+              "gross_active_horizon_return": -1.3399626849692645e-18,
+              "brier_skill_vs_M0": 0
+            },
+            "M1": {
+              "brier": 0.24740939674078039,
+              "log_loss": 0.6879592712670269,
+              "auc": 0.5693126595417319,
+              "gross_active_horizon_return": 0.029162844053486434,
+              "brier_skill_vs_M0": 0.011231453161733018
+            },
+            "M2": {
+              "brier": 0.24669556667353007,
+              "log_loss": 0.6865433749230039,
+              "auc": 0.5733867089212111,
+              "gross_active_horizon_return": 0.01531453173377288,
+              "brier_skill_vs_M0": 0.01408426606044455
+            },
+            "M3": {
+              "brier": 0.24390125600710094,
+              "log_loss": 0.6808554009395001,
+              "auc": 0.5982541472897808,
+              "gross_active_horizon_return": 0.046135130914076346,
+              "brier_skill_vs_M0": 0.025251693544836473
+            },
+            "M4": {
+              "brier": 0.24446086098951753,
+              "log_loss": 0.682009274638419,
+              "auc": 0.5977847253299742,
+              "gross_active_horizon_return": 0.04570298040106484,
+              "brier_skill_vs_M0": 0.023015239260736564
+            },
+            "M5": {
+              "brier": 0.24434239729846788,
+              "log_loss": 0.6817814082542641,
+              "auc": 0.5975632561464009,
+              "gross_active_horizon_return": 0.046135130914076346,
+              "brier_skill_vs_M0": 0.0234886779142206
+            }
+          }
+        },
+        "2005-2014": {
+          "origins": 120,
+          "portfolio_origins": 3000,
+          "models": {
+            "M0": {
+              "brier": 0.2499261940874968,
+              "log_loss": 0.6929995709168201,
+              "auc": 0.5,
+              "gross_active_horizon_return": 3.749532513179036e-20,
+              "brier_skill_vs_M0": 0
+            },
+            "M1": {
+              "brier": 0.25384179859689826,
+              "log_loss": 0.7009002055110158,
+              "auc": 0.49314855963753024,
+              "gross_active_horizon_return": 0.016647907688641467,
+              "brier_skill_vs_M0": -0.015667043319319562
+            },
+            "M2": {
+              "brier": 0.2498803910214072,
+              "log_loss": 0.692933115666059,
+              "auc": 0.5370074104816752,
+              "gross_active_horizon_return": 0.016577304918784615,
+              "brier_skill_vs_M0": 0.00018326636892485038
+            },
+            "M3": {
+              "brier": 0.2537578928378312,
+              "log_loss": 0.7009780335000375,
+              "auc": 0.5209057577770813,
+              "gross_active_horizon_return": 0.03794030185389962,
+              "brier_skill_vs_M0": -0.015331321169932854
+            },
+            "M4": {
+              "brier": 0.253936974977155,
+              "log_loss": 0.7013436687445282,
+              "auc": 0.5191495302083537,
+              "gross_active_horizon_return": 0.03794030185389962,
+              "brier_skill_vs_M0": -0.016047861266810903
+            },
+            "M5": {
+              "brier": 0.2539239509096892,
+              "log_loss": 0.7013660308439228,
+              "auc": 0.5205113927466869,
+              "gross_active_horizon_return": 0.03794030185389962,
+              "brier_skill_vs_M0": -0.015995749612354837
+            }
+          }
+        },
+        "2015-2024": {
+          "origins": 109,
+          "portfolio_origins": 2725,
+          "models": {
+            "M0": {
+              "brier": 0.24970185171218912,
+              "log_loss": 0.6925508442314431,
+              "auc": 0.5,
+              "gross_active_horizon_return": 3.6206384475662716e-19,
+              "brier_skill_vs_M0": 0
+            },
+            "M1": {
+              "brier": 0.25630324394448073,
+              "log_loss": 0.7058005588534954,
+              "auc": 0.40855015345031537,
+              "gross_active_horizon_return": -0.0037171446769691963,
+              "brier_skill_vs_M0": -0.026437097630739537
+            },
+            "M2": {
+              "brier": 0.24989737914720447,
+              "log_loss": 0.6929398392770054,
+              "auc": 0.527259653460409,
+              "gross_active_horizon_return": -0.02139762552508643,
+              "brier_skill_vs_M0": -0.0007830435924869317
+            },
+            "M3": {
+              "brier": 0.2564964284183538,
+              "log_loss": 0.7063483900742853,
+              "auc": 0.4758894017177881,
+              "gross_active_horizon_return": -0.04671982652299384,
+              "brier_skill_vs_M0": -0.027210758188514372
+            },
+            "M4": {
+              "brier": 0.25648218629005737,
+              "log_loss": 0.7063105624948105,
+              "auc": 0.4707204118361701,
+              "gross_active_horizon_return": -0.044451168273974155,
+              "brier_skill_vs_M0": -0.02715372165394836
+            },
+            "M5": {
+              "brier": 0.25695540824172564,
+              "log_loss": 0.7072866684614735,
+              "auc": 0.47557578956391694,
+              "gross_active_horizon_return": -0.034684520294987836,
+              "brier_skill_vs_M0": -0.02904886960108377
+            }
+          }
+        }
+      },
+      "paired_brier_difference_bootstrap95": {
+        "3": {
+          "M3-M0": [
+            -0.0058354122228508115,
+            0.006670952514875846
+          ],
+          "M4-M3": [
+            -0.0000517590199755541,
+            0.0006307283505295614
+          ]
+        },
+        "5": {
+          "M3-M0": [
+            -0.005926299477568368,
+            0.006414799474876484
+          ],
+          "M4-M3": [
+            -0.000043413880009530266,
+            0.0006358145958858037
+          ]
+        }
+      }
+    },
+    "12": {
+      "results": {
+        "origins": 385,
+        "portfolio_origins": 9625,
+        "models": {
+          "M0": {
+            "brier": 0.24991520602436482,
+            "log_loss": 0.6929776789275242,
+            "auc": 0.5,
+            "gross_active_horizon_return": -1.0495640251567468e-18,
+            "brier_skill_vs_M0": 0
+          },
+          "M1": {
+            "brier": 0.2547801899135399,
+            "log_loss": 0.702892105794978,
+            "auc": 0.4954993758469694,
+            "gross_active_horizon_return": 0.03283178859239064,
+            "brier_skill_vs_M0": -0.01946653813734245
+          },
+          "M2": {
+            "brier": 0.24783907529697996,
+            "log_loss": 0.6888584795474626,
+            "auc": 0.5618744386926205,
+            "gross_active_horizon_return": 0.008085347674666923,
+            "brier_skill_vs_M0": 0.008307340559271292
+          },
+          "M3": {
+            "brier": 0.252706367092147,
+            "log_loss": 0.6991010004012005,
+            "auc": 0.5437457492426935,
+            "gross_active_horizon_return": 0.036143371415663206,
+            "brier_skill_vs_M0": -0.011168432334245582
+          },
+          "M4": {
+            "brier": 0.25336422665010466,
+            "log_loss": 0.700566518094072,
+            "auc": 0.5422354806300567,
+            "gross_active_horizon_return": 0.02905228655431756,
+            "brier_skill_vs_M0": -0.013800763389337778
+          },
+          "M5": {
+            "brier": 0.2536257898738845,
+            "log_loss": 0.7011689271943194,
+            "auc": 0.5442715264957435,
+            "gross_active_horizon_return": 0.04286863415710425,
+            "brier_skill_vs_M0": -0.014847371268629228
+          }
+        }
+      },
+      "first_train_origins": 129,
+      "january_nonoverlapping_sensitivity": {
+        "origins": 33,
+        "portfolio_origins": 825,
+        "models": {
+          "M0": {
+            "brier": 0.24985134058230735,
+            "log_loss": 0.6928498736890072,
+            "auc": 0.5,
+            "gross_active_horizon_return": -4.468227135091776e-18,
+            "brier_skill_vs_M0": 0
+          },
+          "M1": {
+            "brier": 0.25056708313413545,
+            "log_loss": 0.6943528226499267,
+            "auc": 0.5273684599219358,
+            "gross_active_horizon_return": 0.03315918930245386,
+            "brier_skill_vs_M0": -0.0028646736501791725
+          },
+          "M2": {
+            "brier": 0.24743640900104558,
+            "log_loss": 0.6880159302067788,
+            "auc": 0.5617030226655895,
+            "gross_active_horizon_return": 0.009944554087630881,
+            "brier_skill_vs_M0": 0.009665473779862377
+          },
+          "M3": {
+            "brier": 0.24810613911014504,
+            "log_loss": 0.6896231427641678,
+            "auc": 0.5658384129239744,
+            "gross_active_horizon_return": 0.038340972644941684,
+            "brier_skill_vs_M0": 0.0069849594086424105
+          },
+          "M4": {
+            "brier": 0.24827363570664532,
+            "log_loss": 0.6900044985235739,
+            "auc": 0.564406941345444,
+            "gross_active_horizon_return": 0.03128056291900828,
+            "brier_skill_vs_M0": 0.00631457438645322
+          },
+          "M5": {
+            "brier": 0.2477352610769634,
+            "log_loss": 0.6888297824150231,
+            "auc": 0.5700195442307742,
+            "gross_active_horizon_return": 0.0480588981331798,
+            "brier_skill_vs_M0": 0.008469354218441194
+          }
+        }
+      },
+      "periods": {
+        "1992-2004": {
+          "origins": 156,
+          "portfolio_origins": 3900,
+          "models": {
+            "M0": {
+              "brier": 0.2500464428776657,
+              "log_loss": 0.6932402335239944,
+              "auc": 0.5,
+              "gross_active_horizon_return": 7.631115290955666e-19,
+              "brier_skill_vs_M0": 0
+            },
+            "M1": {
+              "brier": 0.24578654098944516,
+              "log_loss": 0.6847954361013573,
+              "auc": 0.5921053028377689,
+              "gross_active_horizon_return": 0.061647601931329225,
+              "brier_skill_vs_M0": 0.01703644266719151
+            },
+            "M2": {
+              "brier": 0.24397598693844968,
+              "log_loss": 0.6811013247449319,
+              "auc": 0.5953896881357289,
+              "gross_active_horizon_return": 0.029683322480666165,
+              "brier_skill_vs_M0": 0.024277313723618743
+            },
+            "M3": {
+              "brier": 0.23977009918754721,
+              "log_loss": 0.672610318235235,
+              "auc": 0.6294133035139823,
+              "gross_active_horizon_return": 0.09580907458081173,
+              "brier_skill_vs_M0": 0.04109773997123467
+            },
+            "M4": {
+              "brier": 0.23949409992681617,
+              "log_loss": 0.6720682341507855,
+              "auc": 0.6269555948911153,
+              "gross_active_horizon_return": 0.09145031337276749,
+              "brier_skill_vs_M0": 0.04220153196105347
+            },
+            "M5": {
+              "brier": 0.23905428004567425,
+              "log_loss": 0.671191458215913,
+              "auc": 0.6267806634039665,
+              "gross_active_horizon_return": 0.0946600690390266,
+              "brier_skill_vs_M0": 0.04396048472230951
+            }
+          }
+        },
+        "2005-2014": {
+          "origins": 120,
+          "portfolio_origins": 3000,
+          "models": {
+            "M0": {
+              "brier": 0.25003764411053614,
+              "log_loss": 0.6932225831935435,
+              "auc": 0.5,
+              "gross_active_horizon_return": -4.511184539350103e-18,
+              "brier_skill_vs_M0": 0
+            },
+            "M1": {
+              "brier": 0.25902696865460345,
+              "log_loss": 0.7115131192492025,
+              "auc": 0.48333190910396795,
+              "gross_active_horizon_return": 0.027313233863225716,
+              "brier_skill_vs_M0": -0.03595188466938737
+            },
+            "M2": {
+              "brier": 0.24960545165903555,
+              "log_loss": 0.6924327190047422,
+              "auc": 0.550764652014652,
+              "gross_active_horizon_return": 0.029144545067058013,
+              "brier_skill_vs_M0": 0.0017285095331865952
+            },
+            "M3": {
+              "brier": 0.2585568530267742,
+              "log_loss": 0.7112615453356347,
+              "auc": 0.5154743645515705,
+              "gross_active_horizon_return": 0.062034429025720185,
+              "brier_skill_vs_M0": -0.034071705268795105
+            },
+            "M4": {
+              "brier": 0.25880411455121366,
+              "log_loss": 0.7118805041617494,
+              "auc": 0.519189954925249,
+              "gross_active_horizon_return": 0.04951173265764197,
+              "brier_skill_vs_M0": -0.03506060246193199
+            },
+            "M5": {
+              "brier": 0.25930073749736055,
+              "log_loss": 0.7129210009938786,
+              "auc": 0.5224303232170879,
+              "gross_active_horizon_return": 0.049382448934142405,
+              "brier_skill_vs_M0": -0.03704679517268761
+            }
+          }
+        },
+        "2015-2024": {
+          "origins": 109,
+          "portfolio_origins": 2725,
+          "models": {
+            "M0": {
+              "brier": 0.24959258657981906,
+              "log_loss": 0.6923322933406278,
+              "auc": 0.5,
+              "gross_active_horizon_return": 1.6710638988767409e-19,
+              "brier_skill_vs_M0": 0
+            },
+            "M1": {
+              "brier": 0.26297648150281655,
+              "log_loss": 0.7193009026545913,
+              "auc": 0.3706330584028911,
+              "gross_active_horizon_return": -0.0023337188697619316,
+              "brier_skill_vs_M0": -0.05362296655681065
+            },
+            "M2": {
+              "brier": 0.2514232644757327,
+              "log_loss": 0.6960255200458225,
+              "auc": 0.5261386174837335,
+              "gross_active_horizon_return": -0.04600995284664328,
+              "brier_skill_vs_M0": -0.007334664546730041
+            },
+            "M3": {
+              "brier": 0.26477975682574617,
+              "log_loss": 0.7236265143989851,
+              "auc": 0.45226343453272755,
+              "gross_active_horizon_return": -0.07775366167580475,
+              "brier_skill_vs_M0": -0.060847841893213905
+            },
+            "M4": {
+              "brier": 0.2672261828033149,
+              "log_loss": 0.7288972884338096,
+              "auc": 0.4463558958580545,
+              "gross_active_horizon_return": -0.08277547230877527,
+              "brier_skill_vs_M0": -0.07064951914289597
+            },
+            "M5": {
+              "brier": 0.2682327790333678,
+              "log_loss": 0.7311343978794967,
+              "auc": 0.45023041673203573,
+              "gross_active_horizon_return": -0.038426059556881664,
+              "brier_skill_vs_M0": -0.0746824763867242
+            }
+          }
+        }
+      },
+      "paired_brier_difference_bootstrap95": {
+        "3": {
+          "M3-M0": [
+            -0.009175835579578927,
+            0.015080761194056757
+          ],
+          "M4-M3": [
+            -0.0005004030919144116,
+            0.0018863690987976512
+          ]
+        },
+        "5": {
+          "M3-M0": [
+            -0.009636028041344953,
+            0.014505824384916696
+          ],
+          "M4-M3": [
+            -0.0004476446990858595,
+            0.0018960209574620983
+          ]
+        }
+      }
+    }
+  },
+  "new_forecasts": 0,
+  "modified_forecasts": 0,
+  "provenance": {
+    "run_id": 47335151560,
+    "job_id": 145048505786,
+    "head_sha": "a790c5620210f66e3eca684fa96572f70c09436c"
+  }
+}
