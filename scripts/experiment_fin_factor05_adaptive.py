@@ -168,7 +168,7 @@ def diagnose(values):
        "origins":len(rows),"absolute_probability_tolerance":tol,
        "m3_near_class_pairs_including_exact":near,"m3_exact_class_pairs":exact,
        "m3_ambiguous_top3_origins":boundary,"m3_envelopes":envelopes,
-       "m3_original_inside_envelopes":{k:bounds[0]-1e-12<=old["models"]["M3"][k]<=bounds[1]+1e-12 for k,bounds in envelopes.items()},
+       "m3_original_inside_envelopes":{k:bool(bounds[0]-1e-12<=old["models"]["M3"][k]<=bounds[1]+1e-12) for k,bounds in envelopes.items()},
        "replay_deltas":deltas,"adaptive_scoring_performed":False,"new_forecasts":0,"modified_forecasts":0},
        indent=2,allow_nan=False))
 
