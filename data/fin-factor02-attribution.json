@@ -1,0 +1,193 @@
+{
+  "status": "EXPLORATORY_STATIC_FACTOR_ATTRIBUTION_NOT_ALPHA_PROOF",
+  "source_hashes": {
+    "portfolios": "c5facfa3f26a4eccf70d3cad87865e8128ed040f8a8f902b9732560a908d820e",
+    "ff3": "fc9e41cc3b66c62fa8f565a01fb4c8c0d7962c777303c46b8ab7102190b98ea2",
+    "mom": "ddf2d51164f44ab1950837ab8469885e03e186a1f86c96f5297623b8b3c5c604"
+  },
+  "months": 416,
+  "factor_order": [
+    "Mkt-RF",
+    "SMB",
+    "HML",
+    "Mom"
+  ],
+  "baseline_replay_passed": true,
+  "ff4": {
+    "n": 416,
+    "annualized_active_return": 0.03282992307692309,
+    "annualized_intercept": -0.005592369869764743,
+    "intercept_hac95": [
+      -0.01634959732755768,
+      0.005164857588028196
+    ],
+    "coefficients": [
+      0.11157678875228405,
+      0.19096666373613616,
+      -0.13988562891996695,
+      0.5270146949546632
+    ],
+    "factor_contributions": [
+      0.010063475347839418,
+      0.0015402195917487576,
+      -0.0022270061134883616,
+      0.029045604120587834
+    ],
+    "r_squared": 0.9124085486857563,
+    "hac_lag": 12
+  },
+  "ff3": {
+    "n": 416,
+    "annualized_active_return": 0.03282992307692309,
+    "annualized_intercept": 0.04212163950986552,
+    "intercept_hac95": [
+      0.011820899550487539,
+      0.0724223794692435
+    ],
+    "coefficients": [
+      -0.0652005136508168,
+      0.1973870388342669,
+      -0.3142594788332262
+    ],
+    "factor_contributions": [
+      -0.005880647481692564,
+      0.0015920023862902196,
+      -0.005003071337540127
+    ],
+    "r_squared": 0.2142875477282964,
+    "hac_lag": 12
+  },
+  "periods": {
+    "1990-2004": {
+      "n": 176,
+      "annualized_active_return": 0.072276,
+      "annualized_intercept": 0.011693564485104033,
+      "intercept_hac95": [
+        -0.004648412562444502,
+        0.028035541532652565
+      ],
+      "coefficients": [
+        0.11631761243580391,
+        0.17635644432144412,
+        -0.22038600589178267,
+        0.5327702331004994
+      ],
+      "factor_contributions": [
+        0.009548618548139175,
+        0.0038381575245957926,
+        -0.011800167983646612,
+        0.05899582742580822
+      ],
+      "r_squared": 0.9409333457753535,
+      "hac_lag": 12
+    },
+    "2005-2014": {
+      "n": 120,
+      "annualized_active_return": -0.010381199999999986,
+      "annualized_intercept": -0.023026378445688354,
+      "intercept_hac95": [
+        -0.03520235061612771,
+        -0.010850406275249002
+      ],
+      "coefficients": [
+        0.12111311870835659,
+        0.06677571423913724,
+        -0.07509409233666574,
+        0.5241621578070172
+      ],
+      "factor_contributions": [
+        0.009139195937732584,
+        0.0007605753851837739,
+        0.00010362984742459868,
+        0.0026417772753473696
+      ],
+      "r_squared": 0.9321567395924608,
+      "hac_lag": 12
+    },
+    "2015-2024": {
+      "n": 120,
+      "annualized_active_return": 0.018186800000000006,
+      "annualized_intercept": -0.0006076200646922413,
+      "intercept_hac95": [
+        -0.017654252644177644,
+        0.016439012514793162
+      ],
+      "coefficients": [
+        0.067274770915145,
+        0.21724488797262012,
+        -0.0870131752211549,
+        0.5235050307758042
+      ],
+      "factor_contributions": [
+        0.00785836599059809,
+        -0.0033347090303797186,
+        0.001910809327856562,
+        0.012359953776616733
+      ],
+      "r_squared": 0.8563598136650755,
+      "hac_lag": 12
+    }
+  },
+  "bootstrap_alpha": {
+    "1": {
+      "ci95": [
+        -0.014893540735215496,
+        0.005045267961480988
+      ],
+      "valid_draws": 20000,
+      "rank_deficient": 0
+    },
+    "3": {
+      "ci95": [
+        -0.016067786757826514,
+        0.006694508378207625
+      ],
+      "valid_draws": 20000,
+      "rank_deficient": 0
+    }
+  },
+  "mean_brier_difference": -0.001617073492500468,
+  "paired_uncertainty": {
+    "1": {
+      "brier_difference_ci95": [
+        -0.004151016461412913,
+        0.0009566047531653287
+      ],
+      "annualized_gross_active_ci95": [
+        -0.0011033142857142725,
+        0.06536596153846154
+      ],
+      "reps": 20000
+    },
+    "3": {
+      "brier_difference_ci95": [
+        -0.00347726847610788,
+        0.0003090308070926773
+      ],
+      "annualized_gross_active_ci95": [
+        0.0005205000000000033,
+        0.06526951456310678
+      ],
+      "reps": 20000
+    }
+  },
+  "static_high_quintile_control": {
+    "selection_counts": {
+      "high": 416,
+      "low": 0,
+      "other": 0
+    },
+    "max_absolute_weight_difference_vs_high": 0,
+    "economic_gross": {
+      "cagr": 0.14861794000351347,
+      "annualized_volatility": 0.19842697244536392,
+      "max_drawdown_month_end": -0.5438895792907762,
+      "annualized_arithmetic_active_return": 0.03282992307692308
+    },
+    "max_absolute_monthly_return_difference": 0,
+    "annualized_static_minus_high": 0
+  },
+  "internal_costs_known": false,
+  "new_forecasts": 0,
+  "modified_forecasts": 0
+}
