@@ -48,6 +48,26 @@ def weighted_fit(x,y,cols,w):
         else:raise ValueError("Line search failed")
     raise ValueError("Optimization did not converge")
 
+TIE_TOL=1e-12
+MAX_REPLAY_AUC_WIDTH=0.0003
+
+def tie_bounds(q,y):
+    if not np.any(y==1) or not np.any(y==0):raise ValueError("Undefined AUC")
+    d=q[y==1,None]-q[None,y==0]
+    return [float(np.mean(d>TIE_TOL)),float(np.mean(d>=-TIE_TOL))]
+
+def tie_fields(q,y):
+    lo,hi=tie_bounds(q,y)
+    return {"auc_tie_lower":lo,"auc_tie_upper":hi,"auc_tie_midpoint":(lo+hi)/2}
+
+def auc_replay_gate(expected,observed,lo,hi):
+    if not (0<=lo<=hi<=1 and hi-lo<=MAX_REPLAY_AUC_WIDTH
+        and lo-1e-12<=expected<=hi+1e-12
+        and lo-1e-12<=observed<=hi+1e-12):
+        raise ValueError(f"AUC replay outside numerical tie envelope: {expected}, {observed}, {lo}, {hi}")
+    return {"expected_exact":expected,"observed_exact":observed,
+        "lower":lo,"upper":hi,"width":hi-lo,"strict_match":abs(expected-observed)<=1e-10}
+
 def evaluate(values,modes=MODES,start=FIRST,end=LAST):
     cs={t:cohort(values,t,H) for t in range(min(values)+14,max(values)-H+2)}
     rows=[]
@@ -68,7 +88,7 @@ def evaluate(values,modes=MODES,start=FIRST,end=LAST):
             for m,q in p.items():
                 bl,ll=loss(q,yt)
                 result[mode+"_"+m]={"brier":bl,"log_loss":ll,"auc":auc(q,yt),
-                    "gross_active_horizon_return":float(select(q)@actual)-ref}
+                    "gross_active_horizon_return":float(select(q)@actual)-ref,**tie_fields(q,yt)}
         rows.append({"t":t,"models":result})
     return rows
 
@@ -77,7 +97,7 @@ def summarize(rows):
     for m in rows[0]["models"]:
         v=[r["models"][m] for r in rows]
         out[m]={k:avg([x[k] for x in v if x[k] is not None]) for k in
-            ("brier","log_loss","auc","gross_active_horizon_return")}
+            ("brier","log_loss","auc","gross_active_horizon_return","auc_tie_lower","auc_tie_upper","auc_tie_midpoint") if k in v[0]}
         base=avg([r["models"][m[0]+"_M0"]["brier"] for r in rows])
         out[m]["brier_skill_vs_M0"]=1-out[m]["brier"]/base
     return {"origins":len(rows),"portfolio_origins":N*len(rows),"models":out}
@@ -89,9 +109,13 @@ def replay(rows):
     if new["origins"]!=old["origins"]:raise ValueError("Replay coverage")
     for m in ("M0","M2","M3"):
         for k,v in old["models"][m].items():
+            if m=="M3" and k=="auc":
+                a=new["models"]["E_M3"]
+                audit=auc_replay_gate(v,a[k],a["auc_tie_lower"],a["auc_tie_upper"])
+                continue
             if abs(v-new["models"]["E_"+m][k])>1e-10:
                 raise ValueError(f"Replay mismatch {m} {k}: expected {v!r}, observed {new['models']['E_'+m][k]!r}")
-    return True
+    return {"strict_metrics":14,"m3_auc":audit,"probability_tie_tolerance":TIE_TOL}
 
 def bootstrap(rows,block,reps=20000):
     years=sorted({r["t"]//12 for r in rows});groups=[]
@@ -122,7 +146,15 @@ def self_test():
     assert evaluate(changed,start=t,end=t)==a
     assert a[0]["models"]["D_M3"]["auc"]==1
     assert len(bootstrap(a,3,100))==len(COMPARISONS)
-    print("Fixed weights, solver agreement, embargo/future invariance tests passed")
+    for q in (np.array([.5+5e-14,.5]),np.array([.5-5e-14,.5])):
+        assert tie_bounds(q,np.array([1.,0.]))==[0.,1.]
+    assert tie_bounds(np.array([.7,.3]),np.array([1.,0.]))==[1.,1.]
+    assert not auc_replay_gate(.50001,.50002,.5,.50003)["strict_match"]
+    for a in ((.49,.50002,.5,.50003),(.5,.50002,.5,.501)):
+        try:auc_replay_gate(*a)
+        except ValueError:pass
+        else:raise AssertionError("Invalid AUC envelope accepted")
+    print("Fixed weights, solver agreement, embargo/future invariance and AUC tie gate tests passed")
 
 def diagnose(values):
     import experiment_fin_factor04_horizons as original
@@ -178,10 +210,22 @@ def main():
     values,meta=source.capture()
     if meta["sha256"]!=PIN:raise ValueError("Frozen archive mismatch")
     if a.diagnose_only:diagnose(values);return
-    original=original_evaluate(values,H)
-    prior=[{"t":r["t"],"models":{"E_"+m:r["models"][m] for m in ("M0","M2","M3")}} for r in original]
-    replay(prior)
-    print("Original FIN-FACTOR-04 replay passed",file=__import__("sys").stderr)
+    import experiment_fin_factor04_horizons as original_module
+    calls=[]
+    saved=original_module.auc
+    def record(q,y):
+        calls.append(tie_fields(q,y))
+        return saved(q,y)
+    original_module.auc=record
+    try:
+        original=original_evaluate(values,H)
+    finally:
+        original_module.auc=saved
+    order=["M0",*original_module.MODELS]
+    if len(calls)!=len(original)*len(order):raise ValueError("Unexpected scorer call count")
+    prior=[{"t":r["t"],"models":{"E_"+m:{**r["models"][m],**calls[i*len(order)+order.index(m)]} for m in ("M0","M2","M3")}} for i,r in enumerate(original)]
+    audit=replay(prior)
+    print("Original FIN-FACTOR-04 replay passed under documented AUC tie gate",file=__import__("sys").stderr)
     adaptive=evaluate(values,("R","D"))
     if len(prior)!=385 or len(adaptive)!=385:raise ValueError("Unexpected coverage")
     rows=[]
@@ -191,7 +235,7 @@ def main():
     replay(rows)
     print(json.dumps({"status":"EXPLORATORY_ADAPTIVE_REVISED_PORTFOLIOS",
       "source_sha256":PIN,"primary_comparison":"R_M3-E_M3","primary_block_years":5,
-      "replay_passed":True,"independent_holdout":False,"horizon_months":H,
+      "replay_passed":True,"replay_audit":audit,"independent_holdout":False,"horizon_months":H,
       "results":summarize(rows),"periods":{f"{lo}-{hi}":summarize([r for r in rows if lo<=r["t"]//12<=hi]) for lo,hi in PERIODS},
       "january_nonoverlapping_sensitivity":summarize([r for r in rows if r["t"]%12==0]),
       "paired_brier_difference_bootstrap95":{str(k):bootstrap(rows,k) for k in (3,5)},
