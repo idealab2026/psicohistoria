@@ -51,7 +51,8 @@ export function historicalEventCards(result,horizon) {
 export function renderVerifiedGeometry(result, horizon, selection = null, observed = false, completeTree = false) {
   const shown = completeTree ? result.maxHorizon : horizon;
   const levels = result.levels.slice(0, shown + 2), width = 152 + (levels.length - 1) * 126;
-  let svg = '<svg class="future-graph" viewBox="0 0 ' + width + ' 420" width="' + width + '" height="420" aria-label="Grafo temporal agregado de probabilidades. Las historias individuales se detallan debajo.">' +
+  const graphLabel = completeTree ? 'Árbol histórico de probabilidades estimadas por año' : 'Grafo temporal agregado de probabilidades. Las historias individuales se detallan debajo.';
+  let svg = '<svg class="future-graph" viewBox="0 0 ' + width + ' 420" width="' + width + '" height="420" aria-label="' + graphLabel + '">' +
     '<defs><radialGradient id="future-core"><stop stop-color="#fff3dd"/><stop offset=".16" stop-color="#ffbd7e"/><stop offset=".6" stop-color="#ff8a2855"/><stop offset="1" stop-color="#ff8a2800"/></radialGradient></defs>';
   if(completeTree)svg += '<path class="future-year-axis" d="M'+point(0,0).x+' 53 H'+point(levels.length-1,0).x+
     '" fill="none" stroke="#547287" stroke-width="1.5" aria-hidden="true"/>';
@@ -59,7 +60,7 @@ export function renderVerifiedGeometry(result, horizon, selection = null, observ
     const inspected=completeTree && i === horizon + 1;
     if(inspected)svg+='<rect class="future-year-current" x="'+(point(i,0).x-45)+'" y="5" width="90" height="43" rx="8" aria-hidden="true"/>';
     const stage = i === 0 ? 'último dato' : i === 1 ? 'puente no observado' :
-      completeTree ? (inspected?'proyección seleccionada':'proyección') : 'horizonte ' + (i - 1);
+      completeTree ? (inspected?'año estudiado':'estimación') : 'horizonte ' + (i - 1);
     svg += '<text class="future-year" x="' + point(i, 0).x + '" y="25" text-anchor="middle">' + level.year + '</text>' +
       '<text class="future-year-note" x="' + point(i, 0).x + '" y="43" text-anchor="middle">' + stage + '</text>';
     if (!i) return;

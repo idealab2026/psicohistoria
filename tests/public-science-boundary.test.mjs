@@ -42,8 +42,8 @@ test("Predictive tree links to local country comparison without publishing priva
  assert.match(ui,/comparison-chart/);
  const mainTree=await readFile(path("src/main-country-tree.mjs"),"utf8");
  assert.match(mainTree,/tree-country-select/);
- assert.match(mainTree,/Sociedad<select/);
+ assert.match(mainTree,/País<select/);
  assert.doesNotMatch(mainTree,/tree-private-file|type="file"/);
- assert.match(mainTree,/no equivale a una predicción registrada/);
+ assert.match(site,/Reconstrucción histórica\.<\/strong> El modelo se aplicó después, con datos revisados/);
  assert.doesNotMatch(controller,/fetch\(|XMLHttpRequest|sendBeacon/);
 });

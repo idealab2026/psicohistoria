@@ -245,23 +245,242 @@ fieldset{border:0;padding:0;margin:0}.field{display:grid;gap:6px;margin:12px 0;f
 }
 
 
-/* Historical Markov tree: country-specific data remains only in browser memory. */
-.historical-country-tree{margin-bottom:16px;border-color:#426a80}
-.historical-country-tree .viz-heading h3{font-size:clamp(1.1rem,2vw,1.5rem)}
-.historical-country-tree .viz-heading p{color:#a9c8d8;line-height:1.5;margin:.35rem 0 0}
-.historic-country-controls{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:9px;margin:18px 0 15px}
-.historic-country-controls label,.tree-source-bar label{display:grid;align-content:start;gap:7px;font-size:.75rem;font-weight:750;color:#bcd6e4}
-.historic-country-controls select,.tree-source-bar input{width:100%;min-width:0;padding:10px;border:1px solid #48667b;border-radius:8px;background:#102332;color:#f4fbfe;font:inherit}
-.historic-country-controls select{font-size:.8rem;min-height:42px;cursor:pointer}
-.historic-tree-summary{display:flex;gap:14px;flex-wrap:wrap;margin:15px 0}
-.historic-tree-summary>div{display:grid;gap:5px;min-width:145px;border:1px solid #365a6f;border-radius:9px;background:#0c1b27;padding:12px 18px}
-.historic-tree-summary small{color:#a4c4d2;font-size:.72rem}
-.historic-tree-summary strong{font-size:1.6rem;color:#e8f7ff;font-variant-numeric:tabular-nums}
-.historic-state-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:16px 0}
-.historic-state{background:#10202c;border:1px solid #2b4659;border-radius:8px;padding:11px;display:grid;gap:8px}
-.historic-state.selected{border-color:#75b6cf;background:#172f40}
-.historic-state strong{color:#c1d9e7;font-size:.77rem}
-.historic-state span{color:#f6fdff;font-weight:760;font-variant-numeric:tabular-nums;font-size:1.15rem}
+/* Historical tree overview and optional detail. */
+main[data-view="futures"] > :is(.hero,#sync-status,.metrics) {
+  display: none;
+}
+
+main[data-view="futures"] #app {
+  max-width: 930px;
+  margin-inline: auto;
+  padding-top: 15px;
+}
+
+.historic-tree-heading {
+  margin-bottom: 16px;
+}
+
+.historic-tree-heading h1 {
+  margin: 0 0 8px;
+  font-size: clamp(2rem,4vw,3.3rem);
+}
+
+.historic-tree-heading p,
+.historical-country-tree p {
+  margin: 0;
+  text-align: start;
+  line-height: 1.5;
+  hyphens: none;
+}
+
+.historical-country-tree {
+  margin-bottom: 16px;
+}
+
+.historic-country-controls {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0,1fr));
+  gap: 10px;
+}
+
+.historic-country-controls label,
+.tree-source-bar label {
+  display: grid;
+  gap: 5px;
+  min-width: 0;
+  font-size: .79rem;
+  font-weight: 720;
+  color: #bcd6e4;
+}
+
+.historic-country-controls select,
+.tree-source-bar input {
+  min-width: 0;
+  min-height: 42px;
+  padding: 8px;
+  border-color: #48667b;
+}
+
+.historic-tree-summary {
+  margin: 15px 0 18px;
+  padding: 13px 15px;
+  border: 1px solid #365a6f;
+  border-radius: 9px;
+  background: #0c1b27;
+}
+
+.historic-tree-summary h2,
+.historic-branch-section h2 {
+  margin: 0 0 5px;
+  font-size: clamp(1.05rem,2vw,1.3rem);
+}
+
+.historic-tree-summary dl {
+  display: grid;
+  grid-template-columns: repeat(2,minmax(0,1fr));
+  gap: 14px;
+  margin: 8px 0 0;
+}
+
+.historic-tree-summary dt {
+  color: #b9cfdd;
+  font-size: .8rem;
+}
+
+.historic-tree-summary dd {
+  margin: 0;
+  color: var(--ink);
+  font-size: clamp(1.35rem,3vw,2rem);
+  font-weight: 770;
+  font-variant-numeric: tabular-nums;
+  line-height: 1.2;
+}
+
+.historic-branches,
+.historic-branch-group ul {
+  padding: 0;
+  list-style: none;
+}
+
+.historic-branches {
+  display: grid;
+  grid-template-columns: repeat(2,minmax(0,1fr));
+  gap: 12px;
+  margin: 10px 0 17px;
+}
+
+.historic-branch-group {
+  padding: 9px 10px 10px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--panel2);
+}
+
+.historic-branch-group > strong {
+  display: block;
+  margin-bottom: 5px;
+  font-size: .83rem;
+}
+
+.historic-branch-group ul {
+  display: grid;
+  gap: 4px;
+  margin: 0 0 0 3px;
+  padding-left: 11px;
+  border-left: 1px solid #4a6374;
+}
+
+.historic-branch {
+  position: relative;
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 7px;
+  padding: 3px 6px;
+  border-radius: 4px;
+  font-size: .8rem;
+  line-height: 1.35;
+}
+
+.historic-branch::before {
+  position: absolute;
+  top: 50%;
+  right: 100%;
+  width: 11px;
+  border-top: 1px solid #4a6374;
+  content: "";
+}
+
+.historic-branch.selected {
+  color: #c1eef6;
+  background: #173342;
+}
+
+.historic-branch strong {
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+
+.historic-branch-label {
+  font-size: .72rem;
+  font-weight: 700;
+}
+
+.historic-details {
+  border-top: 1px solid var(--line);
+}
+
+.historic-details summary {
+  padding: 10px 0;
+  cursor: pointer;
+  font-size: .88rem;
+  font-weight: 690;
+}
+
+.historic-details summary:focus-visible {
+  outline: 2px solid var(--blue);
+  outline-offset: 3px;
+}
+
+.historic-details[open] {
+  padding-bottom: 12px;
+}
+
+.historic-advanced-controls {
+  grid-template-columns: repeat(3,minmax(0,1fr));
+}
+
+.historical-country-tree .historic-source {
+  margin-top: 8px;
+  color: var(--muted);
+  font-size: .8rem;
+}
+
+@media (max-width: 600px) {
+  main[data-view="futures"] .primary-tabs {
+    display: grid;
+    grid-template-columns: repeat(4,auto);
+    justify-content: start;
+    gap: 5px;
+    margin: 10px 0 0;
+  }
+
+  main[data-view="futures"] .primary-tabs button {
+    padding-inline: 6px;
+    font-size: .73rem;
+  }
+
+  main[data-view="futures"] #app {
+    padding-top: 12px;
+  }
+
+  .historic-tree-heading {
+    margin-bottom: 12px;
+  }
+
+  .historic-tree-summary {
+    margin: 12px 0 14px;
+    padding: 10px 12px;
+  }
+
+  .historic-branch-section p {
+    font-size: .82rem;
+  }
+
+  .historic-branch-group {
+    padding: 7px 8px;
+  }
+
+  .historic-branches,
+  .historic-advanced-controls {
+    grid-template-columns: minmax(0,1fr);
+  }
+
+  .historic-branches {
+    gap: 8px;
+  }
+}
+
 .tree-source-bar{margin:16px 0 10px;border-top:1px solid #264153;padding-top:15px}
 .tree-source-bar p{color:#acc8d5;line-height:1.5}
 .tree-source-bar input{max-width:590px}
@@ -269,9 +488,6 @@ fieldset{border:0;padding:0;margin:0}.field{display:grid;gap:6px;margin:12px 0;f
 .synthetic-tree-details{margin-top:14px;border:1px solid #2a4354;border-radius:10px;padding:12px;background:#0a1621}
 .synthetic-tree-details>summary{cursor:pointer;color:#a9c8d8;padding:5px 3px;font-weight:650;font-size:.83rem}
 .synthetic-tree-details .science-markov-panel{margin-top:14px}
-@media(max-width:1150px){.historic-country-controls{grid-template-columns:repeat(3,minmax(0,1fr))}}
-@media(max-width:750px){.historic-country-controls{grid-template-columns:repeat(2,minmax(0,1fr))}.historic-state-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:410px){.historic-country-controls{grid-template-columns:1fr}}
 
 /* Prospective 2027: compact, accessible three-cohort evidence register. */
 .prospective-stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:16px 0}

@@ -9,7 +9,7 @@ import {validateProspectiveRegistry,renderProspectiveRegistry,ORIGINAL_SHA,ORIGI
 import {validateIssuedGEO2028,renderGEO2028,GEO2028_FORECAST_SHA} from "./prospective-2028.mjs";
 import {verifyFutureEvaluationContracts,renderFutureEvaluationContracts} from "./future-evaluation-register.mjs";
 import {scientificNeuralPanel,enableScientificNeural,scientificMarkovPanel,syntheticFourStateModel} from "./lab-renderers.mjs";
-import {renderHistoricalTree,acceptPublicCountryCatalogs,setCountrySourceError,getHistoricalCatalog} from "./main-country-tree.mjs";
+import {renderHistoricalTree,acceptPublicCountryCatalogs,setCountrySourceError,getHistoricalCatalog} from "./main-country-tree.mjs?v=020100d627ad";
 
 const $=id=>document.getElementById(id);
 const safe=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
@@ -17,13 +17,13 @@ const format=n=>typeof n==="number"&&Number.isFinite(n)?new Intl.NumberFormat("e
 const formatPct=n=>typeof n==="number"&&Number.isFinite(n)?format(n*100)+" %":"—";
 const groupViews={
  brief:[["brief","Inicio"]],
- predictions:[["financial","Observatorio financiero"],["dec2026","DEC2026 · 30/90 días"],["evaluationRegister","Evaluaciones futuras"],["registry2027","Registro real 2027"],["registry2028","GEO-2028 emitida"],["futures","Explorador"],["shadow2027","GEO-2027"]],
+ predictions:[["financial","Observatorio financiero"],["dec2026","DEC2026 · 30/90 días"],["evaluationRegister","Evaluaciones futuras"],["registry2027","Registro real 2027"],["registry2028","GEO-2028 emitida"],["futures","Árbol histórico"],["shadow2027","GEO-2027"]],
  research:[["questions","Preguntas útiles"],["archive","Archivo científico"],["overview","Mapa del proyecto"],["registry","Líneas y fuentes"],["science","Evidencia"],["operations","Registro"],["roadmap","Hitos"]],
  create:[["portfolio","Catálogo recuperado"],["ideas","Nuevas ideas"],["video","Estudio audiovisual"]]
 };
 const viewIds=new Set(Object.values(groupViews).flat().map(x=>x[0]));
 const viewToGroup=Object.fromEntries(Object.entries(groupViews).flatMap(([k,items])=>items.map(([id])=>[id,k])));
-const state={archive:null,projectCatalog:null,archiveTable:0,archiveQuery:"",archivePage:0,data:null,research:null,registryFilter:"todos",registryOutput:null,questionPriority:"P1",view:viewIds.has(new URLSearchParams(location.search).get("view"))?new URLSearchParams(location.search).get("view"):"brief",scenario:null,program:null,study:null,filter:"todos",ideas:[],flowState:"00",markovOrigin:2020,markovHorizon:6,markovQuestion:"atleast25",markovSelection:null,countryTreeOrigin:2020,countryTreeId:null,countryTreeModel:"country_shrinkage",countryTreeQuestion:"atleast25",countryTreeYear:null,countryTreeSelection:null,videoText:"",forecastCountryId:null,prospective2027:null,prospective2027Manifest:null,prospectiveRegistry:null,prospectiveCohort:"TODAS",prospectiveQuery:"",prospectivePage:0,prospective2028:null,prospective2028Manifest:null,prospective2028Query:"",prospective2028Order:"risk",prospective2028Page:0,futureEvaluationReport:null,financial:[],dec2026:null,dec2026Filters:{threshold:10,horizon:90,model:"pool_three",query:"",page:0,includeExcluded:false},busy:false};
+const state={archive:null,projectCatalog:null,archiveTable:0,archiveQuery:"",archivePage:0,data:null,research:null,registryFilter:"todos",registryOutput:null,questionPriority:"P1",view:viewIds.has(new URLSearchParams(location.search).get("view"))?new URLSearchParams(location.search).get("view"):"brief",scenario:null,program:null,study:null,filter:"todos",ideas:[],flowState:"00",markovOrigin:2020,markovHorizon:6,markovQuestion:"atleast25",markovSelection:null,countryTreeOrigin:2020,countryTreeId:null,countryTreeModel:"country_shrinkage",countryTreeQuestion:"atleast25",countryTreeYear:null,countryTreeSelection:null,countryTreeOptionsOpen:false,countryTreeGraphOpen:false,videoText:"",forecastCountryId:null,prospective2027:null,prospective2027Manifest:null,prospectiveRegistry:null,prospectiveCohort:"TODAS",prospectiveQuery:"",prospectivePage:0,prospective2028:null,prospective2028Manifest:null,prospective2028Query:"",prospective2028Order:"risk",prospective2028Page:0,futureEvaluationReport:null,financial:[],dec2026:null,dec2026Filters:{threshold:10,horizon:90,model:"pool_three",query:"",page:0,includeExcluded:false},busy:false};
 const section=(eyebrow,title,description)=>'<header class="section-head"><div class="eyebrow">'+safe(eyebrow)+'</div><h2>'+safe(title)+'</h2><p>'+safe(description)+'</p></header>';
 const box=(contents,extra="")=>'<article class="panel '+extra+'">'+contents+'</article>';
 const tag=(t,cls="")=>'<span class="tag '+cls+'">'+safe(t)+'</span>';
@@ -66,7 +66,7 @@ function renderBrief(){
  section("LECTURA RÁPIDA","Qué se puede explorar","Cada módulo tiene un propósito concreto y muestra los supuestos, las fuentes y las limitaciones de los ejemplos.")+
  cards([
  ["Registro real 2027","424 predicciones país-variable emitidas, tres objetivos distintos y cero resultados verificados.", "navigate","registry2027"],
- ["Árbol de futuros","Escenarios alternativos y supuestos explícitos. No son pronósticos.", "navigate","futures"],
+ ["Árbol histórico","Reconstrucción por país de transiciones de violencia estatal con datos revisados.", "navigate","futures"],
  ["Evidencia y modelos","Estudios retrospectivos reales separados de evaluaciones sintéticas.", "navigate","science"],
  ["Programa de investigación","Mapa de líneas, protocolo, hitos y bloqueos.", "navigate","overview"],
  ["Catálogo recuperado","Cuatro vertientes, tres aplicaciones y catorce relaciones en un registro histórico.", "navigate","portfolio"],
@@ -74,7 +74,8 @@ function renderBrief(){
  ])+syntheticWarning()+section("CRITERIOS","De la exploración a la evidencia","Qué deberá comprobarse antes de publicar datos o afirmaciones reales.")+methods();
 }
 function renderFutures(){
- return section("PREDICCIONES · EXPLORADOR","Árbol de predicciones","Escoge una sociedad, la pregunta que quieres calcular y el año. El árbol se actualiza automáticamente con datos oficiales de UCDP.")+
+ return '<header class="historic-tree-heading"><h1>Árbol histórico</h1>'+
+  '<p><strong>Reconstrucción histórica.</strong> El modelo se aplicó después, con datos revisados de violencia estatal.</p></header>'+
   renderHistoricalTree(state);
 }
 function renderShadow(){
@@ -820,16 +821,24 @@ function updateChart(){
 }
 let disposeScientificNeural=()=>{};
 function render(){
+ const app=$("app");
+ app.parentElement.dataset.view=state.view;
+ const options=$("tree-country-options"),graph=$("tree-country-graph");
+ if(options)state.countryTreeOptionsOpen=options.open;
+ if(graph)state.countryTreeGraphOpen=graph.open;
  const employmentResults=$("resultados-empleo");
  if(employmentResults)employmentResults.hidden=state.view!=="brief";
- if(!state.data)return;
+ if(!state.data){
+  if(state.view==="futures")app.innerHTML=renderFutures();
+  return;
+ }
  disposeScientificNeural();disposeScientificNeural=()=>{};
  const group=viewToGroup[state.view];
  document.querySelectorAll("[data-section]").forEach(button=>{
   const active=button.dataset.section===group;button.classList.toggle("active",active);button.setAttribute("aria-pressed",String(active));
  });
- const sub=$("subtabs");sub.replaceChildren();sub.hidden=group==="brief";
- if(group!=="brief")for(const [id,label] of groupViews[group]){
+ const sub=$("subtabs");sub.replaceChildren();sub.hidden=group==="brief"||state.view==="futures";
+ if(!sub.hidden)for(const [id,label] of groupViews[group]){
   const b=document.createElement("button");b.type="button";b.textContent=label;b.dataset.action="navigate";b.dataset.value=id;
   b.classList.toggle("active",state.view===id);sub.append(b);
  }
@@ -862,6 +871,7 @@ async function loadPublicTree(){
 }
 async function load(){
  if(state.busy)return;state.busy=true;$("refresh").disabled=true;$("sync-status").textContent="Validando el registro público…";
+ const treeRead=loadPublicTree();
  try{
   const catalogRead=loadProjectCatalog().then(data=>({available:true,data}))
     .catch(()=>({available:false,data:null}));
@@ -957,10 +967,10 @@ async function load(){
     "GEO · NEWCONF · ACD: 2027 verificado; GEO2028 no disponible o sin autenticar";
   if(state.dec2026)$("sync-status").textContent+=" · DEC2026: 1.304 país-escenarios experimentales, sin resolver";
   render();
-  await loadPublicTree();
+  await treeRead;
  }catch{
   $("sync-status").textContent="Fuente pública no disponible o inválida";
-  if(!state.data)$("app").innerHTML=msg("No se ha podido cargar el registro público. No se muestran resultados de respaldo inventados.");
+  if(!state.data&&state.view!=="futures")$("app").innerHTML=msg("No se ha podido cargar el registro público. No se muestran resultados de respaldo inventados.");
  }finally{state.busy=false;$("refresh").disabled=false;}
 }
 function makeVideo(){
@@ -1038,6 +1048,7 @@ $("app").addEventListener("change",event=>{
  render();
  const next=$("app").querySelector("[data-real-markov]");
  if(next&&key!=="countryTreeOrigin")next.scrollLeft=scroll;
+ $(input.id)?.focus({preventScroll:true});
 });
 $("app").addEventListener("change",event=>{
   const select=event.target.closest?.("[data-public-question]");
@@ -1072,7 +1083,11 @@ $("app").addEventListener("click",async event=>{
     const scroll=graphNode.closest("[data-real-markov]")?.scrollLeft||0;
     render();
     const next=$("app").querySelector("[data-real-markov]");
-    if(next)next.scrollLeft=scroll;
+    if(next){
+      next.scrollLeft=scroll;
+      const attribute=graphNode.dataset.fnode!==undefined?"data-fnode":"data-fedge";
+      next.querySelector(`[${attribute}="${pair.join(":")}"]`)?.focus({preventScroll:true});
+    }
     return;
   }
   const node=graphNode.dataset.fnode,edge=graphNode.dataset.fedge;
