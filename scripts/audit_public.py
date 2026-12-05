@@ -285,15 +285,6 @@ REPOSITORY |= {"scripts/resolve_fin_jan2027_early.py", ".github/workflows/fin-ja
 RELEASE |= {"src/financial-observatory.mjs", "data/forecast-fin-dic2026.json", "data/forecast-fin-dic2026-manifest.json", "data/forecast-fin-vol-dec2026.json", "data/forecast-fin-vol-dec2026-manifest.json", "data/forecast-fin-jan2027-early.json", "data/forecast-fin-jan2027-early-manifest.json"}
 REPOSITORY |= RELEASE | {"tests/financial-observatory.test.mjs"}
 
-# Original audiovisual assets reviewed for this release. Pin their bytes instead of
-# treating arbitrary binary media as readable repository text.
-APPROVED_MEDIA_SHA256 = {
-    "media/psicohistoria-en-menos-de-un-minuto.mp4": "5d8d8e33d95bb3b36758254d6bfcdee41bc613190efca6169ee7373f1fcca998",
-    "media/psicohistoria-portada.jpg": "60e08124b565ac44cb0ccbe69c1748932752fd99c78800cf3668afca4bfdbf19",
-}
-RELEASE |= APPROVED_MEDIA_SHA256.keys()
-REPOSITORY |= APPROVED_MEDIA_SHA256.keys()
-
 issues = []
 # Historical research cells must never be admitted to a public release.
 BLOCKED = {"data/scientific-workbook.json", "src/scientific-archive.mjs"}
@@ -317,8 +308,6 @@ class Links(HTMLParser):
         if tag in ("a","link","img","script"):
             u=a.get("href") or a.get("src")
             if u: self.references.append((tag, u))
-        elif tag == "video":
-            self.references.extend((tag, a[attr]) for attr in ("src", "poster") if a.get(attr))
 if (ROOT/"src/site.mjs").exists():
     site = (ROOT/"src/site.mjs").read_text(encoding="utf8")
     if re.search(r"scientific-workbook\\.json|scientificArchiveTable|verifyScientificArchive", site):
@@ -359,11 +348,6 @@ if (ROOT/"index.html").exists():
         else: issues.append("Unexpected link or source type")
 for path in sorted(files):
     if path not in REPOSITORY: continue
-    if path in APPROVED_MEDIA_SHA256:
-        if (contains_private_term(path, private_terms) or
-                hashlib.sha256((ROOT/path).read_bytes()).hexdigest() != APPROVED_MEDIA_SHA256[path]):
-            issues.append("Unapproved binary asset")
-        continue
     source=(ROOT/path).read_text(encoding="utf8")
     if contains_private_term(path+"\n"+source, private_terms):
         issues.append("Private disclosure guard rejected repository content")
