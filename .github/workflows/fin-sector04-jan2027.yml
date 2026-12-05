@@ -43,3 +43,5 @@ jobs:
           python-version: '3.12'
       - if: steps.registry.outputs.ready == 'true'
         run: python3 -B scripts/generate_fin_sector04_jan2027.py --candidate
+
+# Repeat source-only census before January 2027; candidate remains registry-gated.
