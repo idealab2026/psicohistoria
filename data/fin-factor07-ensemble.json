@@ -1,0 +1,597 @@
+{
+  "status": "EXPLORATORY_PROBABILITY_ENSEMBLES",
+  "source_sha256": "c8caf5c34e858c595d4cf8c7970707add704a613a0ce5bc6ddebc1efe19d59e3",
+  "primary_comparison": "U-R_M3",
+  "primary_block_years": 5,
+  "replay_audit": {
+    "inherited": {
+      "factor04": {
+        "strict_metrics": 14,
+        "m3_auc": {
+          "expected_exact": 0.5437457492426935,
+          "observed_exact": 0.5437457492426935,
+          "lower": 0.5436331951301394,
+          "upper": 0.5439102514071956,
+          "width": 0.00027705627705620905,
+          "strict_match": true
+        },
+        "probability_tie_tolerance": 1e-12
+      },
+      "factor05_deltas": {
+        "R_M3": {
+          "brier": 0,
+          "log_loss": 0,
+          "gross_active_horizon_return": 0
+        },
+        "E_M3": {
+          "brier": 0,
+          "log_loss": 0,
+          "gross_active_horizon_return": 0
+        },
+        "D_M3": {
+          "brier": 0,
+          "log_loss": 0,
+          "gross_active_horizon_return": -6.938893903907228e-18
+        },
+        "R_M0": {
+          "brier": 0,
+          "log_loss": 1.1102230246251565e-16,
+          "gross_active_horizon_return": -1.2661228486999553e-18
+        }
+      }
+    },
+    "factor06_deltas": {
+      "R_M3": {
+        "brier": 0,
+        "log_loss": 0,
+        "gross_active_horizon_return": 0
+      },
+      "E_M3": {
+        "brier": 0,
+        "log_loss": 0,
+        "gross_active_horizon_return": 0
+      },
+      "D_M3": {
+        "brier": 0,
+        "log_loss": 0,
+        "gross_active_horizon_return": 0
+      },
+      "R_M0": {
+        "brier": 0,
+        "log_loss": 0,
+        "gross_active_horizon_return": 0
+      }
+    },
+    "captured_vectors_verified": 1540
+  },
+  "independent_holdout": false,
+  "horizon_months": 12,
+  "results": {
+    "origins": 301,
+    "portfolio_origins": 7525,
+    "models": {
+      "R_M3": {
+        "brier": 0.25000638208060705,
+        "log_loss": 0.6933438275641659,
+        "auc": 0.5534078653958466,
+        "auc_tie_lower": 0.553000050619261,
+        "auc_tie_upper": 0.5536865180831372,
+        "auc_tie_midpoint": 0.5533432843511992,
+        "gross_active_horizon_return": 0.04867055173503207,
+        "brier_skill_vs_R_M0": 0.00028901912730450174
+      },
+      "E_M3": {
+        "brier": 0.2550450260890457,
+        "log_loss": 0.7039964063805828,
+        "auc": 0.5282567641356971,
+        "auc_tie_lower": 0.5282567641356971,
+        "auc_tie_upper": 0.5282567641356971,
+        "auc_tie_midpoint": 0.5282567641356971,
+        "gross_active_horizon_return": 0.019079716881950808,
+        "brier_skill_vs_R_M0": -0.019859217497792958
+      },
+      "D_M3": {
+        "brier": 0.2525707899014725,
+        "log_loss": 0.6987416423070926,
+        "auc": 0.552209898921351,
+        "auc_tie_lower": 0.552209898921351,
+        "auc_tie_upper": 0.552209898921351,
+        "auc_tie_midpoint": 0.552209898921351,
+        "gross_active_horizon_return": 0.047918524013961114,
+        "brier_skill_vs_R_M0": -0.00996538572676231
+      },
+      "R_M0": {
+        "brier": 0.2500786595965611,
+        "log_loss": 0.6933052420535674,
+        "auc": 0.5,
+        "auc_tie_lower": 0,
+        "auc_tie_upper": 1,
+        "auc_tie_midpoint": 0.5,
+        "gross_active_horizon_return": -1.8128868884118085e-18,
+        "brier_skill_vs_R_M0": 0
+      },
+      "U": {
+        "brier": 0.25142299008779234,
+        "log_loss": 0.6962696480439678,
+        "auc": 0.5470910286378334,
+        "auc_tie_lower": 0.5470910286378334,
+        "auc_tie_upper": 0.5470910286378334,
+        "auc_tie_midpoint": 0.5470910286378334,
+        "gross_active_horizon_return": 0.039944316427289045,
+        "brier_skill_vs_R_M0": -0.005375630585192637
+      },
+      "W60": {
+        "brier": 0.25147576230150065,
+        "log_loss": 0.6964594077403079,
+        "auc": 0.5553967803308237,
+        "auc_tie_lower": 0.5553967803308237,
+        "auc_tie_upper": 0.5553967803308237,
+        "auc_tie_midpoint": 0.5553967803308237,
+        "gross_active_horizon_return": 0.04969706582486296,
+        "brier_skill_vs_R_M0": -0.0055866530442598705
+      },
+      "C": {
+        "brier": 0.24912357519550157,
+        "log_loss": 0.6913885820430918,
+        "auc": 0.5470910286378334,
+        "auc_tie_lower": 0.5470910286378334,
+        "auc_tie_upper": 0.5470910286378334,
+        "auc_tie_midpoint": 0.5470910286378334,
+        "gross_active_horizon_return": 0.039944316427289045,
+        "brier_skill_vs_R_M0": 0.0038191359574636374
+      }
+    },
+    "W60_weights": {
+      "R_M3": {
+        "mean": 0.4098429353953648,
+        "min": 0.14697905648658938,
+        "max": 0.634641073443534
+      },
+      "E_M3": {
+        "mean": 0.30253073311773193,
+        "min": 0.007483981790315675,
+        "max": 0.6657254191327865
+      },
+      "D_M3": {
+        "mean": 0.28762633148690325,
+        "min": 0.16672773310291136,
+        "max": 0.38204788175734194
+      }
+    }
+  },
+  "periods": {
+    "1999-2004": {
+      "origins": 72,
+      "portfolio_origins": 1800,
+      "models": {
+        "R_M3": {
+          "brier": 0.24264205226604252,
+          "log_loss": 0.6784376411111622,
+          "auc": 0.6253337636854793,
+          "auc_tie_lower": 0.6253337636854793,
+          "auc_tie_upper": 0.6253337636854793,
+          "auc_tie_midpoint": 0.6253337636854793,
+          "gross_active_horizon_return": 0.075008951473846,
+          "brier_skill_vs_R_M0": 0.03226872972987438
+        },
+        "E_M3": {
+          "brier": 0.23445468049421553,
+          "log_loss": 0.6621700390387486,
+          "auc": 0.6646062207581815,
+          "auc_tie_lower": 0.6646062207581815,
+          "auc_tie_upper": 0.6646062207581815,
+          "auc_tie_midpoint": 0.6646062207581815,
+          "gross_active_horizon_return": 0.09408350584782622,
+          "brier_skill_vs_R_M0": 0.06492249114892401
+        },
+        "D_M3": {
+          "brier": 0.24404503617850168,
+          "log_loss": 0.6819432050590374,
+          "auc": 0.6374997079899041,
+          "auc_tie_lower": 0.6374997079899041,
+          "auc_tie_upper": 0.6374997079899041,
+          "auc_tie_midpoint": 0.6374997079899041,
+          "gross_active_horizon_return": 0.08624962188376327,
+          "brier_skill_vs_R_M0": 0.026673197582446018
+        },
+        "R_M0": {
+          "brier": 0.2507328839320374,
+          "log_loss": 0.6946154279569602,
+          "auc": 0.5,
+          "auc_tie_lower": 0,
+          "auc_tie_upper": 1,
+          "auc_tie_midpoint": 0.5,
+          "gross_active_horizon_return": -3.1321396094025683e-19,
+          "brier_skill_vs_R_M0": 0
+        },
+        "U": {
+          "brier": 0.23999172307130917,
+          "log_loss": 0.6733814544350611,
+          "auc": 0.6473262471914433,
+          "auc_tie_lower": 0.6473262471914433,
+          "auc_tie_upper": 0.6473262471914433,
+          "auc_tie_midpoint": 0.6473262471914433,
+          "gross_active_horizon_return": 0.09070588752358878,
+          "brier_skill_vs_R_M0": 0.04283905921027775
+        },
+        "W60": {
+          "brier": 0.24053561581664387,
+          "log_loss": 0.6745024779470004,
+          "auc": 0.6466670876781171,
+          "auc_tie_lower": 0.6466670876781171,
+          "auc_tie_upper": 0.6466670876781171,
+          "auc_tie_midpoint": 0.6466670876781171,
+          "gross_active_horizon_return": 0.08904460257710083,
+          "brier_skill_vs_R_M0": 0.040669847351006316
+        },
+        "C": {
+          "brier": 0.24321629828073718,
+          "log_loss": 0.6795356285020434,
+          "auc": 0.6473262471914433,
+          "auc_tie_lower": 0.6473262471914433,
+          "auc_tie_upper": 0.6473262471914433,
+          "auc_tie_midpoint": 0.6473262471914433,
+          "gross_active_horizon_return": 0.09070588752358878,
+          "brier_skill_vs_R_M0": 0.029978459679575353
+        }
+      },
+      "W60_weights": {
+        "R_M3": {
+          "mean": 0.4289109617054893,
+          "min": 0.32156205177281,
+          "max": 0.5344408674672534
+        },
+        "E_M3": {
+          "mean": 0.3471310862542112,
+          "min": 0.2225264266165897,
+          "max": 0.49175139731197853
+        },
+        "D_M3": {
+          "mean": 0.22395795204029956,
+          "min": 0.16672773310291136,
+          "max": 0.3315225486300616
+        }
+      }
+    },
+    "2005-2014": {
+      "origins": 120,
+      "portfolio_origins": 3000,
+      "models": {
+        "R_M3": {
+          "brier": 0.2565374941056285,
+          "log_loss": 0.7065763982485392,
+          "auc": 0.48806904764625353,
+          "auc_tie_lower": 0.48806904764625353,
+          "auc_tie_upper": 0.48806904764625353,
+          "auc_tie_midpoint": 0.48806904764625353,
+          "gross_active_horizon_return": 0.06001563854485744,
+          "brier_skill_vs_R_M0": -0.026140648038301517
+        },
+        "E_M3": {
+          "brier": 0.2585568530267742,
+          "log_loss": 0.7112615453356347,
+          "auc": 0.5154743645515705,
+          "auc_tie_lower": 0.5154743645515705,
+          "auc_tie_upper": 0.5154743645515705,
+          "auc_tie_midpoint": 0.5154743645515705,
+          "gross_active_horizon_return": 0.062034429025720185,
+          "brier_skill_vs_R_M0": -0.03421801029363425
+        },
+        "D_M3": {
+          "brier": 0.259024108313702,
+          "log_loss": 0.7116098028097205,
+          "auc": 0.49372880428395133,
+          "auc_tie_lower": 0.49372880428395133,
+          "auc_tie_upper": 0.49372880428395133,
+          "auc_tie_midpoint": 0.49372880428395133,
+          "gross_active_horizon_return": 0.05503929628817126,
+          "brier_skill_vs_R_M0": -0.03608701445070284
+        },
+        "R_M0": {
+          "brier": 0.2500022726865538,
+          "log_loss": 0.6931519526074051,
+          "auc": 0.5,
+          "auc_tie_lower": 0,
+          "auc_tie_upper": 1,
+          "auc_tie_midpoint": 0.5,
+          "gross_active_horizon_return": -4.511184539350103e-18,
+          "brier_skill_vs_R_M0": 0
+        },
+        "U": {
+          "brier": 0.2576637487910249,
+          "log_loss": 0.7089538374068706,
+          "auc": 0.5012727189749249,
+          "auc_tie_lower": 0.5012727189749249,
+          "auc_tie_upper": 0.5012727189749249,
+          "auc_tie_midpoint": 0.5012727189749249,
+          "gross_active_horizon_return": 0.06001563854485744,
+          "brier_skill_vs_R_M0": -0.0306456258262775
+        },
+        "W60": {
+          "brier": 0.25775481440509834,
+          "log_loss": 0.7091662626898613,
+          "auc": 0.5025717532739592,
+          "auc_tie_lower": 0.5025717532739592,
+          "auc_tie_upper": 0.5025717532739592,
+          "auc_tie_midpoint": 0.5025717532739592,
+          "gross_active_horizon_return": 0.06001563854485744,
+          "brier_skill_vs_R_M0": -0.031009884971183732
+        },
+        "C": {
+          "brier": 0.2516794715172228,
+          "log_loss": 0.6965196770640502,
+          "auc": 0.5012727189749249,
+          "auc_tie_lower": 0.5012727189749249,
+          "auc_tie_upper": 0.5012727189749249,
+          "auc_tie_midpoint": 0.5012727189749249,
+          "gross_active_horizon_return": 0.06001563854485744,
+          "brier_skill_vs_R_M0": -0.006708734335274746
+        }
+      },
+      "W60_weights": {
+        "R_M3": {
+          "mean": 0.2952071017591662,
+          "min": 0.14697905648658938,
+          "max": 0.40597047847868883
+        },
+        "E_M3": {
+          "mean": 0.43052752285546336,
+          "min": 0.30327173711026445,
+          "max": 0.6657254191327865
+        },
+        "D_M3": {
+          "mean": 0.27426537538537044,
+          "min": 0.1855613443686633,
+          "max": 0.33836492284914943
+        }
+      }
+    },
+    "2015-2024": {
+      "origins": 109,
+      "portfolio_origins": 2725,
+      "models": {
+        "R_M3": {
+          "brier": 0.2476806784443325,
+          "log_loss": 0.6886221481374821,
+          "auc": 0.5778298236811459,
+          "auc_tie_lower": 0.5767036562705747,
+          "auc_tie_upper": 0.5785993141295354,
+          "auc_tie_midpoint": 0.577651485200055,
+          "gross_active_horizon_return": 0.018782705878393112,
+          "brier_skill_vs_R_M0": 0.008208559903554069
+        },
+        "E_M3": {
+          "brier": 0.26477975682574617,
+          "log_loss": 0.7236265143989851,
+          "auc": 0.45226343453272755,
+          "auc_tie_lower": 0.45226343453272755,
+          "auc_tie_upper": 0.45226343453272755,
+          "auc_tie_midpoint": 0.45226343453272755,
+          "gross_active_horizon_return": -0.07775366167580475,
+          "brier_skill_vs_R_M0": -0.06026153505395726
+        },
+        "D_M3": {
+          "brier": 0.2510979097050171,
+          "log_loss": 0.6956710755322724,
+          "auc": 0.5602545328988934,
+          "auc_tie_lower": 0.5602545328988934,
+          "auc_tie_upper": 0.5602545328988934,
+          "auc_tie_midpoint": 0.5602545328988934,
+          "gross_active_horizon_return": 0.014759517412759533,
+          "brier_skill_vs_R_M0": -0.0054751102739671875
+        },
+        "R_M0": {
+          "brier": 0.2497306070924014,
+          "log_loss": 0.6926085571773765,
+          "auc": 0.5,
+          "auc_tie_lower": 0,
+          "auc_tie_upper": 1,
+          "auc_tie_midpoint": 0.5,
+          "gross_active_horizon_return": 1.6710638988767409e-19,
+          "brier_skill_vs_R_M0": 0
+        },
+        "U": {
+          "brier": 0.2521033587189748,
+          "log_loss": 0.6974242096613344,
+          "auc": 0.5313227848184675,
+          "auc_tie_lower": 0.5313227848184675,
+          "auc_tie_upper": 0.5313227848184675,
+          "auc_tie_midpoint": 0.5313227848184675,
+          "gross_active_horizon_return": -0.015683131031809933,
+          "brier_skill_vs_R_M0": -0.009501244778119977
+        },
+        "W60": {
+          "brier": 0.25178956316827095,
+          "log_loss": 0.6969738696776633,
+          "auc": 0.5532641300355817,
+          "auc_tie_lower": 0.5532641300355817,
+          "auc_tie_upper": 0.5532641300355817,
+          "auc_tie_midpoint": 0.5532641300355817,
+          "gross_active_horizon_return": 0.012346135801372454,
+          "brier_skill_vs_R_M0": -0.008244708567531456
+        },
+        "C": {
+          "brier": 0.2502117988584051,
+          "log_loss": 0.6935691439920872,
+          "auc": 0.5313227848184675,
+          "auc_tie_lower": 0.5313227848184675,
+          "auc_tie_upper": 0.5313227848184675,
+          "auc_tie_midpoint": 0.5313227848184675,
+          "gross_active_horizon_return": -0.015683131031809933,
+          "brier_skill_vs_R_M0": -0.0019268433757726466
+        }
+      },
+      "W60_weights": {
+        "R_M3": {
+          "mean": 0.5234521293588039,
+          "min": 0.3264776567525126,
+          "max": 0.634641073443534
+        },
+        "E_M3": {
+          "mean": 0.13215605243558265,
+          "min": 0.007483981790315675,
+          "max": 0.35110595980275755
+        },
+        "D_M3": {
+          "mean": 0.3443918182056133,
+          "min": 0.2910439351763495,
+          "max": 0.38204788175734194
+        }
+      }
+    }
+  },
+  "january_nonoverlapping_sensitivity": {
+    "origins": 26,
+    "portfolio_origins": 650,
+    "models": {
+      "R_M3": {
+        "brier": 0.24948456521226875,
+        "log_loss": 0.692322576316639,
+        "auc": 0.5557275850092592,
+        "auc_tie_lower": 0.5557275850092592,
+        "auc_tie_upper": 0.5557275850092592,
+        "auc_tie_midpoint": 0.5557275850092592,
+        "gross_active_horizon_return": 0.061276308396954866,
+        "brier_skill_vs_R_M0": 0.0014007268356516223
+      },
+      "E_M3": {
+        "brier": 0.25331411933572995,
+        "log_loss": 0.7005179712193388,
+        "auc": 0.5330820361137103,
+        "auc_tie_lower": 0.5330820361137103,
+        "auc_tie_upper": 0.5330820361137103,
+        "auc_tie_midpoint": 0.5330820361137103,
+        "gross_active_horizon_return": 0.010328722818746649,
+        "brier_skill_vs_R_M0": -0.013927636107274877
+      },
+      "D_M3": {
+        "brier": 0.25260987203005464,
+        "log_loss": 0.6989428838988674,
+        "auc": 0.5519015712793993,
+        "auc_tie_lower": 0.5519015712793993,
+        "auc_tie_upper": 0.5519015712793993,
+        "auc_tie_midpoint": 0.5519015712793993,
+        "gross_active_horizon_return": 0.06179369457956704,
+        "brier_skill_vs_R_M0": -0.011108780972982624
+      },
+      "R_M0": {
+        "brier": 0.24983451512207225,
+        "log_loss": 0.6928167772780779,
+        "auc": 0.5,
+        "auc_tie_lower": 0,
+        "auc_tie_upper": 1,
+        "auc_tie_midpoint": 0.5,
+        "gross_active_horizon_return": -8.940497914649699e-18,
+        "brier_skill_vs_R_M0": 0
+      },
+      "U": {
+        "brier": 0.2506622569397296,
+        "log_loss": 0.6948094870149273,
+        "auc": 0.5499835854191057,
+        "auc_tie_lower": 0.5499835854191057,
+        "auc_tie_upper": 0.5499835854191057,
+        "auc_tie_midpoint": 0.5499835854191057,
+        "gross_active_horizon_return": 0.04666886252941657,
+        "brier_skill_vs_R_M0": -0.0033131603823950417
+      },
+      "W60": {
+        "brier": 0.25084334496299504,
+        "log_loss": 0.6952777025341401,
+        "auc": 0.5609496599428726,
+        "auc_tie_lower": 0.5609496599428726,
+        "auc_tie_upper": 0.5609496599428726,
+        "auc_tie_midpoint": 0.5609496599428726,
+        "gross_active_horizon_return": 0.06169870023717122,
+        "brier_skill_vs_R_M0": -0.0040379922703228655
+      },
+      "C": {
+        "brier": 0.248600291028334,
+        "log_loss": 0.6903492209298713,
+        "auc": 0.5499835854191057,
+        "auc_tie_lower": 0.5499835854191057,
+        "auc_tie_upper": 0.5499835854191057,
+        "auc_tie_midpoint": 0.5499835854191057,
+        "gross_active_horizon_return": 0.04666886252941657,
+        "brier_skill_vs_R_M0": 0.0049401664663314415
+      }
+    },
+    "W60_weights": {
+      "R_M3": {
+        "mean": 0.4095646190041172,
+        "min": 0.14705841421402033,
+        "max": 0.627378507283404
+      },
+      "E_M3": {
+        "mean": 0.3002016125319625,
+        "min": 0.00919189782187161,
+        "max": 0.6657254191327865
+      },
+      "D_M3": {
+        "mean": 0.2902337684639202,
+        "min": 0.17005262205649918,
+        "max": 0.38112652581847883
+      }
+    }
+  },
+  "paired_brier_difference_bootstrap95": {
+    "3": {
+      "U-R_M3": [
+        -0.002855253119108247,
+        0.006273702985862809
+      ],
+      "W60-R_M3": [
+        -0.001295884783200258,
+        0.004275645756452341
+      ],
+      "C-R_M3": [
+        -0.005673761447836578,
+        0.004420033923082298
+      ],
+      "U-R_M0": [
+        -0.007100816688518472,
+        0.00879536546860827
+      ],
+      "W60-R_M0": [
+        -0.007461282792679739,
+        0.009705060424919726
+      ],
+      "C-R_M0": [
+        -0.005325094863439738,
+        0.002873716309347791
+      ]
+    },
+    "5": {
+      "U-R_M3": [
+        -0.002648255041206019,
+        0.0060565951930698966
+      ],
+      "W60-R_M3": [
+        -0.0015668993029240592,
+        0.00446386660481294
+      ],
+      "C-R_M3": [
+        -0.005141332103532986,
+        0.003943169704013637
+      ],
+      "U-R_M0": [
+        -0.007923348845663961,
+        0.008481271515096893
+      ],
+      "W60-R_M0": [
+        -0.007933718182723018,
+        0.00915471519127416
+      ],
+      "C-R_M0": [
+        -0.005849853084402828,
+        0.0028049934051930154
+      ]
+    }
+  },
+  "new_forecasts": 0,
+  "modified_forecasts": 0,
+  "provenance": {
+    "run_id": 47440071022,
+    "job_id": 145415190511,
+    "head_sha": "8d9f8ed9aa874a28664f1de9fd4e4957b46ecb61"
+  }
+}
