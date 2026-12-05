@@ -282,6 +282,9 @@ REPOSITORY |= {".github/workflows/fin-jan2027-early-immutable.yml"}
 
 REPOSITORY |= {"scripts/resolve_fin_jan2027_early.py", ".github/workflows/fin-jan2027-resolution.yml"}
 
+RELEASE |= {"src/financial-observatory.mjs", "data/forecast-fin-dic2026.json", "data/forecast-fin-dic2026-manifest.json", "data/forecast-fin-vol-dec2026.json", "data/forecast-fin-vol-dec2026-manifest.json", "data/forecast-fin-jan2027-early.json", "data/forecast-fin-jan2027-early-manifest.json"}
+REPOSITORY |= RELEASE | {"tests/financial-observatory.test.mjs"}
+
 issues = []
 # Historical research cells must never be admitted to a public release.
 BLOCKED = {"data/scientific-workbook.json", "src/scientific-archive.mjs"}
@@ -335,7 +338,7 @@ if (ROOT/"index.html").exists():
         if url.startswith("https://"):
             if not (url.startswith("https://idealab2026.github.io/") or url.startswith("https://github.com/idealab2026/")):
                 issues.append("Non-institutional external link")
-        elif url in ("./?view=futures","./?view=shadow2027","./?view=registry2027","./?view=dec2026"): continue
+        elif url in ("./?view=futures","./?view=shadow2027","./?view=registry2027","./?view=dec2026","./?view=financial"): continue
         elif url.startswith("./"):
             if url[2:].split("?",1)[0] not in RELEASE or ("?" in url and not re.fullmatch(r"v=[a-f0-9]{12}",url.split("?",1)[1])): issues.append("Dependency not on release allowlist")
         else: issues.append("Unexpected link or source type")
