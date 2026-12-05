@@ -1,0 +1,21 @@
+name: FIN-JAN2027 early immutable publication audit
+on:
+  push:
+    branches:
+      - 'research/fin-jan2027-early'
+    paths:
+      - 'data/forecast-fin-jan2027-early*.json'
+      - 'scripts/audit_fin_jan2027_early_issuance.py'
+      - '.github/workflows/fin-jan2027-early-immutable.yml'
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          python3 -B scripts/audit_fin_dic2026_issuance.py
+          python3 -B scripts/audit_fin_vol_dec2026_issuance.py
+          python3 -B scripts/audit_fin_jan2027_early_issuance.py
