@@ -44,7 +44,7 @@
       ],
       "block_years": 3,
       "origins": 416,
-      "portfolio_origins": 10400,
+      "portfolio_origins": null,
       "horizon_months": 1,
       "start": "1990-05",
       "end": "2024-12",
@@ -54,7 +54,8 @@
         "commit": "e20123b395c274c492d8acb2cbf4b90bed997a92",
         "blob": "59c9718f084fd70e43f1dd07744b2fbe5bd36dae",
         "run_id": 47212668281
-      }
+      },
+      "observation_note": "416 rentabilidades mensuales agregadas para la regresión FF4; no 10.400 observaciones independientes."
     },
     {
       "id": "FIN-FACTOR-03",
