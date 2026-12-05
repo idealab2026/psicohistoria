@@ -1,0 +1,25 @@
+name: FIN-JAN2027 immutable outcome resolution gates
+on:
+  push:
+    branches:
+      - 'research/fin-jan2027-resolution'
+    paths:
+      - 'scripts/resolve_fin_jan2027_early.py'
+      - '.github/workflows/fin-jan2027-resolution.yml'
+permissions:
+  contents: read
+jobs:
+  synthetic:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          python3 -B scripts/audit_fin_dic2026_issuance.py
+          python3 -B scripts/audit_fin_vol_dec2026_issuance.py
+          python3 -B scripts/audit_fin_jan2027_early_issuance.py
+          python3 -B scripts/resolve_fin_dec2026.py --self-test
+          python3 -B scripts/resolve_fin_jan2027_early.py --self-test
