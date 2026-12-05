@@ -270,6 +270,8 @@ REPOSITORY |= {
     ".github/workflows/candidate-30-90-day-asof.yml",
 }
 
+REPOSITORY |= {"scripts/resolve_fin_dec2026.py", ".github/workflows/fin-dec2026-resolution.yml"}
+
 issues = []
 # Historical research cells must never be admitted to a public release.
 BLOCKED = {"data/scientific-workbook.json", "src/scientific-archive.mjs"}
