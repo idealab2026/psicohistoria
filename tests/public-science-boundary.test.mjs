@@ -47,3 +47,17 @@ test("Predictive tree links to local country comparison without publishing priva
  assert.match(site,/Reconstrucción histórica\.<\/strong> El modelo se aplicó después, con datos revisados/);
  assert.doesNotMatch(controller,/fetch\(|XMLHttpRequest|sendBeacon/);
 });
+
+test("Home links evaluated employment cases, unresolved cohorts and the historical tree separately",async()=>{
+ const html=await readFile(path("index.html"),"utf8");
+ const overview=html.match(/<section id="home-overview"[\s\S]*?<\/section>/)?.[0];
+ assert.ok(overview);
+ const headings=[...overview.matchAll(/<h2>([^<]+)<\/h2>/g)].map(match=>match[1]);
+ assert.deepEqual(headings,["Evaluadas","Pendientes","Árbol histórico"]);
+ for(const target of ["#resultados-empleo","./?view=evaluationRegister","./?view=dec2026","./?view=financial","./?view=futures"]){
+  assert.ok(overview.includes('href="'+target+'"'),target);
+ }
+ assert.match(overview,/Paro de noviembre/);
+ assert.match(overview,/Piloto ICSA en pausa/);
+ assert.match(html,/<section id="resultados-empleo"[^>]+data-home-only/);
+});

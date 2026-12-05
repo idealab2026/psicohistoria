@@ -563,10 +563,114 @@ main[data-view="futures"] #app {
 @media(max-width:1060px){.future-eval-cohorts{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:720px){.future-eval-cohorts{grid-template-columns:1fr}.future-eval-card p{min-height:0}.future-eval-table td::before{flex-basis:90px}.future-eval-table td strong{overflow-wrap:anywhere}}
 
-/* Resumen de las dos evaluaciones de empleo. */
-.hero:has(.employment-results:not([hidden])) {
-  padding-block: clamp(24px, 3vw, 42px) 25px;
+/* Portada del laboratorio. */
+main[data-view="brief"] > :is(#sync-status,.metrics),
+main[data-view="brief"] .hero :is(.hero-secondary,.orbital),
+.home-overview[hidden] {
+  display: none;
 }
+
+main[data-view="brief"] .hero {
+  min-height: 0;
+  padding-block: clamp(21px,4vw,47px) 0;
+  border-bottom: 0;
+}
+
+main[data-view="brief"] .hero h1 {
+  margin: 0;
+}
+
+main[data-view="brief"] .home-lead {
+  margin: 8px 0 20px;
+  text-align: start;
+  hyphens: none;
+}
+
+.home-overview {
+  display: grid;
+  grid-template-columns: minmax(0,1.15fr) minmax(0,1fr) minmax(0,.8fr);
+  border-block: 1px solid var(--line);
+}
+
+.home-status {
+  min-width: 0;
+  padding: clamp(14px,2.1vw,24px);
+}
+
+.home-status:first-child {
+  padding-inline-start: 0;
+}
+
+.home-status + .home-status {
+  border-inline-start: 1px solid var(--line);
+}
+
+.home-status h2 {
+  margin: 0 0 8px;
+  font-size: clamp(1.13rem,2vw,1.45rem);
+  letter-spacing: -.025em;
+}
+
+.home-status ul {
+  display: grid;
+  gap: 5px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.home-status p,
+.home-status li {
+  margin: 0;
+  color: #bac6d0;
+  font-size: .9rem;
+  line-height: 1.48;
+  text-align: start;
+  hyphens: none;
+}
+
+.home-status li strong {
+  color: var(--ink);
+}
+
+.home-status .home-status-note {
+  margin-top: 6px;
+  color: var(--muted);
+  font-size: .83rem;
+}
+
+.home-status > a {
+  display: inline-block;
+  margin-top: 8px;
+  font-size: .9rem;
+  font-weight: 720;
+}
+
+main[data-view="brief"] #app {
+  min-height: 0;
+  padding-top: 5px;
+}
+
+.home-research h2 {
+  font-size: 1.22rem;
+}
+
+@media (max-width: 700px) {
+  .home-overview {
+    grid-template-columns: minmax(0,1fr);
+  }
+
+  .home-status {
+    padding: 13px 0;
+  }
+
+  .home-status + .home-status {
+    border-inline-start: 0;
+    border-block-start: 1px solid var(--line);
+  }
+}
+
+/* Comparación de las dos evaluaciones de empleo. */
 
 .employment-results {
   margin: 20px 0 16px;
@@ -674,15 +778,6 @@ main[data-view="futures"] #app {
 }
 
 @media (max-width: 700px) {
-  .hero:has(.employment-results:not([hidden])) .orbital {
-    display: none;
-  }
-
-  .hero:has(.employment-results:not([hidden])) .hero-lead {
-    text-align: start;
-    hyphens: none;
-  }
-
   .employment-comparisons {
     grid-template-columns: minmax(0, 1fr);
     gap: 10px;

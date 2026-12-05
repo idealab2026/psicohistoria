@@ -57,21 +57,12 @@ function renderArchive(){
  ' categorías · '+counts+' registros históricos inventariados. Acceso al contenido íntegro restringido a entornos autorizados.</p>';
 }
 function renderBrief(){
- const d=state.data;
- const ready=d.milestones.filter(x=>x.state==="verificado").length;
- return section("INICIO · ESTADO PÚBLICO","Próximos pasos y resultados","Preparar, publicar y demostrar utilidad son hitos distintos. La sección Evidencia incluye estudios reales retrospectivos; otras vistas utilizan muestras sintéticas y no acreditan capacidad prospectiva.")+
- scientificNeuralPanel(d.programs,state.program)+
- box('<div class="item-row wrap"><div><h3>Registro público experimental</h3><p>Tres emisiones reales GEO, NEWCONF y ACD con resultados 2027 aún desconocidos; demostraciones sintéticas separadas.</p></div>'+tag("3 cohortes 2027 · sin resultados","alert")+'</div>'+
- '<div class="section-grid three"><div><div class="card-number">'+d.programs.length+'</div><div class="tiny">Líneas de estudio</div></div><div><div class="card-number">'+ready+'/'+d.milestones.length+'</div><div class="tiny">Pasos técnicos verificados</div></div><div><div class="card-number">3</div><div class="tiny">Cohortes prospectivas emitidas · sin evaluar</div></div></div>','highlight')+
- section("LECTURA RÁPIDA","Qué se puede explorar","Cada módulo tiene un propósito concreto y muestra los supuestos, las fuentes y las limitaciones de los ejemplos.")+
- cards([
- ["Registro real 2027","424 predicciones país-variable emitidas, tres objetivos distintos y cero resultados verificados.", "navigate","registry2027"],
- ["Árbol histórico","Reconstrucción por país de transiciones de violencia estatal con datos revisados.", "navigate","futures"],
- ["Evidencia y modelos","Estudios retrospectivos reales separados de evaluaciones sintéticas.", "navigate","science"],
- ["Programa de investigación","Mapa de líneas, protocolo, hitos y bloqueos.", "navigate","overview"],
- ["Catálogo recuperado","Cuatro vertientes, tres aplicaciones y catorce relaciones en un registro histórico.", "navigate","portfolio"],
- ["Crear investigaciones","Conectar hipótesis y preparar ideas y guiones locales.", "navigate","ideas"]
- ])+syntheticWarning()+section("CRITERIOS","De la exploración a la evidencia","Qué deberá comprobarse antes de publicar datos o afirmaciones reales.")+methods();
+ return '<nav class="home-research" aria-labelledby="home-research-title">'+
+ '<h2 id="home-research-title">Explorar el laboratorio</h2><div class="button-group">'+
+ [["Programa de investigación","overview"],["Evidencia y modelos","science"],
+  ["Archivo científico","archive"],["Catálogo de proyectos","portfolio"]]
+  .map(([label,view])=>button(label,"navigate",view)).join("")+
+ '</div></nav>';
 }
 function renderFutures(){
  return '<header class="historic-tree-heading"><h1>Árbol histórico</h1>'+
@@ -826,8 +817,7 @@ function render(){
  const options=$("tree-country-options"),graph=$("tree-country-graph");
  if(options)state.countryTreeOptionsOpen=options.open;
  if(graph)state.countryTreeGraphOpen=graph.open;
- const employmentResults=$("resultados-empleo");
- if(employmentResults)employmentResults.hidden=state.view!=="brief";
+ document.querySelectorAll("[data-home-only]").forEach(element=>{element.hidden=state.view!=="brief";});
  if(!state.data){
   if(state.view==="futures")app.innerHTML=renderFutures();
   return;
@@ -842,7 +832,7 @@ function render(){
   const b=document.createElement("button");b.type="button";b.textContent=label;b.dataset.action="navigate";b.dataset.value=id;
   b.classList.toggle("active",state.view===id);sub.append(b);
  }
- const views={financial:()=>renderFinancial(state.financial),dec2026:()=>renderDEC2026(state.dec2026,state.dec2026Filters),archive:renderArchive,brief:()=>button("Ver estructura del archivo científico","navigate","archive")+renderBrief(),evaluationRegister:()=>renderFutureEvaluationContracts(state.futureEvaluationReport,state.prospectiveRegistry,state.prospective2028,state.prospective2028Manifest),registry2027:()=>renderProspectiveRegistry(state.prospectiveRegistry,{cohort:state.prospectiveCohort,query:state.prospectiveQuery,page:state.prospectivePage}),registry2028:()=>renderGEO2028(state.prospective2028,state.prospective2028Manifest,state.prospectiveRegistry,{query:state.prospective2028Query,order:state.prospective2028Order,page:state.prospective2028Page}),futures:renderFutures,shadow2027:()=>renderProspectiveNewconf2027()+renderShadow(),overview:renderOverview,
+ const views={financial:()=>renderFinancial(state.financial),dec2026:()=>renderDEC2026(state.dec2026,state.dec2026Filters),archive:renderArchive,brief:renderBrief,evaluationRegister:()=>renderFutureEvaluationContracts(state.futureEvaluationReport,state.prospectiveRegistry,state.prospective2028,state.prospective2028Manifest),registry2027:()=>renderProspectiveRegistry(state.prospectiveRegistry,{cohort:state.prospectiveCohort,query:state.prospectiveQuery,page:state.prospectivePage}),registry2028:()=>renderGEO2028(state.prospective2028,state.prospective2028Manifest,state.prospectiveRegistry,{query:state.prospective2028Query,order:state.prospective2028Order,page:state.prospective2028Page}),futures:renderFutures,shadow2027:()=>renderProspectiveNewconf2027()+renderShadow(),overview:renderOverview,
   science:renderScience,questions:renderUsefulQuestions,registry:renderResearchRegistry,operations:renderOperations,roadmap:renderRoadmap,
   portfolio:()=>renderHistoricalProjectPortfolio(state.projectCatalog),ideas:renderIdeas,video:renderVideo};
  $("app").innerHTML=views[state.view]();
