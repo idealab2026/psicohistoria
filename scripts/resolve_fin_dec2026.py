@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """FIN-DEC2026-RESOLUTION: reviewed first release only; never edits issuance."""
-import argparse,csv,hashlib,io,json,math,re,zipfile
+import argparse,csv,hashlib,io,json,math,re,zipfile,sys
+from contextlib import redirect_stdout
 from datetime import datetime,timezone
 from pathlib import Path
 from urllib.parse import urlparse
@@ -83,7 +84,8 @@ def score_daily(value,forecasts):
 
 def resolve(kind,raw,reg,now):
     registry_gate(kind,reg,raw,now)
-    audit_month.run() if kind=="monthly" else audit_daily.run()
+    with redirect_stdout(sys.stderr):
+        audit_month.run() if kind=="monthly" else audit_daily.run()
     d=json.loads((ROOT/FILES[kind]).read_bytes())
     if kind=="monthly":
         v,member=monthly.parse(raw,reg["last_month"])
