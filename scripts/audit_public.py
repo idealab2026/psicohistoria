@@ -285,6 +285,9 @@ REPOSITORY |= {"scripts/resolve_fin_jan2027_early.py", ".github/workflows/fin-ja
 RELEASE |= {"src/financial-observatory.mjs", "data/forecast-fin-dic2026.json", "data/forecast-fin-dic2026-manifest.json", "data/forecast-fin-vol-dec2026.json", "data/forecast-fin-vol-dec2026-manifest.json", "data/forecast-fin-jan2027-early.json", "data/forecast-fin-jan2027-early-manifest.json"}
 REPOSITORY |= RELEASE | {"tests/financial-observatory.test.mjs"}
 
+RELEASE |= {"src/financial-evidence.mjs", "data/fin-factor-evidence.json"}
+REPOSITORY |= RELEASE | {"tests/financial-evidence.test.mjs"}
+
 issues = []
 # Historical research cells must never be admitted to a public release.
 BLOCKED = {"data/scientific-workbook.json", "src/scientific-archive.mjs"}
