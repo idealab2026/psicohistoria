@@ -324,6 +324,8 @@ REPOSITORY |= {"scripts/experiment_fin_factor07_ensemble.py", ".github/workflows
 
 REPOSITORY |= {"data/fin-factor07-ensemble.json"}
 
+REPOSITORY |= {"scripts/experiment_fin_factor08_calibration.py", ".github/workflows/fin-factor08-calibration.yml"}
+
 issues = []
 # Historical research cells must never be admitted to a public release.
 BLOCKED = {"data/scientific-workbook.json", "src/scientific-archive.mjs"}
