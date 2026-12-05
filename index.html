@@ -5,7 +5,7 @@
 <meta name="theme-color" content="#060b11"><meta name="color-scheme" content="dark">
 <meta name="description" content="Psicohistoria · Laboratorio público de IDEA LAB para el estudio de fenómenos sociales, escenarios y pronósticos sometidos a verificación.">
 <meta property="og:title" content="Psicohistoria | IDEA LAB">
-<link rel="icon" type="image/svg+xml" href="./favicon.svg?v=2153cbbf892e"><link rel="stylesheet" href="./styles.css?v=a06720261113">
+<link rel="icon" type="image/svg+xml" href="./favicon.svg?v=2153cbbf892e"><link rel="stylesheet" href="./styles.css?v=12efe7c7a7ec">
 <title>Psicohistoria · IDEA LAB</title>
 
 </head>
@@ -23,6 +23,39 @@
         <div class="eyebrow">LABORATORIO CIENTÍFICO <span class="small-dot"></span> INVESTIGACIÓN EN CURSO</div>
         <h1 id="hero-title">PSICOHISTORIA</h1>
         <p class="hero-lead">¿Podemos anticipar fenómenos sociales? Investigación, hipótesis y evaluación separadas de las afirmaciones que aún requieren demostración.</p>
+        <section id="resultados-empleo" class="employment-results" aria-labelledby="employment-results-title">
+          <h2 id="employment-results-title">Resultados de empleo en EE. UU.</h2>
+          <div class="employment-comparisons">
+            <article aria-labelledby="employment-unemployment-title">
+              <h3 id="employment-unemployment-title">Paro de noviembre de 2026</h3>
+              <p class="employment-outcome"><strong>4,0 %</strong> <span>Por debajo del umbral del 4,4 %</span></p>
+              <p class="employment-verdict"><strong>Persistencia</strong> obtuvo menos error.</p>
+              <table aria-labelledby="employment-unemployment-title">
+                <thead><tr><th scope="col">Método</th><th scope="col">Probabilidad</th><th scope="col">Brier</th></tr></thead>
+                <tbody>
+                  <tr><th scope="row">Frecuencia histórica</th><td>15 %</td><td>0,0225</td></tr>
+                  <tr><th scope="row">Persistencia (ref.)</th><td>0 %</td><td><strong>0,0000</strong></td></tr>
+                </tbody>
+              </table>
+              <a href="https://www.bls.gov/news.release/archives/empsit_12042026.htm">BLS · <time datetime="2026-12-04">4 dic 2026</time></a>
+            </article>
+            <article aria-labelledby="employment-icsa-title">
+              <h3 id="employment-icsa-title">Solicitudes de desempleo (ICSA)</h3>
+              <p class="employment-outcome"><strong>200.000</strong> <span>Por encima del umbral de 199.000</span></p>
+              <p class="employment-verdict"><strong>Frecuencia histórica</strong> obtuvo menos error.</p>
+              <table aria-labelledby="employment-icsa-title">
+                <thead><tr><th scope="col">Método</th><th scope="col">Probabilidad</th><th scope="col">Brier</th></tr></thead>
+                <tbody>
+                  <tr><th scope="row">Frecuencia histórica</th><td>20,98 %</td><td><strong>0,6244</strong></td></tr>
+                  <tr><th scope="row">Persistencia (ref.)</th><td>0 %</td><td>1,0000</td></tr>
+                </tbody>
+              </table>
+              <a href="https://oui.doleta.gov/press/2026/111226.pdf">DOL · <time datetime="2026-11-12">12 nov 2026</time></a>
+              <span class="employment-period"> · Semana del <time datetime="2026-11-07">7 nov</time></span>
+            </article>
+          </div>
+          <p class="employment-note">Un Brier menor indica menos error. Cada comparación usa un solo desenlace. El piloto ICSA sigue en pausa.</p>
+        </section>
         <p><a class="pill" href="./?view=financial">Observatorio financiero →</a> <a class="pill" href="./?view=dec2026">DEC2026 · 30/90 días →</a> <a class="pill" href="./?view=registry2027" aria-label="Consultar las tres cohortes prospectivas de 2027">Registro real 2027 →</a> <a class="pill" href="./?view=futures" aria-label="Explorar arbol histórico retrospectivo">Árbol histórico →</a></p>
         <div class="pills"><span class="pill"><i class="signal"></i> EVIDENCIA HISTÓRICA · EMISIÓN 2027</span><span class="pill subdued" id="as-of">Verificando registro prospectivo 2027…</span></div>
       </div>
@@ -39,7 +72,7 @@
       <article class="metric"><span>ESTUDIOS METODOLÓGICOS</span><strong id="count-studies">—</strong><small>Protocolos sintéticos</small></article>
       <article class="metric"><span>MODELOS DE REFERENCIA</span><strong id="count-models">—</strong><small>Ejemplos comparables</small></article>
       <article class="metric"><span>INSCRIPCIONES HISTÓRICAS</span><strong id="count-predictions">0</strong><small>Sin reemitir ni recalcular</small></article>
-      <article class="metric"><span>EVALUACIONES PROSPECTIVAS</span><strong id="count-evaluated">0</strong><small>No acreditadas</small></article>
+      <article class="metric"><span>RESULTADOS GEOPOLÍTICOS 2027–2028</span><strong id="count-evaluated">0</strong><small>Pendientes de publicación oficial</small></article>
     </section>
     <nav class="primary-tabs" aria-label="Secciones principales">
       <button data-section="brief" type="button">Inicio</button>
@@ -57,5 +90,5 @@
     <div><a href="https://idealab2026.github.io/">Web corporativa</a><span class="sep">·</span> <a href="./privacidad-icsa.html">Privacidad de ICSA</a><span class="sep">·</span> Versión pública experimental</div>
   </footer>
 </div>
-<script type="module" src="./src/site.mjs?v=f21020261205"></script>
+<script type="module" src="./src/site.mjs?v=077f9783c0d8"></script>
 </body></html>

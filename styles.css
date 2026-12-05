@@ -346,3 +346,136 @@ fieldset{border:0;padding:0;margin:0}.field{display:grid;gap:6px;margin:12px 0;f
 .future-eval-table th:nth-child(6){width:20%}
 @media(max-width:1060px){.future-eval-cohorts{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:720px){.future-eval-cohorts{grid-template-columns:1fr}.future-eval-card p{min-height:0}.future-eval-table td::before{flex-basis:90px}.future-eval-table td strong{overflow-wrap:anywhere}}
+
+/* Resumen de las dos evaluaciones de empleo. */
+.hero:has(.employment-results:not([hidden])) {
+  padding-block: clamp(24px, 3vw, 42px) 25px;
+}
+
+.employment-results {
+  margin: 20px 0 16px;
+  padding: clamp(12px, 1.5vw, 18px);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--panel);
+}
+
+.employment-results h2 {
+  margin-bottom: 12px;
+  font-size: clamp(1.13rem, 2vw, 1.55rem);
+  letter-spacing: -.025em;
+}
+
+.employment-comparisons {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.employment-comparisons article + article {
+  padding-inline-start: 16px;
+  border-inline-start: 1px solid var(--line);
+}
+
+.employment-results h3 {
+  margin-bottom: 3px;
+  font-size: .94rem;
+}
+
+.employment-results p {
+  margin: 0;
+  line-height: 1.45;
+  text-align: start;
+  hyphens: none;
+}
+
+.employment-results .employment-outcome {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0 8px;
+  font-size: .79rem;
+}
+
+.employment-outcome strong {
+  color: var(--ink);
+  font-size: clamp(1.25rem, 2.2vw, 1.75rem);
+  font-variant-numeric: tabular-nums;
+}
+
+.employment-results .employment-verdict {
+  margin-block: 4px 6px;
+  color: var(--blue);
+  font-size: .8rem;
+}
+
+.employment-results table {
+  min-width: 0;
+  margin-bottom: 5px;
+  font-size: .8rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.employment-results :is(th, td) {
+  padding: 3px 4px;
+  color: var(--muted);
+  background: transparent;
+  white-space: normal;
+}
+
+.employment-results th[scope="row"] {
+  font-size: inherit;
+  font-weight: 500;
+}
+
+.employment-results :is(th, td):not(:first-child) {
+  text-align: end;
+}
+
+.employment-results tbody tr:last-child th {
+  border-bottom: 0;
+}
+
+.employment-results td strong {
+  color: var(--ink);
+}
+
+.employment-results a,
+.employment-period,
+.employment-results .employment-note {
+  font-size: .75rem;
+}
+
+.employment-period {
+  color: var(--muted);
+}
+
+.employment-results .employment-note {
+  margin-top: 11px;
+  padding-top: 8px;
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+}
+
+@media (max-width: 700px) {
+  .hero:has(.employment-results:not([hidden])) .orbital {
+    display: none;
+  }
+
+  .hero:has(.employment-results:not([hidden])) .hero-lead {
+    text-align: start;
+    hyphens: none;
+  }
+
+  .employment-comparisons {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 10px;
+  }
+
+  .employment-comparisons article + article {
+    padding-block-start: 10px;
+    padding-inline-start: 0;
+    border-block-start: 1px solid var(--line);
+    border-inline-start: 0;
+  }
+}
