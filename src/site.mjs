@@ -820,6 +820,8 @@ function updateChart(){
 }
 let disposeScientificNeural=()=>{};
 function render(){
+ const employmentResults=$("resultados-empleo");
+ if(employmentResults)employmentResults.hidden=state.view!=="brief";
  if(!state.data)return;
  disposeScientificNeural();disposeScientificNeural=()=>{};
  const group=viewToGroup[state.view];
@@ -1191,4 +1193,5 @@ window.addEventListener("popstate",()=>{
  state.view=viewIds.has(view)?view:"brief";
  render();
 });
+render();
 load();

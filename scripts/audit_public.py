@@ -307,7 +307,7 @@ class Links(HTMLParser):
         a=dict(attrs)
         if tag in ("a","link","img","script"):
             u=a.get("href") or a.get("src")
-            if u: self.references.append(u)
+            if u: self.references.append((tag, u))
 if (ROOT/"src/site.mjs").exists():
     site = (ROOT/"src/site.mjs").read_text(encoding="utf8")
     if re.search(r"scientific-workbook\\.json|scientificArchiveTable|verifyScientificArchive", site):
@@ -330,11 +330,15 @@ if (ROOT/"trabajo.html").is_file():
         issues.append("Research workbench must remain network-isolated and draft-only")
     if re.search(r"fetch\(|XMLHttpRequest|sendBeacon", (ROOT/"src/private-workbench.mjs").read_text(encoding="utf8")):
         issues.append("Private workbench must not transmit scientific content")
+OFFICIAL_EMPLOYMENT_RELEASES = {
+    "https://www.bls.gov/news.release/archives/empsit_12042026.htm",
+    "https://oui.doleta.gov/press/2026/111226.pdf",
+}
 if (ROOT/"index.html").exists():
     links=Links()
     links.feed((ROOT/"index.html").read_text(encoding="utf8"))
-    for url in links.references:
-        if url.startswith("#"): continue
+    for tag, url in links.references:
+        if url.startswith("#") or (tag == "a" and url in OFFICIAL_EMPLOYMENT_RELEASES): continue
         if url.startswith("https://"):
             if not (url.startswith("https://idealab2026.github.io/") or url.startswith("https://github.com/idealab2026/")):
                 issues.append("Non-institutional external link")
