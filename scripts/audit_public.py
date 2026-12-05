@@ -280,6 +280,8 @@ REPOSITORY |= {"data/forecast-fin-jan2027-early-manifest.json", "scripts/audit_f
 
 REPOSITORY |= {".github/workflows/fin-jan2027-early-immutable.yml"}
 
+REPOSITORY |= {"scripts/resolve_fin_jan2027_early.py", ".github/workflows/fin-jan2027-resolution.yml"}
+
 issues = []
 # Historical research cells must never be admitted to a public release.
 BLOCKED = {"data/scientific-workbook.json", "src/scientific-archive.mjs"}
