@@ -78,13 +78,26 @@ test("country dropdown and question load directly from public official reconstru
  assert.equal(getHistoricalCatalog(2020).countries.length,196);
  const page=renderHistoricalTree({countryTreeOrigin:2020,countryTreeId:1000,
    countryTreeModel:"country_shrinkage",countryTreeQuestion:"atleast25",countryTreeYear:2023});
- assert.match(page,/Sociedad<select/);
- assert.match(page,/¿Qué quieres calcular/);
+ assert.match(page,/País<select/);
+ assert.match(page,/¿25 o más muertes en 2023\?/);
  assert.match(page,/País 0/);
+ assert.match(page,/De 2022 a 2023/);
+ assert.equal((page.match(/class="historic-branch(?: selected)?"/g)||[]).length,4);
+ assert.equal((page.match(/class="historic-branch selected"/g)||[]).length,2);
+ const distribution=historicalCountryTrajectory(twenty,1000).levels[2023-twenty.cutoff].distribution;
+ const formatPercent=value=>new Intl.NumberFormat("es-ES",{style:"percent",maximumFractionDigits:2}).format(value);
+ assert.ok(page.includes('<dt>Sí</dt><dd>'+formatPercent(distribution[1]+distribution[3])+'</dd>'));
+ assert.match(page,/<details id="tree-country-options" class="historic-details">/);
+ assert.match(page,/<details id="tree-country-graph" class="historic-details">/);
  assert.match(page,/data-fnode=/);
  assert.doesNotMatch(page,/type="file"|tree-private-file/);
- assert.match(page,/RETROSPECTIVO/);
- assert.match(page,/no equivale a una predicción/);
+ assert.match(page,/datos revisados/);
+ const entry=renderHistoricalTree({countryTreeOrigin:2020,countryTreeId:1000,countryTreeQuestion:"entry",
+   countryTreeYear:2023,countryTreeGraphOpen:true,countryTreeOptionsOpen:true});
+ assert.match(entry,/<details id="tree-country-options" class="historic-details" open>/);
+ assert.match(entry,/<details id="tree-country-graph" class="historic-details" open>/);
+ assert.ok(entry.includes('<dt>Sí</dt><dd>'+formatPercent(distribution[1])+'</dd>'));
+ assert.equal((entry.match(/class="historic-branch selected"/g)||[]).length,1);
  const changed=renderHistoricalTree({countryTreeOrigin:2020,countryTreeId:1001,
    countryTreeModel:"country_shrinkage",countryTreeQuestion:"atleast25",countryTreeYear:2023});
  assert.notEqual(page,changed);
