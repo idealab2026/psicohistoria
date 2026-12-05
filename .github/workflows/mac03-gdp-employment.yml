@@ -1,0 +1,29 @@
+name: MAC-03A matched GDP-employment incremental experiment
+on:
+  push:
+    paths:
+      - 'docs/mac03-gdp-employment-protocol.md'
+      - 'scripts/experiment_mac03_gdp_employment.py'
+      - 'scripts/test_experiment_mac03_gdp_employment.py'
+      - '.github/workflows/mac03-gdp-employment.yml'
+  pull_request:
+    paths:
+      - 'docs/mac03-gdp-employment-protocol.md'
+      - 'scripts/experiment_mac03_gdp_employment.py'
+      - 'scripts/test_experiment_mac03_gdp_employment.py'
+      - '.github/workflows/mac03-gdp-employment.yml'
+permissions:
+  contents: read
+jobs:
+  benchmark:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python3 -m pip install openpyxl==3.1.5 et-xmlfile==2.0.0
+      - run: python3 -B scripts/audit_public.py
+      - run: python3 -B -m unittest discover -s scripts -p 'test_experiment_mac03_gdp_employment.py' -v
+      - run: python3 -B scripts/experiment_mac03_gdp_employment.py
