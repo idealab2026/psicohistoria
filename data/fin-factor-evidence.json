@@ -1,0 +1,216 @@
+{
+  "schema": "idealab.psico.fin_factor_evidence.v1",
+  "status": "RETROSPECTIVE_EXPLORATORY_NOT_PROSPECTIVE",
+  "independent_holdout": false,
+  "demonstrated_prospective_skill": false,
+  "studies": [
+    {
+      "id": "FIN-FACTOR-01",
+      "title": "Momentum",
+      "issue": 199,
+      "comparison": "trailing_logit − prevalence",
+      "metric": "Diferencia de Brier",
+      "direction": "lower",
+      "estimate": 0.0003906973290501159,
+      "ci95": [
+        -0.0004090990439965117,
+        0.0011656609654124117
+      ],
+      "block_years": 3,
+      "origins": 416,
+      "portfolio_origins": 10400,
+      "horizon_months": 1,
+      "start": "1990-05",
+      "end": "2024-12",
+      "conclusion": "No mejora robusta",
+      "source": {
+        "path": "data/fin-factor01-baseline.json",
+        "commit": "ea2dbf28ff97c37dadae2d1cc8d8f5b41a66a303",
+        "blob": "9e470eac3c054e6a3c7c749d08942dc2261f3321",
+        "run_id": 47194271144
+      }
+    },
+    {
+      "id": "FIN-FACTOR-02",
+      "title": "Atribución factorial",
+      "issue": 200,
+      "comparison": "Intercepto FF4 (Mkt-RF, SMB, HML, Mom)",
+      "metric": "Alpha anual (decimal)",
+      "direction": "higher",
+      "estimate": -0.005592369869764743,
+      "ci95": [
+        -0.016067786757826514,
+        0.006694508378207625
+      ],
+      "block_years": 3,
+      "origins": 416,
+      "portfolio_origins": 10400,
+      "horizon_months": 1,
+      "start": "1990-05",
+      "end": "2024-12",
+      "conclusion": "Alpha incremental no demostrado; la selección estática replica el quintil de momentum alto.",
+      "source": {
+        "path": "data/fin-factor02-attribution.json",
+        "commit": "e20123b395c274c492d8acb2cbf4b90bed997a92",
+        "blob": "59c9718f084fd70e43f1dd07744b2fbe5bd36dae",
+        "run_id": 47212668281
+      }
+    },
+    {
+      "id": "FIN-FACTOR-03",
+      "title": "Fundamentales",
+      "issue": 201,
+      "comparison": "M4 − M3: añadir momentum",
+      "metric": "Diferencia de Brier",
+      "direction": "lower",
+      "estimate": 0.000052361776969045426,
+      "ci95": [
+        -0.00020109295656807404,
+        0.00031665057355257986
+      ],
+      "block_years": 3,
+      "origins": 416,
+      "portfolio_origins": 10400,
+      "horizon_months": 1,
+      "start": "1990-05",
+      "end": "2024-12",
+      "conclusion": "No mejora robusta",
+      "source": {
+        "path": "data/fin-factor03-fundamentals.json",
+        "commit": "ac7d6754881cd371c14159570b78bbdbfb283b2e",
+        "blob": "c429b23bad76728df8ab3af7209fa7607f7faf59",
+        "run_id": 47330951863
+      }
+    },
+    {
+      "id": "FIN-FACTOR-04",
+      "title": "Horizontes temporales",
+      "issue": 202,
+      "comparison": "H12 M3 − M0",
+      "metric": "Diferencia de Brier",
+      "direction": "lower",
+      "estimate": 0.002791161067782183,
+      "ci95": [
+        -0.009636028041344953,
+        0.014505824384916696
+      ],
+      "block_years": 5,
+      "origins": 385,
+      "portfolio_origins": 9625,
+      "horizon_months": 12,
+      "start": "1992-01",
+      "end": "2024-01",
+      "conclusion": "No mejora robusta",
+      "source": {
+        "path": "data/fin-factor04-horizons.json",
+        "commit": "d1fb6cc0426ed5b077e647fe1800a10ec055bb5d",
+        "blob": "e66a4aeecd65820458094ea3649a192714a6506d",
+        "run_id": 47335151560
+      }
+    },
+    {
+      "id": "FIN-FACTOR-05",
+      "title": "Aprendizaje adaptativo",
+      "issue": 203,
+      "comparison": "R_M3 − E_M3: ventana móvil frente a expansiva",
+      "metric": "Diferencia de Brier",
+      "direction": "lower",
+      "estimate": -0.004499316255469704,
+      "ci95": [
+        -0.015534308486825889,
+        0.004010327864157342
+      ],
+      "block_years": 5,
+      "origins": 385,
+      "portfolio_origins": 9625,
+      "horizon_months": 12,
+      "start": "1992-01",
+      "end": "2024-01",
+      "conclusion": "Mejora histórica no concluyente",
+      "source": {
+        "path": "data/fin-factor05-adaptive.json",
+        "commit": "117a034305b575e4b7cf2a25b23ce386939f210d",
+        "blob": "e930dc14198f1a513e3ae6708296c9059a4cba19",
+        "run_id": 47402885155
+      }
+    },
+    {
+      "id": "FIN-FACTOR-06",
+      "title": "Selección dinámica",
+      "issue": 204,
+      "comparison": "S60 − R_M3",
+      "metric": "Diferencia de Brier",
+      "direction": "lower",
+      "estimate": 0.0007711225860073667,
+      "ci95": [
+        -0.0007708321633393992,
+        0.002123157046158116
+      ],
+      "block_years": 5,
+      "origins": 301,
+      "portfolio_origins": 7525,
+      "horizon_months": 12,
+      "start": "1999-01",
+      "end": "2024-01",
+      "conclusion": "No mejora robusta",
+      "source": {
+        "path": "data/fin-factor06-switching.json",
+        "commit": "4850d1ae2a625d7802fd6067f2142f1134a01127",
+        "blob": "e0b054e216b5ad0179e15b7f1cfd64febac26d12",
+        "run_id": 47438701925
+      }
+    },
+    {
+      "id": "FIN-FACTOR-07",
+      "title": "Ensembles",
+      "issue": 205,
+      "comparison": "U − R_M3",
+      "metric": "Diferencia de Brier",
+      "direction": "lower",
+      "estimate": 0.0014166080071852938,
+      "ci95": [
+        -0.002648255041206019,
+        0.0060565951930698966
+      ],
+      "block_years": 5,
+      "origins": 301,
+      "portfolio_origins": 7525,
+      "horizon_months": 12,
+      "start": "1999-01",
+      "end": "2024-01",
+      "conclusion": "No mejora principal; regularización secundaria no concluyente.",
+      "source": {
+        "path": "data/fin-factor07-ensemble.json",
+        "commit": "91515fbc2011572c6337c9b35a82987bd97742b7",
+        "blob": "79bc361a3ea932e0d3c103e95c46d398aeaa5a53",
+        "run_id": 47440071022
+      }
+    },
+    {
+      "id": "FIN-FACTOR-08",
+      "title": "Calibración",
+      "issue": 206,
+      "comparison": "T60 − R_M3",
+      "metric": "Diferencia de Brier",
+      "direction": "lower",
+      "estimate": 0.005436366567590611,
+      "ci95": [
+        -0.0001660037474373934,
+        0.011496737185558686
+      ],
+      "block_years": 5,
+      "origins": 301,
+      "portfolio_origins": 7525,
+      "horizon_months": 12,
+      "start": "1999-01",
+      "end": "2024-01",
+      "conclusion": "Empeoramiento puntual; intervalo primario incluye cero.",
+      "source": {
+        "path": "data/fin-factor08-calibration.json",
+        "commit": "2a8f433ad0f87a460637108b023fe6d00f50759e",
+        "blob": "068e9a8942d4e28f07f343510fc4c23ae954ea40",
+        "run_id": 47513949254
+      }
+    }
+  ]
+}
