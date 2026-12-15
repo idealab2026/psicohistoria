@@ -30,9 +30,10 @@
             <h2>Evaluadas</h2>
             <ul>
               <li><strong>Paro de noviembre</strong> · menor error con persistencia</li>
-              <li><strong>Solicitudes de desempleo (ICSA)</strong> · menor error con la frecuencia histórica</li>
+              <li><strong>Solicitudes iniciales de prestación por desempleo</strong> · menor error con la frecuencia histórica
+                <p class="home-status-note">El piloto de pronósticos semanales está en pausa.</p>
+              </li>
             </ul>
-            <p class="home-status-note">Piloto ICSA en pausa</p>
             <a href="#resultados-empleo">Ver comparación con las referencias</a>
           </div>
           <div class="home-status">
@@ -105,7 +106,7 @@
           <a href="https://www.bls.gov/news.release/archives/empsit_12042026.htm">BLS · <time datetime="2026-12-04">4 dic 2026</time></a>
         </article>
         <article aria-labelledby="employment-icsa-title">
-          <h3 id="employment-icsa-title">Solicitudes de desempleo (ICSA)</h3>
+          <h3 id="employment-icsa-title">Solicitudes iniciales de prestación por desempleo</h3>
           <p class="employment-outcome"><strong>200.000</strong> <span>Por encima del umbral de 199.000</span></p>
           <p class="employment-verdict"><strong>Frecuencia histórica</strong> obtuvo menos error.</p>
           <table aria-labelledby="employment-icsa-title">
@@ -116,10 +117,12 @@
             </tbody>
           </table>
           <a href="https://oui.doleta.gov/press/2026/111226.pdf">DOL · <time datetime="2026-11-12">12 nov 2026</time></a>
-          <span class="employment-period"> · Semana del <time datetime="2026-11-07">7 nov</time></span>
+          <span class="employment-period"> · Semana que terminó el <time datetime="2026-11-07">7 nov</time></span>
+          <p class="employment-note"><strong>ICSA</strong> es el código de esta serie semanal en FRED, la base de datos de la Reserva Federal de San Luis. La cifra se ajusta por estacionalidad.</p>
+          <p class="employment-period">El piloto de pronósticos semanales sobre estas solicitudes sigue en pausa.</p>
         </article>
       </div>
-      <p class="employment-note">Un Brier menor indica menos error. Cada comparación usa un solo desenlace. El piloto ICSA sigue en pausa.</p>
+      <p class="employment-note">Un Brier menor indica menos error. Cada comparación usa un solo desenlace.</p>
     </section>
     <section id="app" aria-live="polite" aria-label="Contenido del laboratorio">
       <div class="panel">Preparando el laboratorio de investigación…</div>
@@ -127,7 +130,7 @@
   </main>
   <footer class="footer">
     <span>IDEA LAB · Psicohistoria · Evaluación científica independiente</span>
-    <div><a href="https://idealab2026.github.io/">Web corporativa</a><span class="sep">·</span> <a href="./privacidad-icsa.html">Privacidad de ICSA</a><span class="sep">·</span> Versión pública experimental</div>
+    <div><a href="https://idealab2026.github.io/">Web corporativa</a><span class="sep">·</span> <a href="./privacidad-icsa.html">Privacidad del piloto semanal</a><span class="sep">·</span> Versión pública experimental</div>
   </footer>
 </div>
 <script type="module" src="./src/site.mjs?v=e8a0e598137d"></script>
