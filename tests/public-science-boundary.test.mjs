@@ -58,6 +58,28 @@ test("Home links evaluated employment cases, unresolved cohorts and the historic
   assert.ok(overview.includes('href="'+target+'"'),target);
  }
  assert.match(overview,/Paro de noviembre/);
- assert.match(overview,/Piloto ICSA en pausa/);
+ assert.match(overview,/Solicitudes iniciales de prestación por desempleo/);
+ assert.match(overview,/piloto de pronósticos semanales está en pausa/);
+ assert.doesNotMatch(overview,/ICSA/);
  assert.match(html,/<section id="resultados-empleo"[^>]+data-home-only/);
+});
+
+test("The claims series is explained separately from the pilot and the draft notebook",async()=>{
+ const [home,privacy,notebook]=await Promise.all(
+  ["index.html","privacidad-icsa.html","trabajo.html"].map(name=>readFile(path(name),"utf8"))
+ );
+ const claims=home.match(/<article aria-labelledby="employment-icsa-title">[\s\S]*?<\/article>/)?.[0];
+ assert.ok(claims);
+ for(const section of [claims,privacy]){
+  assert.match(section,/solicitudes iniciales de prestación por desempleo/i);
+  assert.match(section,/ICSA/);
+  assert.match(section,/FRED/);
+  assert.match(section,/semanal/);
+  assert.match(section,/estacionalidad/);
+ }
+ assert.match(claims,/sigue en pausa/);
+ assert.match(home,/href="\.\/privacidad-icsa\.html">Privacidad del piloto semanal/);
+ assert.doesNotMatch(home+privacy,/piloto ICSA|privacidad de (la conexión )?ICSA/i);
+ assert.doesNotMatch(notebook,/ICSA/);
+ assert.match(notebook,/borradores y quedan fuera del registro certificado/);
 });
